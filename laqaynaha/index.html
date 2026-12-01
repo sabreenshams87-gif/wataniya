@@ -336,6 +336,25 @@ dialog::backdrop{background:rgba(12,26,19,.6);backdrop-filter:blur(3px)}
 .formcard b{color:#A8812F;font-family:var(--display)}
 .reelbox{display:grid;grid-template-columns:320px 1fr;gap:28px;align-items:start}
 .reelbox video{width:100%;max-width:320px;aspect-ratio:9/16;background:#0B1510;border-radius:18px;border:6px solid #0B1510;box-shadow:0 20px 50px rgba(20,38,28,.3)}
+.reelbox{grid-template-columns:560px 1fr!important}
+.vids{display:grid;grid-template-columns:1fr 1fr;gap:16px;min-width:0}
+.reelbox .vids{order:1}.reelbox .beats{order:2}
+.voices{order:3;grid-column:1/-1;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--goldf);padding:18px 20px;margin-top:6px}
+.voices h3{font-size:20px;color:var(--green)}
+.voices>p{color:var(--muted);font-size:15px;margin:4px 0 12px}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vcard{border:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:6px;background:#FBFAF6;min-width:0}
+.vcard b{font-family:var(--display);color:var(--gold);font-size:13px}
+.vcard h4{font-size:18px;color:var(--green)}
+.vcard p{font-size:14px;color:var(--muted)}
+.vcard audio{width:100%}
+@media (max-width:640px){.vgrid{grid-template-columns:1fr}}
+.vidtag{font-family:var(--display);font-weight:700;font-size:13px;color:var(--green);background:#FBF6E8;border:1px solid var(--goldf);padding:2px 10px;text-align:center}
+.vidwrap{display:flex;flex-direction:column;gap:8px;align-items:center;min-width:0}
+@media (max-width:980px){.reelbox{grid-template-columns:1fr!important}.vids{max-width:560px;margin:0 auto;width:100%}}
+@media (max-width:480px){.vids{grid-template-columns:1fr}}
+.vidnote{font-size:13px;color:var(--dim);margin:0}
+.vidlink{font-size:14px;font-weight:700;color:var(--green2)}
 .beats{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-width:0}
 .beats div{background:var(--paper);border:1px solid var(--line);border-right:3px solid var(--goldf);padding:12px 14px}
 .beats b{font-family:var(--display);color:var(--gold);font-size:13px}
@@ -392,9 +411,24 @@ dialog::backdrop{background:rgba(12,26,19,.6);backdrop-filter:blur(3px)}
 </div></section>
 
 <section class="sec" id="reel"><div class="wrap">
-  <div class="sec-head"><span class="tab">٠٢ · الريل المرجعي</span><div><h2>كله مونتاج، بدون ناس</h2><p>هاد الريل المرجعي لأرض العيلة. نفس القالب بيتكرر بكل الريلز، وبيتغيّر بس الطلب واللقطات والمعلومات. كل اللي بنحتاجه لقطات للأرض بالموبايل أو الدرون، وتعليق صوتي.</p></div></div>
+  <div class="sec-head"><span class="tab">٠٢ · الريل المرجعي</span><div><h2>كله مونتاج، بدون ناس</h2><p>أول فيديو هو ريل حقيقي لأرض جفنا التجارية، بمعلوماتها وصور حقيقية من جفنا وخريطة المنطقة. التاني هو الريل المرجعي التوضيحي. نفس القالب بيتكرر بكل الريلز، وبيتغيّر بس الطلب واللقطات والمعلومات. كل اللي بنحتاجه لقطات للأرض بالموبايل أو الدرون، وتعليق صوتي.</p></div></div>
   <div class="reelbox">
-    <video src="reel.mp4" controls playsinline preload="metadata" poster="img/reel-poster.jpg"></video>
+    <div class="vids">
+    <div class="vidwrap"><span class="vidtag">أرض جفنا التجارية · معلومات حقيقية</span><video class="reel-v" data-src="jifna.mp4" controls playsinline webkit-playsinline preload="none" poster="img/jifna-poster.jpg"></video>
+    <p class="vidnote">بيتحمّل الفيديو…</p>
+    <a class="vidlink" href="https://sabreenshams87-gif.github.io/wataniya/laqaynaha/jifna.mp4" target="_blank" rel="noopener">ما اشتغل؟ افتحيه من هون ←</a></div>
+    <div class="vidwrap"><span class="vidtag">الريل المرجعي · توضيحي</span><video class="reel-v" data-src="reel.mp4" controls playsinline webkit-playsinline preload="none" poster="img/reel-poster.jpg"></video>
+    <p class="vidnote">بيتحمّل الفيديو…</p>
+    <a class="vidlink" href="https://sabreenshams87-gif.github.io/wataniya/laqaynaha/reel.mp4" target="_blank" rel="noopener">ما اشتغل؟ افتحيه من هون ←</a></div>
+    </div>
+    <div class="voices">
+      <h3>اختاروا صوت الريلز</h3>
+      <p>نفس النص عن أرض جفنا، بصوتين مختلفين. الصوت اللي بتختاروه بيصير صوت الوطنية الثابت بكل الريلز.</p>
+      <div class="vgrid">
+        <div class="vcard"><b>الخيار أ</b><h4>صوت بنت</h4><p>دافي وقريب، بلهجة فلسطينية. هو الصوت اللي بالفيديوهات فوق.</p><audio class="reel-a" data-src="voice-female.mp3" controls preload="none"></audio><span class="vidnote">بيتحمّل…</span></div>
+        <div class="vcard"><b>الخيار ب</b><h4>صوت شب</h4><p>نبرة إعلان حماسية وواثقة، بلهجة فلسطينية، مناسبة للإعلانات العقارية.</p><audio class="reel-a" data-src="voice-male.mp3" controls preload="none"></audio><span class="vidnote">بيتحمّل…</span></div>
+      </div>
+    </div>
     <div class="beats">
       <div><b>٠–٦ث</b><h4>الطلب</h4><p>فقاعة رسالة بتنكتب حرف حرف مع صوت كتابة.</p></div>
       <div><b>٦–٨ث</b><h4>لاقيناها</h4><p>فلاش أبيض، والختم الذهبي بينزل وبيهتز مع ضربة.</p></div>
@@ -710,5 +744,22 @@ nl.addEventListener("change",e=>{saved[e.target.id.replace("need","")]=e.target.
 const links=[...document.querySelectorAll("nav.top a")];
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id));}),{rootMargin:"-40% 0px -55% 0px"});
 document.querySelectorAll("section.sec").forEach(s=>io.observe(s));
+
+/* reel video: load the whole file as a blob so phones (Safari, in-app views) can play it without range requests */
+document.querySelectorAll("audio.reel-a").forEach(a=>{
+  const n=a.parentElement.querySelector(".vidnote"),src=a.dataset.src;
+  fetch(src).then(r=>{if(!r.ok)throw new Error(r.status);return r.blob();})
+   .then(b=>{a.src=URL.createObjectURL(new Blob([b],{type:"audio/mpeg"}));if(n)n.textContent="جاهز ▶";})
+   .catch(()=>{a.src=src;if(n)n.textContent="";});
+  a.addEventListener("play",()=>document.querySelectorAll("audio.reel-a,video.reel-v").forEach(o=>{if(o!==a)o.pause();}));
+});
+document.querySelectorAll("video.reel-v").forEach(v=>{
+  const vn=v.parentElement.querySelector(".vidnote"),src=v.dataset.src;
+  fetch(src).then(r=>{if(!r.ok)throw new Error(r.status);return r.blob();})
+   .then(b=>{v.src=URL.createObjectURL(new Blob([b],{type:"video/mp4"}));v.preload="auto";if(vn)vn.textContent="جاهز · اكبسي ▶ للتشغيل مع الصوت";})
+   .catch(()=>{v.src=src;if(vn)vn.textContent="إذا ما اشتغل، استعملي الرابط تحت";});
+  v.addEventListener("error",()=>{if(vn)vn.textContent="الفيديو ما اشتغل هون، افتحيه من الرابط تحت";});
+  v.addEventListener("play",()=>document.querySelectorAll("video.reel-v").forEach(o=>{if(o!==v)o.pause();}));
+});
 })();
 </script>
