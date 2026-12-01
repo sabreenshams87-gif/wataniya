@@ -1,0 +1,652 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>أرضك جاهزة · الوطنية العقارية</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+
+/* Layout: a formal property dossier — paper ground, green ink, gold hairlines, numbered file tabs; same interactive calendar as «جذور», official tone */
+:root{
+  --bg:#F3F0E7; --paper:#FFFFFF; --paper2:#FAF8F2;
+  --ink:#14261C; --muted:#4A5B50; --dim:#6F7F73;
+  --green:#173A2A; --green2:#22513B; --gold:#A8812F; --goldf:#D4AF5A; --gold2:#EBD18F;
+  --line:rgba(23,58,42,.14); --line2:rgba(23,58,42,.08);
+  --res:#2F7A4C; --com:#B07714; --inv:#2E5E8C; --dia:#7A4FA0;
+  --display:'Cairo',Tahoma,sans-serif; --body:'Tajawal',Tahoma,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.75}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--green)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3,h4{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.3;font-weight:700}
+p{margin:0}
+button{font-family:var(--body);cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* hero */
+.hero{position:relative;background:var(--green);color:#F3EEDF;overflow:hidden}
+.hero .wrap{position:relative;z-index:1;padding-block:64px 52px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.hero .photo{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/3;border:1px solid rgba(212,175,90,.5);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.hero .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .photo .cap{position:absolute;bottom:0;left:0;right:0;padding:10px 14px;font-size:13px;background:linear-gradient(0deg,rgba(16,37,27,.85),transparent);color:#EBD18F}
+.fileno{font-size:13px;letter-spacing:.06em;color:var(--gold2);display:flex;gap:14px;flex-wrap:wrap}
+.fileno span{border:1px solid rgba(212,175,90,.45);padding:2px 10px;border-radius:3px}
+.hero h1{font-size:clamp(56px,9vw,104px);color:var(--goldf);line-height:1.1;margin-top:18px;font-weight:800}
+.hero .sub{font-family:var(--display);font-size:clamp(19px,2.3vw,24px);margin-top:10px;font-weight:600}
+.hero .tag{font-size:17px;color:#C9D7CB;margin-top:16px;max-width:40ch}
+.stats{display:flex;gap:0;flex-wrap:wrap;margin-top:28px;border-top:1px solid rgba(212,175,90,.4);border-bottom:1px solid rgba(212,175,90,.4)}
+.stat{padding:12px 20px 12px 24px;border-left:1px solid rgba(212,175,90,.25)}
+.stat:last-child{border-left:0}
+.stat b{display:block;font-family:var(--display);font-size:30px;color:var(--gold2);line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:#C9D7CB}
+
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(243,240,231,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:2px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+nav.top a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 12px;border-radius:4px;white-space:nowrap;font-weight:500}
+nav.top a:hover,nav.top a.on{color:#F3EEDF;background:var(--green)}
+
+section.sec{padding-block:72px;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:120px 1fr;gap:24px;margin-bottom:34px;align-items:start}
+.tab{font-family:var(--display);font-size:13px;color:var(--gold);border-top:3px solid var(--gold);padding-top:8px;font-weight:700}
+.sec-head h2{font-size:clamp(28px,3.6vw,40px);color:var(--green)}
+.sec-head p{color:var(--muted);font-size:17px;margin-top:8px;max-width:68ch}
+
+/* idea */
+.idea{display:grid;grid-template-columns:1.1fr 1fr;gap:36px}
+.quote{background:var(--paper);border:1px solid var(--line);border-right:5px solid var(--goldf);padding:28px 30px}
+.quote p{font-family:var(--display);font-size:clamp(24px,3vw,34px);line-height:1.55;color:var(--green);font-weight:700}
+.quote small{display:block;margin-top:12px;color:var(--dim);font-size:14px}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pl{background:var(--paper);border:1px solid var(--line);padding:16px 18px}
+.pl b{font-family:var(--display);color:var(--gold);font-size:13px}
+.pl h4{font-size:17px;color:var(--green);margin-top:2px}
+.pl p{font-size:14.5px;color:var(--muted)}
+.mix{margin-top:36px;display:flex;flex-direction:column;gap:10px}
+.mixbar{display:flex;height:40px;overflow:hidden;border:1px solid var(--line)}
+.mixbar div{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#FFFFFF;min-width:0;white-space:nowrap;overflow:hidden}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;background:var(--c);margin-left:6px}
+
+/* audience */
+.aud{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.acard{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--c);padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.acard h3{font-size:20px;color:var(--green)}
+.acard dl{margin:0;display:flex;flex-direction:column;gap:8px}
+.acard dt{font-size:12px;color:var(--c);font-weight:700}
+.acard dd{margin:0;font-size:14.5px;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:2px 9px;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.c-res{color:var(--res)} .c-com{color:var(--com)} .c-inv{color:var(--inv)} .c-all{color:var(--green)} .c-dia{color:var(--dia)}
+
+/* calendar */
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{background:var(--paper);color:var(--muted);border:1px solid var(--line);padding:7px 14px;border-radius:4px;font-size:14px}
+.filters button[aria-pressed="true"]{background:var(--green);color:#F3EEDF;border-color:var(--green);font-weight:700}
+.cal{display:grid;grid-template-columns:96px repeat(4,1fr);gap:10px}
+.cal .dh{font-size:13px;color:var(--dim);text-align:center;font-weight:700}
+.cal .wk{font-family:var(--display);color:var(--green);display:flex;flex-direction:column;justify-content:center;font-size:15px;line-height:1.35;font-weight:700;border-right:3px solid var(--goldf);padding-right:10px}
+.cal .wk small{font-family:var(--body);color:var(--gold);font-size:12.5px;font-weight:700}
+.post{background:var(--paper);border:1px solid var(--line);padding:14px;text-align:right;color:var(--ink);display:flex;flex-direction:column;gap:8px;min-height:156px;transition:transform .2s,box-shadow .2s,opacity .25s;min-width:0}
+.post:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(23,58,42,.12);border-color:var(--gold)}
+.post.dim{opacity:.25}
+.post .ty{font-size:12px;color:var(--gold);display:flex;justify-content:space-between;gap:6px;font-weight:700}
+.post h4{font-size:16.5px;line-height:1.4;color:var(--green)}
+.post .go{font-size:13px;color:var(--muted);line-height:1.55}
+.post .tags{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap}
+.dayname{display:none}
+
+/* refs */
+.refs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ref{background:var(--paper);border:1px solid var(--line);padding:12px;display:flex;flex-direction:column;gap:8px;text-align:right;color:var(--ink);min-width:0}
+.ref:hover{border-color:var(--gold)}
+.ref .stage{display:grid;place-items:center;aspect-ratio:3/4;width:100%;background:#E9E4D6;overflow:hidden}
+.ref .stage>*{transform:scale(.6)}
+.ref h4{font-size:15px;color:var(--green)}
+.ref small{color:var(--dim);font-size:12px}
+
+/* identity */
+.idgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:var(--paper);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.panel h3{font-size:19px;color:var(--green)}
+.sw{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.sw div{padding:12px;min-height:80px;display:flex;flex-direction:column;justify-content:flex-end;font-size:12px}
+.sw b{font-size:14px}
+.voice{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.voice div{border:1px solid var(--line);padding:12px}
+.voice h5{margin:0 0 6px;font-size:13px;font-family:var(--display)}
+.voice p{font-size:14px;color:var(--muted)}
+.ok{color:var(--res)} .no{color:#A33A2C}
+.dd{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dd ul{margin:0;padding:0 18px 0 0;display:flex;flex-direction:column;gap:6px;font-size:14.5px;color:var(--muted)}
+.dd h4{font-size:15px;margin-bottom:6px}
+
+/* campaign, kpi, needs */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);background:var(--paper)}
+.step{padding:22px;display:flex;flex-direction:column;gap:8px;border-left:1px solid var(--line);min-width:0}
+.step:last-child{border-left:0}
+.step b{font-family:var(--display);font-size:13px;color:var(--gold)}
+.step h4{font-size:17px;color:var(--green)}
+.step p{font-size:14.5px;color:var(--muted)}
+.tbl{overflow-x:auto;border:1px solid var(--line);background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+th,td{padding:14px 16px;text-align:right;border-bottom:1px solid var(--line2)}
+th{font-family:var(--display);font-weight:700;color:#F3EEDF;background:var(--green);font-size:14.5px}
+td{color:var(--muted)} td b{color:var(--ink);font-variant-numeric:tabular-nums}
+.needs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.needs label{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);padding:13px 15px;cursor:pointer;font-size:15px}
+.needs input{accent-color:var(--green);width:18px;height:18px;margin-top:4px;flex:none}
+.needs label:has(input:checked){border-color:var(--res)}
+.needs label:has(input:checked) span{color:var(--dim);text-decoration:line-through}
+.prog{font-size:14px;color:var(--muted);margin-bottom:12px}
+footer{padding-block:36px;color:var(--dim);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+/* dialog */
+dialog{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:0;width:min(1060px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto}
+dialog::backdrop{background:rgba(12,26,19,.6);backdrop-filter:blur(3px)}
+.dl-h{position:sticky;top:0;z-index:2;background:var(--green);color:#F3EEDF;padding:18px 22px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.dl-h h3{font-size:clamp(21px,2.8vw,28px);color:#F3EEDF}
+.dl-h .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;font-size:13px;color:#C9D7CB;align-items:center}
+.dl-h .chip{background:#F3EEDF}
+.x{background:transparent;border:1px solid rgba(243,238,223,.4);color:#F3EEDF;width:38px;height:38px;border-radius:50%;font-size:20px;flex:none}
+.dl-b{padding:22px;display:grid;grid-template-columns:340px 1fr;gap:28px}
+.goal{border:1px solid var(--goldf);background:#FBF6E8;padding:14px 16px}
+.goal h4{font-size:14px;color:var(--gold);margin-bottom:4px}
+.blk{display:flex;flex-direction:column;gap:8px}
+.blk h4{font-size:16px;color:var(--green)}
+.blk p,.blk li{color:var(--muted);font-size:15px}
+.col{display:flex;flex-direction:column;gap:20px;min-width:0}
+.mock{display:flex;flex-direction:column;align-items:center;gap:10px;position:sticky;top:100px;align-self:start}
+.shots{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.shots li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:10px 12px;border:1px solid var(--line);background:var(--paper);transition:background .2s,border-color .2s}
+.shots li.on{border-color:var(--gold);background:#FBF6E8}
+.shots .t{font-size:13px;color:var(--gold);font-weight:700;direction:ltr;text-align:right}
+.shots .v{color:var(--ink);font-size:14.5px}
+.shots .o{color:var(--green2);font-size:13.5px;margin-top:2px;font-weight:500}
+.btn{background:var(--green);color:#F3EEDF;border:0;padding:9px 16px;border-radius:4px;font-weight:700;font-size:14px}
+.btn.ghost{background:transparent;color:var(--green);border:1px solid var(--line)}
+.cap{background:var(--paper);border:1px solid var(--line);padding:12px 14px;white-space:pre-wrap;font-size:15px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kv div{background:var(--paper);border:1px solid var(--line2);padding:12px 14px}
+.kv h5{margin:0 0 4px;font-size:12px;color:var(--gold);font-family:var(--body)}
+.kv p{font-size:14px;color:var(--muted)}
+
+/* ---------- mockups ---------- */
+.logo{display:flex;align-items:center;gap:6px;font-family:var(--display);font-size:10.5px;line-height:1.15;color:#EBD18F;font-weight:700}
+.logo svg{width:20px;height:20px}
+.igpost{width:300px;max-width:100%;background:#FFFFFF;color:#111;border-radius:10px;overflow:hidden;box-shadow:0 18px 44px rgba(20,38,28,.28);font-family:var(--body);text-align:right}
+.igpost .ih{display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:12.5px;font-weight:700;line-height:1.2}
+.igpost .ih small{display:block;font-weight:400;font-size:10.5px;color:#666}
+.igpost .ih .dots{margin-right:auto;color:#444;font-size:10px;letter-spacing:1px}
+.igpost .av{width:30px;height:30px;border-radius:50%;background:#173A2A;display:grid;place-items:center;padding:4px;flex:none;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #D4AF5A}
+.igpost .av svg{width:100%;height:100%}
+.igpost .media{position:relative;aspect-ratio:4/5;overflow:hidden;background:#173A2A}
+.igpost .ia{display:flex;gap:14px;padding:8px 12px 2px;font-size:19px;color:#111}
+.igpost .ia .sv{margin-right:auto}
+.igpost .ic{padding:2px 12px 12px;font-size:12px;color:#222;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.phone{width:260px;max-width:100%;aspect-ratio:9/16;border-radius:30px;border:8px solid #0B1510;background:#000;position:relative;overflow:hidden;box-shadow:0 20px 50px rgba(20,38,28,.35)}
+.phone>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.phone .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.4),transparent 22%,transparent 55%,rgba(0,0,0,.75))}
+.phone .bar{position:absolute;top:10px;left:10px;right:10px;height:3px;background:rgba(255,255,255,.25);border-radius:2px;overflow:hidden;z-index:4}
+.phone .bar i{display:block;height:100%;width:0;background:#fff;transition:width .4s}
+.phone .rl{position:absolute;top:20px;right:14px;z-index:4;color:#fff;font-weight:700;font-size:15px}
+.phone .ov{position:absolute;left:12px;right:12px;bottom:104px;z-index:4;text-align:center;font-family:var(--display);font-size:15.5px;line-height:1.5;color:#fff;font-weight:700}
+.phone .ov span{background:rgba(0,0,0,.62);padding:2px 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.phone .who{position:absolute;bottom:14px;right:12px;left:48px;z-index:4;display:flex;gap:8px;align-items:center;font-size:11.5px;color:#fff;line-height:1.3}
+.phone .who i{width:26px;height:26px;border-radius:50%;background:#F3EEDF;display:grid;place-items:center;flex:none;padding:3px}
+.phone .who small{opacity:.85}
+.phone .side{position:absolute;left:10px;bottom:60px;z-index:4;display:flex;flex-direction:column;gap:12px;color:#fff;font-size:18px;text-align:center}
+.phone .side small{display:block;font-size:10px}
+.lt{position:absolute;z-index:3;right:0;top:46px;background:#173A2A;color:#F3EEDF;padding:6px 12px 6px 16px;border-right:4px solid #D4AF5A;font-size:11.5px;line-height:1.4;max-width:84%}
+.lt b{display:block;font-family:var(--display);font-size:13.5px;color:#EBD18F}
+.chapters{position:absolute;z-index:3;top:46px;left:10px;right:10px;display:flex;gap:4px;flex-wrap:wrap;justify-content:center}
+.chapters span{background:rgba(23,58,42,.85);color:#EBD18F;font-size:10.5px;padding:3px 8px;border:1px solid rgba(212,175,90,.6);font-weight:700}
+.chapters span.on{background:#D4AF5A;color:#14261C}
+.ticker{position:absolute;z-index:3;left:0;right:0;bottom:62px;background:#173A2A;color:#F3EEDF;font-size:11px;display:flex;gap:14px;padding:5px 10px;white-space:nowrap;overflow:hidden;border-top:2px solid #D4AF5A}
+.ticker b{color:#EBD18F}
+.bulletin{position:absolute;z-index:3;top:44px;right:10px;left:10px;background:rgba(23,58,42,.9);border:1px solid #D4AF5A;color:#F3EEDF;padding:8px 10px;font-size:11px}
+.bulletin b{display:block;font-family:var(--display);font-size:14px;color:#EBD18F}
+.spark{display:block;margin-top:6px;width:100%;height:34px}
+.pin2{position:absolute;z-index:3;background:#FFFFFF;color:#173A2A;font-size:10.5px;font-weight:700;padding:2px 7px;border-right:3px solid #D4AF5A;box-shadow:0 2px 8px rgba(0,0,0,.3);white-space:nowrap}
+.split{position:absolute;inset:0;z-index:2}
+.split img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split .b{clip-path:polygon(0 0,100% 0,100% 48%,0 62%)}
+.split .lbl{position:absolute;left:10px;background:rgba(0,0,0,.6);color:#fff;font-size:10.5px;padding:2px 8px;z-index:3}
+.badge{position:absolute;z-index:3;top:46px;left:12px;background:#D4AF5A;color:#14261C;font-family:var(--display);font-weight:800;font-size:12px;padding:3px 10px}
+/* dossier */
+.dos{width:100%;background:#FFFFFF;color:#14261C;font-size:10.5px;box-shadow:0 10px 30px rgba(0,0,0,.3);position:relative}
+.dos .hd{background:#173A2A;color:#F3EEDF;display:flex;justify-content:space-between;align-items:center;padding:7px 10px}
+.dos .hd b{font-family:var(--display);font-size:12.5px;color:#EBD18F}
+.dos .hd small{font-size:9.5px;color:#C9D7CB}
+.dos .ph{position:relative;height:96px}
+.dos .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dos .tag{position:absolute;top:8px;right:8px;color:#fff;font-size:9.5px;font-weight:700;padding:2px 8px}
+.dos table{min-width:0;font-size:10.5px}
+.dos td{padding:4px 10px;border-bottom:1px solid #EEE9DC;color:#14261C}
+.dos td:first-child{color:#6F7F73;width:38%}
+.dos .ft{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;background:#FAF8F2;font-size:9.5px;color:#4A5B50}
+.seal{position:absolute;left:10px;top:118px;width:52px;height:52px;border-radius:50%;border:2px solid #A8812F;color:#A8812F;display:grid;place-items:center;font-family:var(--display);font-size:10px;font-weight:800;transform:rotate(-12deg);background:rgba(255,255,255,.85);text-align:center;line-height:1.1}
+.qr{width:26px;height:26px;background:conic-gradient(#14261C 25%,#fff 0 50%,#14261C 0 75%,#fff 0) 0 0/8px 8px;border:2px solid #14261C}
+.paperbg{position:absolute;inset:0;background:#F6F2E7;padding:20px 18px;display:flex;flex-direction:column;gap:10px;color:#14261C}
+.paperbg .kick{font-size:11px;color:#A8812F;font-weight:700;font-family:var(--display)}
+.paperbg h5{margin:0;font-family:var(--display);font-size:24px;line-height:1.3;color:#173A2A;font-weight:800}
+.paperbg ol{margin:0;padding:0 18px 0 0;font-size:12px;color:#4A5B50;display:flex;flex-direction:column;gap:3px}
+.paperbg .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(23,58,42,.2);padding-top:8px;font-size:10.5px;color:#4A5B50}
+.term{font-family:var(--display);font-size:46px;color:#173A2A;font-weight:800;line-height:1.1}
+.term-en{font-size:11px;color:#A8812F;letter-spacing:.08em;direction:ltr;text-align:right}
+.bars{flex:1;display:flex;align-items:flex-end;gap:18px;padding:0 6px;border-bottom:2px solid #173A2A;min-height:90px}
+.bars div{flex:1;position:relative;display:flex;justify-content:center}
+.bars div span{position:absolute;top:-18px;font-size:10.5px;font-weight:700;white-space:nowrap}
+.bl{display:flex;gap:18px;padding:0 6px;font-size:10.5px;text-align:center;color:#4A5B50}
+.bl span{flex:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr}
+  .aud{grid-template-columns:1fr 1fr}
+  .refs{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:1fr 1fr}
+  .step:nth-child(2){border-left:0}
+  .dl-b{grid-template-columns:1fr}
+  .mock{position:static}
+}
+@media (max-width:760px){
+  .idea,.idgrid,.needs,.pillars{grid-template-columns:1fr}
+  .sec-head{grid-template-columns:1fr;gap:10px}
+  .tab{max-width:120px}
+  .cal{grid-template-columns:1fr}
+  .cal .dh{display:none}
+  .cal .wk{margin-top:18px;flex-direction:row;gap:10px;align-items:baseline}
+  .dayname{display:inline}
+  .refs{grid-template-columns:1fr 1fr}
+  .dd,.kv,.voice{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .aud,.steps,.refs{grid-template-columns:1fr}
+  .step{border-left:0;border-bottom:1px solid var(--line)}
+  section.sec{padding-block:52px}
+}
+
+/* Layout (option 3): the formal dossier system, pushed toward a sales desk — price tags, WhatsApp threads, a funnel strip */
+:root{--wa:#1F8A5B}
+.hero .cta{display:inline-flex;gap:10px;align-items:center;margin-top:22px;background:var(--goldf);color:#14261C;font-weight:800;font-family:var(--display);padding:10px 18px;border-radius:4px;font-size:16px}
+.hero .cta small{font-family:var(--body);font-weight:700;font-size:13px;opacity:.8}
+.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.offer{background:var(--paper);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:8px;min-width:0;position:relative}
+.offer b.n{font-family:var(--display);font-size:13px;color:var(--gold)}
+.offer h4{font-size:18px;color:var(--green)}
+.offer p{font-size:14.5px;color:var(--muted)}
+.offer .say{background:#FBF6E8;border-right:3px solid var(--goldf);padding:8px 10px;font-size:14px;color:var(--ink)}
+.flag{align-self:flex-start;font-size:12px;font-weight:700;color:#A33A2C;border:1px solid #E3B4AC;background:#FBEDEA;padding:1px 8px}
+.flag.ok2{color:var(--res);border-color:#B9D9C4;background:#EEF7F1}
+.sys{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);background:var(--paper);margin-bottom:20px}
+.flow div{padding:16px;border-left:1px solid var(--line);min-width:0}
+.flow div:last-child{border-left:0}
+.flow b{display:block;font-family:var(--display);color:var(--gold);font-size:12.5px}
+.flow h4{font-size:16px;color:var(--green)}
+.flow p{font-size:13.5px;color:var(--muted)}
+.chat{background:#E9E2D2;padding:16px;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);min-width:0}
+.chat .hd{display:flex;align-items:center;gap:10px;background:var(--green);color:#F3EEDF;margin:-16px -16px 6px;padding:10px 14px;font-weight:700;font-size:14px}
+.chat .hd i{width:30px;height:30px;border-radius:50%;background:#F3EEDF;display:grid;place-items:center;padding:4px;font-style:normal}
+.bub{max-width:86%;padding:8px 12px;font-size:14.5px;line-height:1.6;border-radius:10px;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.bub.us{background:#FFFFFF;align-self:flex-start;border-top-right-radius:2px}
+.bub.them{background:#D9F2C9;align-self:flex-end;border-top-left-radius:2px}
+.bub small{display:block;font-size:11px;color:var(--gold);font-weight:700}
+.tl{display:flex;flex-direction:column;gap:0;background:var(--paper);border:1px solid var(--line);min-width:0}
+.tl div{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line2)}
+.tl div:last-child{border-bottom:0}
+.tl b{font-family:var(--display);color:var(--green);font-size:14px}
+.tl p{font-size:14.5px;color:var(--muted)}
+.tl h4{padding:14px 16px 0;font-size:17px;color:var(--green)}
+/* option-3 mockups */
+.ptag{position:absolute;z-index:3;left:12px;top:86px;background:#D4AF5A;color:#14261C;font-family:var(--display);font-weight:800;font-size:13px;padding:4px 12px 4px 16px;clip-path:polygon(0 50%,12px 0,100% 0,100% 100%,12px 100%)}
+.live{position:absolute;z-index:3;top:44px;right:12px;display:flex;gap:6px;align-items:center}
+.live b{background:#D93A2B;color:#fff;font-size:11px;padding:2px 8px;border-radius:3px;font-weight:800}
+.live span{background:rgba(0,0,0,.55);color:#fff;font-size:11px;padding:2px 8px;border-radius:3px}
+.cmts{position:absolute;z-index:3;right:10px;left:50px;bottom:110px;display:flex;flex-direction:column;gap:5px}
+.cmts span{background:rgba(0,0,0,.5);color:#fff;font-size:11px;padding:4px 8px;border-radius:12px;align-self:flex-start}
+.cmts span b{color:#EBD18F}
+.qb{position:absolute;z-index:3;top:70px;right:16px;left:16px;background:#fff;color:#14261C;border-radius:14px;padding:10px 12px;font-size:12.5px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.qb b{display:block;font-size:11px;color:#6F7F73}
+.calc{position:absolute;inset:0;background:#173A2A;color:#F3EEDF;padding:18px;display:flex;flex-direction:column;gap:10px}
+.calc .k{font-size:11px;color:#EBD18F;font-weight:700}
+.calc h5{margin:0;font-family:var(--display);font-size:22px;font-weight:800;line-height:1.3}
+.calc .rowc{display:flex;justify-content:space-between;border-bottom:1px dashed rgba(212,175,90,.5);padding:7px 0;font-size:12.5px}
+.calc .rowc b{font-family:var(--display);color:#EBD18F;font-size:15px}
+.calc .big{background:#D4AF5A;color:#14261C;text-align:center;padding:10px;margin-top:auto}
+.calc .big b{display:block;font-family:var(--display);font-size:24px;font-weight:800}
+.plots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0}
+.plots span{aspect-ratio:1;display:grid;place-items:center;font-size:11px;font-weight:800;border:2px solid #173A2A;color:#173A2A;background:#fff}
+.plots span.sold{background:#173A2A;color:#EBD18F}
+.vs{position:absolute;inset:0;z-index:2;display:grid;grid-template-rows:1fr 1fr}
+.vs>div{position:relative;overflow:hidden;border-bottom:3px solid #D4AF5A}
+.vs b{position:absolute;bottom:10px;right:10px;z-index:2;background:rgba(23,58,42,.9);color:#EBD18F;font-family:var(--display);font-size:13px;padding:3px 10px}
+.vs .mid{position:absolute;z-index:3;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:#D4AF5A;color:#14261C;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:13px}
+.cd{display:flex;gap:6px;justify-content:center}
+.cd span{background:#fff;color:#173A2A;font-family:var(--display);font-weight:800;font-size:20px;padding:4px 10px;min-width:44px;text-align:center}
+.cd span small{display:block;font-family:var(--body);font-size:9px;color:#6F7F73;font-weight:700}
+@media (max-width:980px){.offers{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}.flow div{border-bottom:1px solid var(--line)}.sys{grid-template-columns:1fr}}
+@media (max-width:560px){.offers,.flow{grid-template-columns:1fr}}
+</style>
+
+<div dir="rtl" lang="ar">
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="fileno"><span>الخيار ٣</span><span>رسمي باللهجة</span><span>هدفه البيع</span></div>
+    <h1>أرضك جاهزة</h1>
+    <p class="sub">أرض موثّقة، سعر واضح، وتنازل بإيدك.</p>
+    <p class="tag">خطة شهر كامل مبنية على شي واحد: كل منشور بيعرض أرض محددة، وبيعطي سبب للتحرك هلّق، وبينتهي بزر واتساب. حوالي ٧٠٪ من المحتوى بيع مباشر.</p>
+    <span class="cta">احجز معاينتك <small>واتساب 0599385735</small></span>
+    <div class="stats">
+      <div class="stat"><b>16</b><span>منشور</span></div>
+      <div class="stat"><b>7</b><span>ريلز + بث كل جمعة</span></div>
+      <div class="stat"><b>8</b><span>تصاميم</span></div>
+      <div class="stat"><b>1</b><span>يوم معاينة مفتوح</span></div>
+    </div>
+  </div>
+  <div class="photo"><img src="img/handshake.jpg" alt="مصافحة بعد إتمام صفقة"><span class="cap">صورة توضيحية · Pexels</span></div>
+</div></header>
+
+<nav class="top" aria-label="أقسام الخطة"><div class="wrap">
+  <a href="#idea">الفكرة</a><a href="#calendar">تقويم الشهر</a><a href="#refs">الريفرنسات</a><a href="#offers">العروض</a><a href="#system">نظام البيع</a><a href="#audience">الجمهور</a><a href="#kpi">القياس</a><a href="#needs">المطلوب من العميل</a>
+</div></nav>
+
+<main>
+<section class="sec" id="idea"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠١ · الفكرة</span><div><h2>من «شفت المنشور» لـ«حجزت معاينة»</h2><p>نبرة محترمة وواثقة، بلهجتنا ومن غير تهريج. الوضوح هو اللي بيبيع: سعر ظاهر، ومعلومات كاملة، وخطوة جاية واضحة.</p></div></div>
+  <div class="idea">
+    <div class="quote"><p>«أرض سكنية بجفنا، ٢٥٠٠ متر، كوشان طابو وجاهزة للتنازل. السعر واضح والتقسيط متاح. احجز معاينتك اليوم.»</p><small>مثال على النبرة: رسمية، بلهجتنا، ومعلومة كاملة بجملتين</small></div>
+    <div class="pillars">
+      <div class="pl"><b>القاعدة ١</b><h4>أرض محددة</h4><p>كل منشور عن قطعة معروفة برقمها ومكانها، مش كلام عام.</p></div>
+      <div class="pl"><b>القاعدة ٢</b><h4>السعر ظاهر</h4><p>السعر أو مداه مكتوب. الوضوح بيجيب رسائل جدّية.</p></div>
+      <div class="pl"><b>القاعدة ٣</b><h4>سبب للتحرك هلّق</h4><p>يوم معاينة، أو عربون، أو قطع محدودة. وكله حقيقي.</p></div>
+      <div class="pl"><b>القاعدة ٤</b><h4>واتساب بكل منشور</h4><p>الرقم ثابت، والرد خلال ٥ دقايق.</p></div>
+    </div>
+  </div>
+  <div class="mix"><div class="mixbar" id="mixbar"></div><div class="legend" id="legend"></div></div>
+</div></section>
+
+<section class="sec" id="calendar"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٢ · التقويم</span><div><h2>١٦ منشور، كلهم بيدفعوا للبيع</h2><p>كبسي على أي منشور لتشوفي الهدف والفكرة والسكربت مشهد بمشهد والكابشن وريفرنس التصميم.</p></div></div>
+  <div class="filters" id="filters" role="group" aria-label="فلترة المنشورات"></div>
+  <div class="cal" id="cal"></div>
+</div></section>
+
+<section class="sec" id="refs"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٣ · الريفرنسات</span><div><h2>شكل كل منشور قبل التنفيذ</h2><p>الصور من Pexels للتوضيح، والتنفيذ النهائي بصور أراضي الوطنية الحقيقية.</p></div></div>
+  <div class="refs" id="refgrid"></div>
+</div></section>
+
+<section class="sec" id="offers"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٤ · العروض</span><div><h2>عروض بتسرّع القرار</h2><p>كل عرض هون لازم يكون حقيقي. العروض اللي عليها علامة حمرا بدها موافقة الوطنية قبل ما نعلن عنها.</p></div></div>
+  <div class="offers" id="offerlist"></div>
+</div></section>
+
+<section class="sec" id="system"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٥ · نظام البيع</span><div><h2>المحتوى بيجيب الرسالة، والنظام بيجيب الصفقة</h2><p>من أول إعلان لحد العربون: خمس مراحل، وسكربت واتساب جاهز، ومتابعة ثابتة لكل حدا سأل وما حجز.</p></div></div>
+  <div class="flow">
+    <div><b>المرحلة ١</b><h4>إعلان فيديو</h4><p>«الأرض بدقيقة» لجمهور الفئة المناسبة.</p></div>
+    <div><b>المرحلة ٢</b><h4>إعادة استهداف</h4><p>اللي شافوا أكتر من نص الفيديو بيوصلهم العرض أو يوم المعاينة.</p></div>
+    <div><b>المرحلة ٣</b><h4>رسالة واتساب</h4><p>رد خلال ٥ دقايق بالسكربت.</p></div>
+    <div><b>المرحلة ٤</b><h4>معاينة</h4><p>بالأرض، أو بمكالمة فيديو للمغترب.</p></div>
+    <div><b>المرحلة ٥</b><h4>عربون وتنازل</h4><p>عربون الحجز، فحص الأوراق، والتنازل.</p></div>
+  </div>
+  <div class="sys">
+    <div class="chat" aria-label="سكربت واتساب">
+      <div class="hd"><i>🌿</i>سكربت الرد على واتساب</div>
+      <div class="bub them">مرحبا، شفت إعلان أرض جفنا. قديش سعرها؟</div>
+      <div class="bub us"><small>١ · ترحيب</small>أهلاً وسهلاً فيك بالوطنية العقارية 🌿 معك [الاسم]. أكيد بفيدك.</div>
+      <div class="bub us"><small>٢ · سؤال الهدف</small>عشان أرشّحلك الأنسب: الأرض لبيت، لمشروع تجاري، ولا استثمار؟</div>
+      <div class="bub us"><small>٣ · سؤال الميزانية</small>وتقريباً شو الميزانية المريحة إلك؟ في عنا تقسيط كمان.</div>
+      <div class="bub us"><small>٤ · الترشيح</small>أرض جفنا بتناسبك: [__] م²، كوشان طابو، وسعرها [__]. هاي الصور والتفاصيل 👇</div>
+      <div class="bub us"><small>٥ · الموعد</small>بتحب نحجزلك معاينة؟ عنا مواعيد [اليوم] الساعة [__] أو [__].</div>
+    </div>
+    <div class="tl">
+      <h4>متابعة اللي سأل وما حجز</h4>
+      <div><b>بعد يوم</b><p>«صباح الخير، حبيت أتطمّن إذا وصلتك تفاصيل الأرض، وإذا عندك أي سؤال.»</p></div>
+      <div><b>بعد ٣ أيام</b><p>«صار عنا موعد معاينة متاح يوم [__]. بتحب نحجزلك؟»</p></div>
+      <div><b>بعد أسبوع</b><p>«نزلت أرض جديدة بـ[المنطقة] ممكن تناسب اللي حكيتلي عنه. بحب أبعتلك تفاصيلها؟»</p></div>
+      <div><b>كل أسبوع</b><p>رسالة لقوائم البث حسب الفئة (سكني، تجاري، استثماري) بالأراضي الجديدة.</p></div>
+      <div><b>دائماً</b><p>جدول بسيط لكل زبون: الاسم، الهدف، الميزانية، المرحلة، وموعد المتابعة الجاية.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="audience"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٦ · الجمهور</span><div><h2>لكل أرض زبونها</h2><p>نفس الفئات، بس الرسالة هون مركّزة على الشي اللي بيخلّي كل فئة تحجز.</p></div></div>
+  <div class="aud" id="aud"></div>
+</div></section>
+
+<section class="sec" id="kpi"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٧ · القياس</span><div><h2>كل المقاييس بتنتهي بصفقة</h2><p>تقرير أسبوعي بالأرقام، وتعديل الإعلانات حسب تكلفة الزبون.</p></div></div>
+  <div class="tbl"><table>
+    <thead><tr><th>المقياس</th><th>هدف الشهر</th><th>ليش مهم</th></tr></thead>
+    <tbody>
+      <tr><td>رسائل واتساب جدّية</td><td><b>80+</b></td><td>أول خطوة بالبيع</td></tr>
+      <tr><td>نسبة الرسائل اللي بتتحول لمعاينة</td><td><b>20٪+</b></td><td>بتقيس جودة الرد والسكربت</td></tr>
+      <tr><td>حضور يوم المعاينة المفتوح</td><td><b>25+</b> شخص</td><td>أقوى فرصة للإغلاق</td></tr>
+      <tr><td>عرابين</td><td><b>[__]</b></td><td>الهدف بيتحدد مع الوطنية حسب عدد الأراضي</td></tr>
+      <tr><td>تكلفة الزبون من الإعلانات</td><td><b>[__] دينار</b></td><td>بتحدد وين نزيد الميزانية ووين نوقف</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section class="sec" id="needs"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٨ · المتطلبات</span><div><h2>المطلوب من العميل</h2><p>علّمي على كل بند بيوصل. القائمة بتنحفظ على هالجهاز بس.</p></div></div>
+  <p class="prog" id="prog"></p>
+  <div class="needs" id="needlist"></div>
+</div></section>
+</main>
+
+<div class="wrap"><footer><span>إعداد: Athena Agency</span><span>الوطنية العقارية · الخيار ٣ «أرضك جاهزة»</span></footer></div>
+<dialog id="dlg" aria-labelledby="dlgTitle"><div id="dlgBody"></div></dialog>
+</div>
+
+<script>
+(function(){
+const SEG={res:{n:"سكنية",c:"c-res"},com:{n:"تجارية",c:"c-com"},inv:{n:"استثمارية",c:"c-inv"},all:{n:"كل الفئات",c:"c-all"},dia:{n:"المغتربين",c:"c-dia"}};
+const PIL={sale:{n:"بيع مباشر",c:"#2F7A4C"},offer:{n:"عروض",c:"#A8812F"},event:{n:"معاينة وبث",c:"#2E5E8C"},trust:{n:"ثقة",c:"#173A2A"}};
+const DAYS=["الأحد","الثلاثاء","الخميس","السبت"];
+const TYPE={reel:"ريل",design:"تصميم",carousel:"كاروسيل",live:"بث مباشر"};
+const tree=c=>`<svg viewBox="-40 -70 80 125" aria-hidden="true"><g fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round"><path d="M0 50 V-10"/><path d="M0 10 C-20 0 -30 -15 -34 -30"/><path d="M0 0 C18 -8 28 -22 30 -40"/><path d="M0 -10 C-6 -26 -2 -40 4 -52"/></g></svg>`;
+const logo=c=>`<div class="logo" style="color:${c||"#EBD18F"}">${tree(c||"#D4AF5A")}<span>المجموعة<br>الوطنية العقارية</span></div>`;
+const I=(k,x)=>`<img src="img/${k}.jpg" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;${x||""}">`;
+const post=(media,cap)=>`<div class="igpost"><div class="ih"><span class="av">${tree("#D4AF5A")}</span><span>الوطنية العقارية<small>رام الله</small></span><span class="dots">•••</span></div><div class="media">${media}</div><div class="ia"><span>♡</span><span>💬</span><span>➤</span><span class="sv">🔖</span></div><div class="ic"><b>الوطنية العقارية</b> ${cap}</div></div>`;
+const paper=(kick,title,body)=>`<div class="paperbg"><span class="kick">${kick}</span><h5>${title}</h5>${body}<div class="foot"><span>اسحب ←</span>${logo("#173A2A")}</div></div>`;
+const darkCard=(img,kick,title,sub,btn)=>`${I(img)}<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,58,42,.2),rgba(23,58,42,.93) 60%)"></div><div style="position:absolute;inset:0;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;color:#F3EEDF"><span style="font-size:11px;color:#EBD18F;font-weight:700">${kick}</span><span style="font-family:var(--display);font-size:24px;font-weight:800;line-height:1.3">${title}</span><span style="font-size:12px;color:#C9D7CB">${sub}</span>${btn?`<span style="background:#D4AF5A;color:#14261C;font-weight:800;font-size:12px;padding:5px 10px;align-self:flex-start">${btn}</span>`:""}${logo()}</div>`;
+
+const M={
+  minute:p=>`<div class="badge">الأرض بدقيقة · ${p.ep}</div><span class="ptag">السعر: [__] دينار</span>`,
+  live:()=>`<div class="live"><b>مباشر</b><span>👁 ٢٣٤</span></div><div class="cmts"><span><b>أبو سامي:</b> قديش المساحة؟</span><span><b>ريم:</b> في تقسيط؟</span><span><b>محمد:</b> بدي معاينة السبت 👍</span></div>`,
+  price:()=>`<div class="qb"><b>سؤال من المتابعين</b>قديش سعر المتر بهالمنطقة؟ 🤔</div><span class="ptag" style="top:150px">الجواب: [__] دينار للمتر</span>`,
+  testimonial:()=>`<div class="lt" style="top:auto;bottom:150px"><b>[اسم الزبون]</b>اشترى أرض سكنية بـ[المنطقة]</div>`,
+  versus:()=>`<div class="vs"><div>${I("villa")}<b>بدك بيت؟ · WGR-01</b></div><div>${I("fields")}<b>بدك استثمار؟ · WGR-03</b></div><span class="mid">ولا</span></div>`,
+  recap:()=>`<div class="lt"><b>يوم المعاينة المفتوح</b>[التاريخ] · [__] زائر</div>`,
+  calc:()=>post(`<div class="calc"><span class="k">احسبها معنا · أرض WGR-01</span><h5>أرضك بقسط شهري</h5><div class="rowc"><span>سعر الأرض</span><b>[__] دينار</b></div><div class="rowc"><span>الدفعة الأولى</span><b>[__] دينار</b></div><div class="rowc"><span>مدة التقسيط</span><b>[__] شهر</b></div><div class="big">القسط الشهري<b>[__] دينار</b></div>${logo()}</div>`,"احسبها معنا: أرضك بقسط شهري"),
+  reasons:()=>post(paper("أرض WGR-01 · ١ / ٤","٣ أسباب ليش هاي الأرض",`<ol><li>كوشان طابو وجاهزة للتنازل</li><li>[__] دقايق عن مركز رام الله</li><li>تقسيط بدفعة أولى [__]</li></ol>`),"٣ أسباب ليش أرض WGR-01 لقطة"),
+  guarantee:()=>post(darkCard("signing","ضمان الوطنية","إذا طلع أي خلل بالأوراق،<br>عربونك برجعلك كامل","فحص كامل للسند قبل التنازل","اسأل عن الضمان: 0599385735"),"ضمان الأوراق: عربونك برجعلك كامل"),
+  openday:()=>post(darkCard("village","السبت [التاريخ] · ١٠ الصبح لـ ٢ الظهر","يوم المعاينة<br>المفتوح","شوف الأراضي بعينك، واسأل فريق الوطنية مباشرة · قهوة علينا ☕","سجّل حضورك على واتساب"),"يوم المعاينة المفتوح · السبت"),
+  reminder:()=>post(`${I("green")}<div style="position:absolute;inset:0;background:rgba(23,58,42,.82)"></div><div style="position:absolute;inset:0;padding:18px;display:flex;flex-direction:column;justify-content:center;gap:14px;color:#F3EEDF;text-align:center"><span style="font-size:12px;color:#EBD18F;font-weight:700">تذكير</span><span style="font-family:var(--display);font-size:26px;font-weight:800">بكرا يوم المعاينة</span><div class="cd"><span>١<small>يوم</small></span><span>١٠<small>الصبح</small></span><span>٣<small>أراضي</small></span></div><span style="font-size:12px;color:#C9D7CB">[الموقع] · سجّل على 0599385735</span><div style="display:flex;justify-content:center">${logo()}</div></div>`,"تذكير: بكرا يوم المعاينة المفتوح"),
+  scarcity:()=>post(paper("مشروع [الاسم] · تحديث","ضايل قطعتين بس",`<div class="plots"><span class="sold">انباعت</span><span class="sold">انباعت</span><span>متاحة</span><span class="sold">انباعت</span><span>متاحة</span><span class="sold">انباعت</span></div><p style="font-size:11.5px;color:#4A5B50">⚠️ ننشره بس إذا الأرقام صحيحة</p>`),"تحديث: ضايل قطعتين بمشروع [الاسم]"),
+  referral:()=>post(darkCard("keys","برنامج «جيب صاحبك»","بتعرف حدا بدوّر على أرض؟","إذا اشترى من خلالك، إلك [الهدية أو المكافأة]","ابعتلنا اسمه ورقمه"),"جيب صاحبك… وإلك [المكافأة]"),
+  sold:()=>post(darkCard("handshake","تمّ البيع ✓","مبروك لـ[اسم الزبون]","أرض [النوع] بـ[المنطقة] · [__] م²",""),"تمّ البيع: مبروك لـ[اسم الزبون]")
+};
+
+const POSTS=[
+{w:1,d:0,type:"reel",pil:"sale",seg:"res",title:"الأرض بدقيقة · أرض سكنية",img:"village",ref:"minute",ep:"١",
+ goal:"إطلاق السلسلة الثابتة «الأرض بدقيقة» وبيع الأرض السكنية الأولى، بوجه ثابت من الوطنية ومعلومات وسعر واضح.",
+ idea:"المستشار نفسه بيمشي بالأرض وبيحكي ٥ معلومات بدقيقة، وبعدها السعر والرقم. نفس القالب كل أسبوع لأرض جديدة.",
+ shots:[["0–3","المستشار واقف بالأرض وبيحكي للكاميرا","أرض سكنية بجفنا… خلّيني أفرجيك ياها بدقيقة"],["3–12","مشي بالأرض: المساحة والحدود","المساحة [__] متر، وعلى شارعين"],["12–22","الإطلالة والخدمات","إطلالة مفتوحة، والكهربا والمي واصلين"],["22–35","نسخة الكوشان بإيده","كوشان طابو، وجاهزة للتنازل"],["35–48","السعر مكتوب على الشاشة","السعر [__] دينار، والتقسيط متاح"],["48–60","دعوة مباشرة","احجز معاينتك اليوم على واتساب 0599385735"]],
+ cap:"الأرض بدقيقة | أرض سكنية بجفنا · WGR-01\n📐 [__] م² · كوشان طابو · جاهزة للتنازل\n💰 السعر: [__] دينار · التقسيط متاح\nاحجز معاينتك اليوم على واتساب: 0599385735",
+ cta:"حجز معاينة على واتساب",kpi:"15+ رسالة جدّية",prod:"نفس المستشار ونفس الافتتاحية بكل الحلقات. مدة ٦٠ ثانية بالضبط.",ad:"رام الله وقراها، عمر ٢٧–٥٠. ونسخة للمغتربين بتضيف: «المعاينة بالفيديو متاحة»."},
+{w:1,d:1,type:"design",pil:"offer",seg:"res",title:"احسبها معنا",ref:"calc",
+ goal:"تحويل «الأرض غالية» لـ«بقدر عليها» عن طريق عرض القسط الشهري بوضوح.",
+ idea:"بطاقة حسبة بسيطة: سعر الأرض، الدفعة الأولى، مدة التقسيط، والقسط الشهري بخط كبير.",
+ els:["عنوان: «أرضك بقسط شهري»","سعر الأرض","الدفعة الأولى","مدة التقسيط","القسط الشهري بخط كبير","الشعار والرقم"],
+ cap:"بتحسب إنه الأرض بعيدة عن ميزانيتك؟ احسبها معنا 👇\nأرض WGR-01: دفعة أولى [__] دينار، وقسط شهري [__] دينار.\nللتفاصيل والحجز: 0599385735",
+ cta:"رسالة واتساب",kpi:"رسائل عن التقسيط",prod:"⚠️ شروط التقسيط لازم تكون معتمدة من الوطنية."},
+{w:1,d:2,type:"carousel",pil:"sale",seg:"res",title:"٣ أسباب ليش هاي الأرض",ref:"reasons",
+ goal:"تلخيص مزايا الأرض السكنية بثلاث نقاط بتقنع بسرعة، وتحويل المهتمين لرسائل.",
+ idea:"كاروسيل من ٤ شرائح: الغلاف، وكل سبب بشريحة، وشريحة أخيرة للحجز.",
+ els:["الغلاف: «٣ أسباب ليش هاي الأرض»","السبب ١: كوشان طابو وجاهزة للتنازل","السبب ٢: قريبة من مركز المدينة","السبب ٣: تقسيط بدفعة أولى مريحة","الأخيرة: «احجز معاينتك» والرقم"],
+ cap:"٣ أسباب بتخلّي أرض WGR-01 من أحسن الخيارات هالشهر 👇\nاسحب وشوف، وإذا عجبتك احجز معاينتك: 0599385735",
+ cta:"حفظ ورسالة",kpi:"حفظ + رسائل"},
+{w:1,d:3,type:"live",pil:"event",seg:"all",title:"بث مباشر من الأرض",img:"olive",ref:"live",
+ goal:"جولة مباشرة بتجاوب على الأسئلة لحظياً وبتحجز معاينات مباشرة من التعليقات.",
+ idea:"بث كل جمعة من أرض مختلفة: جولة ١٠ دقايق، وبعدها أسئلة وأجوبة، وحجز مواعيد مباشر.",
+ shots:[["0–2د","ترحيب وتعريف بالأرض","أهلاً فيكم، اليوم معنا من أرض [المنطقة]"],["2–8د","جولة بالأرض مع المعلومات","المساحة، الحدود، الخدمات، والسند"],["8–15د","قراءة التعليقات والرد عليها","ابعتوا أسئلتكم وبجاوب هلّق"],["15–18د","السعر وطرق الدفع","السعر [__] والتقسيط متاح"],["18–20د","دعوة للحجز","اكتب «معاينة» بالتعليقات وبنتواصل معك"]],
+ cap:"بث مباشر الجمعة الساعة [__] من أرض [المنطقة] 🔴\nجولة كاملة، وأسئلة وأجوبة، وحجز معاينات مباشر.\nفعّل التنبيه عشان ما يفوتك.",
+ cta:"كتابة «معاينة» بالتعليقات",kpi:"مشاهدين مباشرين + طلبات معاينة",prod:"موبايل على ستاند، وميكروفون خارجي، وشخص تاني بيقرأ التعليقات."},
+{w:2,d:0,type:"reel",pil:"sale",seg:"all",title:"قديش سعر المتر هون؟",img:"aerial-plot",ref:"price",
+ goal:"التميّز بالوضوح: نجاوب على السعر مباشرة بدل «السعر بالخاص»، وهيك بتجي رسائل جدّية.",
+ idea:"سؤال حقيقي من التعليقات، والمستشار بيجاوب بالرقم وبيشرح شو بيأثر على السعر.",
+ shots:[["0–3","لقطة شاشة لسؤال من متابع","قديش سعر المتر بهالمنطقة؟"],["3–10","المستشار بالأرض","سؤال منيح… وبنجاوبك بصراحة"],["10–18","السعر على الشاشة","سعر المتر هون [__] دينار"],["18–26","شو بيأثر على السعر","الشارع، الإطلالة، ونوع السند"],["26–30","دعوة","بدك أسعار منطقتك؟ ابعتلنا على واتساب"]],
+ cap:"«قديش سعر المتر؟» سؤال بيوصلنا كل يوم، والجواب عنا واضح 👇\nأرض WGR-0X: سعر المتر [__] دينار.\nبدك أسعار منطقة معينة؟ ابعتلنا: 0599385735",
+ cta:"رسالة بسؤال عن منطقة",kpi:"رسائل جدّية فيها ميزانية",prod:"⚠️ السعر من الوطنية ومعتمد قبل النشر."},
+{w:2,d:1,type:"reel",pil:"sale",seg:"com",title:"الأرض بدقيقة · أرض تجارية",img:"highway",ref:"minute",ep:"٢",
+ goal:"بيع الأرض التجارية لأصحاب الشركات بالأرقام اللي بتهمهم: الواجهة، الشارع، والوصول.",
+ idea:"نفس قالب السلسلة، بس المعلومات تشغيلية: واجهة، عرض شارع، دخول شاحنات، ومسافة للمدينة.",
+ shots:[["0–3","المستشار على الشارع الرئيسي","أرض تجارية… بدقيقة بتعرف كل شي عنها"],["3–15","لقطة الواجهة والشارع","واجهة [٤٠] متر على شارع [٢٠] متر"],["15–28","حركة شاحنات","دخول وطلوع الشاحنات سهل"],["28–40","خريطة المسافات","[__] كم عن مركز المدينة"],["40–50","السعر","السعر [__] دينار"],["50–60","دعوة","لصاحب المشروع: احجز معاينة اليوم"]],
+ cap:"الأرض بدقيقة | أرض تجارية · WGR-02\n🏭 [__] م² · واجهة [__]م · شارع رئيسي\nمناسبة لمستودع أو مقر شركة.\n💰 السعر: [__] دينار · للحجز: 0599385735",
+ cta:"حجز معاينة",kpi:"رسائل من أصحاب أعمال",ad:"رام الله والبيرة لحد ٤٠ كم، عمر ٢٨–٥٥، أصحاب أعمال، لوجستيات وتجارة جملة."},
+{w:2,d:2,type:"design",pil:"offer",seg:"all",title:"ضمان الأوراق",ref:"guarantee",
+ goal:"كسر أكبر خوف عند المشتري (مشاكل الأوراق) بضمان واضح بيسرّع القرار.",
+ idea:"تصميم رسمي فيه وعد واحد: إذا طلع أي خلل بالأوراق قبل التنازل، العربون برجع كامل.",
+ els:["عنوان: «ضمان الوطنية»","الوعد بخط كبير","«فحص كامل للسند قبل التنازل»","زر: «اسأل عن الضمان»","الشعار"],
+ cap:"خايف من مشاكل الأوراق؟ معك حق، ولهيك عنا ضمان واضح:\nإذا طلع أي خلل بالأوراق قبل التنازل، عربونك برجعلك كامل.\nاسأل عن التفاصيل: 0599385735",
+ cta:"سؤال عن الضمان",kpi:"رسائل + حفظ",prod:"⚠️ بدها موافقة الوطنية على الضمان وشروطه قبل النشر."},
+{w:2,d:3,type:"reel",pil:"trust",seg:"all",title:"شو حكوا زباينّا",img:"family",ref:"testimonial",
+ goal:"إثبات اجتماعي سريع بـ١٥ ثانية بيطمّن المترددين.",
+ idea:"زبون حقيقي بيحكي جملتين عن تجربته، مع لقطة إله على أرضه.",
+ shots:[["0–4","الزبون واسمه تحت الشاشة","كنت خايف من موضوع الأوراق…"],["4–9","لقطة للزبون مع عيلته بالأرض","بس فحصوا كل شي قبل ما أدفع"],["9–13","لقطة قريبة","وخلال [__] يوم كان التنازل جاهز"],["13–15","الشعار","الوطنية العقارية · 0599385735"]],
+ cap:"«فحصوا كل شي قبل ما أدفع، وخلال [__] يوم كان التنازل جاهز.»\nشكراً [اسم الزبون] على ثقتك 🌿\nبدك تكون الجاي؟ 0599385735",
+ cta:"رسائل",kpi:"مشاهدة كاملة + رسائل",prod:"⚠️ موافقة مكتوبة من الزبون."},
+{w:3,d:0,type:"design",pil:"event",seg:"all",title:"يوم المعاينة المفتوح",ref:"openday",
+ goal:"تجميع المهتمين بيوم واحد بالأرض، لأنه أقوى فرصة لإغلاق صفقات.",
+ idea:"إعلان رسمي لحدث: سبت واحد من ١٠ الصبح لـ ٢ الظهر، فريق الوطنية بيستقبل الناس بالأراضي مع قهوة.",
+ els:["التاريخ والساعة","العنوان: «يوم المعاينة المفتوح»","«شوف الأراضي بعينك، واسأل الفريق مباشرة»","«قهوة علينا ☕»","زر: «سجّل حضورك على واتساب»"],
+ cap:"يوم المعاينة المفتوح 📍\nالسبت [التاريخ] من ١٠ الصبح لـ ٢ الظهر.\nشوف الأراضي بعينك، واسأل فريق الوطنية عن الأسعار والتقسيط والأوراق.\nسجّل حضورك على واتساب: 0599385735",
+ cta:"تسجيل حضور",kpi:"40+ تسجيل",prod:"تأكيد التسجيل برسالة، وتذكير قبلها بيوم."},
+{w:3,d:1,type:"reel",pil:"sale",seg:"inv",title:"الأرض بدقيقة · أرض استثمارية",img:"fields",ref:"minute",ep:"٣",
+ goal:"بيع الأرض الاستثمارية للمستثمرين بمعلومات النمو والسعر.",
+ idea:"نفس قالب السلسلة، مع رسم بسيط لتطور سعر المتر بالمنطقة.",
+ shots:[["0–3","المستشار بالأرض","أرض استثمارية… خلّيني أحكيلك ليش هي فرصة"],["3–15","لقطة جوية للمنطقة","منطقة فيها مشاريع جديدة"],["15–30","رسم تطور السعر","سعر المتر من [__] لـ [__] خلال [__] سنين"],["30–42","السند والمساحة","[__] متر، كوشان طابو"],["42–52","السعر","السعر [__] دينار"],["52–60","دعوة","للمستثمرين: احجز اجتماع اليوم"]],
+ cap:"الأرض بدقيقة | أرض استثمارية · WGR-03\n📈 سعر المتر بالمنطقة من [__] لـ [__] خلال [__] سنين\n📐 [__] م² · كوشان طابو · السعر [__] دينار\nللمستثمرين: 0599385735",
+ cta:"حجز اجتماع",kpi:"رسائل مستثمرين",prod:"⚠️ أرقام النمو موثّقة من الوطنية.",ad:"عمر ٣٠–٦٠، استثمار وعقارات، فلسطين والخليج."},
+{w:3,d:2,type:"reel",pil:"sale",seg:"all",title:"بدك بيت؟ ولا استثمار؟",img:"aerial-plot",ref:"versus",
+ goal:"مساعدة المتردد يختار بين أرضين حسب هدفه، وتحويله لرسالة.",
+ idea:"شاشة مقسومة: أرض للبيت فوق، وأرض للاستثمار تحت. المستشار بيشرح لمين كل وحدة.",
+ shots:[["0–3","الشاشة المقسومة","بدك بيت؟ ولا استثمار؟"],["3–12","الأرض السكنية","للبيت: هاي الأرض، هادية وقريبة من المدارس"],["12–21","الأرض الاستثمارية","للاستثمار: هاي، بمنطقة عم تكبر"],["21–27","السعرين على الشاشة","[__] دينار · [__] دينار"],["27–30","دعوة","احكيلنا هدفك وبنرشحلك الأنسب"]],
+ cap:"بدك بيت ولا استثمار؟ 🤔\n🏠 للبيت: WGR-01 · [__] دينار\n📈 للاستثمار: WGR-03 · [__] دينار\nاحكيلنا هدفك وبنرشحلك الأنسب: 0599385735",
+ cta:"رسالة بالهدف",kpi:"رسائل"},
+{w:3,d:3,type:"design",pil:"event",seg:"all",title:"تذكير: بكرا يوم المعاينة",ref:"reminder",
+ goal:"رفع نسبة الحضور ليوم المعاينة، وجذب آخر المترددين.",
+ idea:"تصميم عدّاد بسيط: بكرا، الساعة ١٠، و٣ أراضي.",
+ els:["كلمة «تذكير»","العنوان: «بكرا يوم المعاينة»","عدّاد: يوم · الساعة · عدد الأراضي","الموقع والرقم"],
+ cap:"تذكير: بكرا يوم المعاينة المفتوح ⏰\nمن ١٠ الصبح بـ[الموقع]. ٣ أراضي، وفريق الوطنية كامل موجود.\nلسا ما سجلت؟ ابعتلنا هلّق: 0599385735",
+ cta:"تسجيل آخر لحظة",kpi:"تسجيلات إضافية"},
+{w:4,d:0,type:"reel",pil:"event",seg:"all",title:"لقطات من يوم المعاينة",img:"green",ref:"recap",
+ goal:"تحويل يوم المعاينة لإثبات اجتماعي: ناس حقيقيين، وأسئلة، وحجوزات.",
+ idea:"ريل سريع من الحدث: الوصول، الجولات، القهوة، والمصافحات.",
+ shots:[["0–3","الناس واصلين للأرض","هيك كان يوم المعاينة المفتوح"],["3–10","جولات مع فريق الوطنية","[__] زائر شافوا الأراضي بعينهم"],["10–17","أسئلة وأجوبة","أسئلة عن الأسعار والتقسيط والأوراق"],["17–24","مصافحة وعربون","وفي ناس حجزت أرضها بنفس اليوم"],["24–30","دعوة","فاتك اليوم؟ احجز معاينة خاصة"]],
+ cap:"شكراً لكل اللي شرّفونا بيوم المعاينة المفتوح 🌿\n[__] زائر، وأسئلة كتير، وحجوزات بنفس اليوم.\nفاتك؟ احجز معاينة خاصة: 0599385735",
+ cta:"حجز معاينة خاصة",kpi:"رسائل جديدة",prod:"⚠️ موافقة الحضور على الظهور بالفيديو."},
+{w:4,d:1,type:"design",pil:"sale",seg:"all",title:"ضايل قطعتين بس",ref:"scarcity",
+ goal:"تسريع قرار المترددين بندرة حقيقية.",
+ idea:"شبكة قطع المشروع: المباعة معلّمة، والمتاحة ظاهرة.",
+ els:["اسم المشروع","شبكة القطع: مباعة ومتاحة","«ضايل قطعتين بس»","الرقم"],
+ cap:"تحديث مشروع [الاسم]: ضايل قطعتين بس من أصل [__].\nإذا كنت ناوي، هلّق الوقت المناسب.\nللحجز: 0599385735",
+ cta:"حجز",kpi:"رسائل حجز",prod:"⚠️ ننشره بس إذا الأرقام صحيحة 100٪."},
+{w:4,d:2,type:"design",pil:"offer",seg:"all",title:"جيب صاحبك",ref:"referral",
+ goal:"تحويل الزباين الحاليين لمصدر زباين جداد.",
+ idea:"برنامج إحالة رسمي: إذا جبت زبون واشترى، إلك مكافأة.",
+ els:["عنوان: «بتعرف حدا بدوّر على أرض؟»","المكافأة","طريقة المشاركة: ابعت اسمه ورقمه","الشعار"],
+ cap:"بتعرف حدا بدوّر على أرض؟ 🌿\nعرّفه علينا، وإذا اشترى من خلالك إلك [المكافأة].\nابعتلنا اسمه ورقمه على واتساب: 0599385735",
+ cta:"إحالة",kpi:"عدد الإحالات",prod:"⚠️ المكافأة وشروطها بدها موافقة الوطنية."},
+{w:4,d:3,type:"design",pil:"trust",seg:"all",title:"تمّ البيع",ref:"sold",
+ goal:"إثبات بيع حقيقي بيقفل الشهر وبيحفّز اللي لسا مترددين.",
+ idea:"صورة حقيقية للتسليم، مع «تمّ البيع» واسم الزبون (بموافقته).",
+ els:["صورة تسليم أو مصافحة حقيقية","«تمّ البيع ✓»","اسم الزبون ونوع الأرض والمنطقة","الشعار"],
+ cap:"تمّ البيع ✓ مبروك لـ[اسم الزبون] أرضه الجديدة بـ[المنطقة] 🌿\nالجاي إلك؟ تواصل معنا: 0599385735",
+ cta:"تفاعل ورسائل",kpi:"تفاعل + رسائل",prod:"⚠️ موافقة الزبون."}
+];
+POSTS.forEach(p=>{if(p.type==="live")p.isVideo=true;if(p.type==="reel")p.isVideo=true;});
+
+const tagHTML=s=>`<span class="chip ${SEG[s].c}">${SEG[s].n}</span>`;
+const pilHTML=p=>`<span class="chip" style="color:${PIL[p].c}">${PIL[p].n}</span>`;
+const counts={};POSTS.forEach(p=>counts[p.pil]=(counts[p.pil]||0)+1);
+document.getElementById("mixbar").innerHTML=Object.keys(PIL).map(k=>`<div style="flex:${counts[k]};background:${PIL[k].c}">${PIL[k].n} · ${counts[k]}</div>`).join("");
+document.getElementById("legend").innerHTML=Object.keys(PIL).map(k=>`<span style="--c:${PIL[k].c}">${PIL[k].n}: ${Math.round(counts[k]/POSTS.length*100)}٪</span>`).join("");
+
+const OFFERS=[
+ {t:"يوم المعاينة المفتوح",d:"سبت واحد بالشهر من ١٠ لـ ٢، فريق الوطنية بالأراضي مع قهوة.",s:"«شوف الأراضي بعينك، واسأل الفريق مباشرة.»",f:0},
+ {t:"عربون الحجز",d:"عربون بسيط بيثبّت الأرض للزبون ٧ أيام لحد ما يفحص ويقرر.",s:"«ثبّت أرضك بعربون، وقرّر وإنت مرتاح.»",f:1},
+ {t:"ضمان الأوراق",d:"إذا طلع أي خلل بالأوراق قبل التنازل، العربون برجع كامل.",s:"«عربونك برجعلك كامل إذا طلع أي خلل.»",f:1},
+ {t:"فحص أوراق مجاني",d:"حتى للي بدهم يشتروا من برّا الوطنية. بيجيب زباين وثقة.",s:"«قبل ما تشتري أي أرض، افحص أوراقها عنا مجاناً.»",f:1},
+ {t:"جيب صاحبك",d:"مكافأة لكل زبون بيجيب زبون تاني اشترى.",s:"«عرّفه علينا، وإلك [المكافأة].»",f:1},
+ {t:"التقسيط",d:"دفعة أولى وقسط شهري واضحين لكل أرض.",s:"«أرضك بقسط شهري [__] دينار.»",f:1}
+];
+document.getElementById("offerlist").innerHTML=OFFERS.map((o,i)=>`<article class="offer"><b class="n">العرض ${["١","٢","٣","٤","٥","٦"][i]}</b><h4>${o.t}</h4><p>${o.d}</p><div class="say">${o.s}</div><span class="flag ${o.f?"":"ok2"}">${o.f?"بدها موافقة الوطنية":"جاهز للتنفيذ"}</span></article>`).join("");
+
+const AUD=[
+ {s:"res",c:"var(--res)",who:"عائلات وموظفين بدهم يبنوا",care:"السعر والقسط الشهري، والقرب من المدارس",tone:"«أرضك لبيت العيلة، بقسط مريح»",ad:"رام الله وقراها، ٢٧–٥٠",posts:"الأرض بدقيقة ١ · احسبها معنا · ٣ أسباب"},
+ {s:"com",c:"var(--com)",who:"أصحاب شركات وتجار",care:"الواجهة والشارع ودخول الشاحنات",tone:"«وفّر الإيجار وملّك مشروعك»",ad:"أصحاب أعمال، لوجستيات",posts:"الأرض بدقيقة ٢"},
+ {s:"inv",c:"var(--inv)",who:"مستثمرين",care:"سعر المتر ونمو المنطقة",tone:"«اشتري بمنطقة عم تكبر»",ad:"٣٠–٦٠، فلسطين والخليج",posts:"الأرض بدقيقة ٣ · بيت ولا استثمار؟"},
+ {s:"dia",c:"var(--dia)",who:"مغتربين بالخليج وأمريكا",care:"المعاينة عن بعد وضمان الأوراق",tone:"«معاينة بالفيديو، وأوراق مضمونة»",ad:"نسخ خاصة من كل ريل بيع",posts:"البث المباشر · ضمان الأوراق"}
+];
+document.getElementById("aud").innerHTML=AUD.map(a=>`<article class="acard" style="--c:${a.c}"><h3>${SEG[a.s].n}</h3><dl><dt>الزبون</dt><dd>${a.who}</dd><dt>شو بيحسم قراره</dt><dd>${a.care}</dd><dt>الرسالة</dt><dd>${a.tone}</dd><dt>الإعلان</dt><dd>${a.ad}</dd><dt>منشوراته</dt><dd>${a.posts}</dd></dl></article>`).join("");
+
+const F=[["all","الكل"],["video","ريلز وبث"],["design","تصاميم"],["sale","بيع مباشر"],["offer","عروض"],["event","معاينة وبث"],["trust","ثقة"],["res","سكنية"],["com","تجارية"],["inv","استثمارية"]];
+let cur="all";const fEl=document.getElementById("filters");
+fEl.innerHTML=F.map(f=>`<button type="button" data-f="${f[0]}" aria-pressed="${f[0]==="all"}">${f[1]}</button>`).join("");
+fEl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.f;fEl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));document.querySelectorAll(".post").forEach(el=>el.classList.toggle("dim",!match(POSTS[+el.dataset.i])));});
+function match(p){if(cur==="all")return true;if(cur==="video")return !!p.isVideo;if(cur==="design")return !p.isVideo;if(PIL[cur])return p.pil===cur;return p.seg===cur;}
+const WK=["الإطلاق","الأسعار","المعاينة","الحسم"];
+let cal=`<div class="dh"></div>`+DAYS.map(d=>`<div class="dh">${d}</div>`).join("");
+for(let w=1;w<=4;w++){cal+=`<div class="wk">الأسبوع ${["الأول","التاني","التالت","الرابع"][w-1]}<small>${WK[w-1]}</small></div>`;
+  for(let d=0;d<4;d++){const i=POSTS.findIndex(p=>p.w===w&&p.d===d),p=POSTS[i];
+  cal+=`<button type="button" class="post" data-i="${i}" aria-haspopup="dialog"><span class="ty"><span>${TYPE[p.type]}</span><span class="dayname">${DAYS[d]}</span></span><h4>${p.title}</h4><span class="go">${p.goal.split("،")[0].split(":")[0]}</span><span class="tags">${tagHTML(p.seg)}${pilHTML(p.pil)}</span></button>`;}}
+const calEl=document.getElementById("cal");calEl.innerHTML=cal;
+calEl.addEventListener("click",e=>{const b=e.target.closest(".post");if(b)openPost(+b.dataset.i);});
+
+function mockFor(p){
+  if(p.isVideo)return `<div class="phone">${I(p.img)}<div class="shade"></div>${M[p.ref](p)}<div class="bar"><i></i></div><div class="rl">${p.type==="live"?"Live":"Reels"}</div><div class="ov"><span>${p.shots[0][2]}</span></div><div class="side"><span>♡<small>٢٫١K</small></span><span>💬<small>١٤٦</small></span><span>➤</span></div><div class="who"><i>${tree("#173A2A")}</i><span><b>الوطنية العقارية</b> · متابعة<br><small>♫ صوت أصلي</small></span></div></div>`;
+  return M[p.ref]();
+}
+document.getElementById("refgrid").innerHTML=POSTS.map((p,i)=>`<button type="button" class="ref" data-i="${i}"><div class="stage">${mockFor(p)}</div><h4>${p.title}</h4><small>${TYPE[p.type]} · الأسبوع ${p.w} · ${DAYS[p.d]}</small></button>`).join("");
+document.getElementById("refgrid").addEventListener("click",e=>{const b=e.target.closest(".ref");if(b)openPost(+b.dataset.i);});
+
+const dlg=document.getElementById("dlg"),body=document.getElementById("dlgBody");let timer=null;
+function openPost(i){
+  const p=POSTS[i];stop();const vid=!!p.isVideo;
+  const list=vid?`<div class="blk"><div class="row" style="justify-content:space-between"><h4>السكربت مشهد بمشهد</h4><button type="button" class="btn" id="play">▶ شغّل الستوري بورد</button></div><ol class="shots" id="shots">${p.shots.map(s=>`<li><span class="t">${s[0]}${p.type==="live"?"":"ث"}</span><div><div class="v">${s[1]}</div>${s[2]?`<div class="o">على الشاشة: «${s[2]}»</div>`:""}</div></li>`).join("")}</ol></div>`
+    :`<div class="blk"><h4>${p.type==="carousel"?"الشرائح":"عناصر التصميم"}</h4><ul style="margin:0;padding-right:20px;display:flex;flex-direction:column;gap:6px">${p.els.map(x=>`<li>${x}</li>`).join("")}</ul></div>`;
+  body.innerHTML=`<div class="dl-h"><div><h3 id="dlgTitle">${p.title}</h3><div class="meta"><span>الأسبوع ${["الأول","التاني","التالت","الرابع"][p.w-1]} · ${DAYS[p.d]}</span><span class="chip c-all">${TYPE[p.type]}</span>${tagHTML(p.seg)}${pilHTML(p.pil)}</div></div><button type="button" class="x" id="closeDlg" aria-label="إغلاق">×</button></div>
+  <div class="dl-b"><div class="mock">${mockFor(p)}<small style="color:var(--dim);font-size:12px">ريفرنس توضيحي · التنفيذ بصور حقيقية</small></div>
+  <div class="col"><div class="goal"><h4>الهدف</h4><p>${p.goal}</p></div><div class="blk"><h4>الفكرة</h4><p>${p.idea}</p></div>${list}
+  <div class="blk"><div class="row" style="justify-content:space-between"><h4>الكابشن المقترح</h4><button type="button" class="btn ghost" id="copy">نسخ الكابشن</button></div><div class="cap" id="capt">${p.cap}</div></div>
+  <div class="kv"><div><h5>الدعوة للتحرك</h5><p>${p.cta}</p></div><div><h5>مقياس النجاح</h5><p>${p.kpi}</p></div>${p.prod?`<div><h5>ملاحظات</h5><p>${p.prod}</p></div>`:""}${p.ad?`<div><h5>استهداف الإعلان</h5><p>${p.ad}</p></div>`:""}</div></div></div>`;
+  dlg.showModal();
+  document.getElementById("closeDlg").onclick=()=>dlg.close();
+  document.getElementById("copy").onclick=function(){const b=this;const ok=()=>{b.textContent="انتسخ ✓";setTimeout(()=>b.textContent="نسخ الكابشن",1600)};const sel=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById("capt"));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="النص محدد · انسخيه"};try{navigator.clipboard.writeText(p.cap).then(ok).catch(sel)}catch(e){sel()}};
+  if(vid)document.getElementById("play").onclick=()=>play(p);
+}
+function play(p){stop();const lis=[...document.querySelectorAll("#shots li")],ov=body.querySelector(".phone .ov span"),bar=body.querySelector(".phone .bar i");let k=0;
+  const step=()=>{lis.forEach((l,j)=>l.classList.toggle("on",j===k));ov.textContent=p.shots[k][2];bar.style.width=((k+1)/p.shots.length*100)+"%";k++;if(k>=p.shots.length){clearInterval(timer);timer=null;}};
+  step();timer=setInterval(step,1900);}
+function stop(){if(timer){clearInterval(timer);timer=null;}}
+dlg.addEventListener("close",stop);dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close();});
+
+const NEEDS=["تفاصيل وأسعار الأراضي التلاتة مع الرقم المرجعي","مستشار ثابت يطلع بسلسلة «الأرض بدقيقة» والبث","موافقة على عروض: العربون، ضمان الأوراق، فحص الأوراق، جيب صاحبك","شروط التقسيط المعتمدة","تاريخ ومكان يوم المعاينة المفتوح","رقم واتساب بيزنس مع كتالوج للأراضي","شخص مسؤول يرد على واتساب خلال ٥ دقايق","زبون يوافق على الشهادة كتابياً","ميزانية الإعلانات الشهرية","جدول متابعة الزباين (بنجهّزه نحنا)"];
+let saved={};try{saved=JSON.parse(localStorage.getItem("ardak-needs")||"{}")}catch(e){}
+const nl=document.getElementById("needlist");
+nl.innerHTML=NEEDS.map((n,i)=>`<label for="need${i}"><input type="checkbox" id="need${i}" ${saved[i]?"checked":""}><span>${n}</span></label>`).join("");
+const prog=()=>{document.getElementById("prog").textContent=`وصل ${nl.querySelectorAll("input:checked").length} من ${NEEDS.length}`;};
+nl.addEventListener("change",e=>{saved[e.target.id.replace("need","")]=e.target.checked;try{localStorage.setItem("ardak-needs",JSON.stringify(saved))}catch(err){}prog();});prog();
+
+const links=[...document.querySelectorAll("nav.top a")];
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id));}),{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("section.sec").forEach(s=>io.observe(s));
+})();
+</script>

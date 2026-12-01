@@ -1,0 +1,591 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>أرضٌ تبقى · الوطنية العقارية</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+/* Layout: a formal property dossier — paper ground, green ink, gold hairlines, numbered file tabs; same interactive calendar as «جذور», official tone */
+:root{
+  --bg:#F3F0E7; --paper:#FFFFFF; --paper2:#FAF8F2;
+  --ink:#14261C; --muted:#4A5B50; --dim:#6F7F73;
+  --green:#173A2A; --green2:#22513B; --gold:#A8812F; --goldf:#D4AF5A; --gold2:#EBD18F;
+  --line:rgba(23,58,42,.14); --line2:rgba(23,58,42,.08);
+  --res:#2F7A4C; --com:#B07714; --inv:#2E5E8C; --dia:#7A4FA0;
+  --display:'Cairo',Tahoma,sans-serif; --body:'Tajawal',Tahoma,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.75}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--green)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3,h4{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.3;font-weight:700}
+p{margin:0}
+button{font-family:var(--body);cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* hero */
+.hero{position:relative;background:var(--green);color:#F3EEDF;overflow:hidden}
+.hero .wrap{position:relative;z-index:1;padding-block:64px 52px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.hero .photo{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/3;border:1px solid rgba(212,175,90,.5);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.hero .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .photo .cap{position:absolute;bottom:0;left:0;right:0;padding:10px 14px;font-size:13px;background:linear-gradient(0deg,rgba(16,37,27,.85),transparent);color:#EBD18F}
+.fileno{font-size:13px;letter-spacing:.06em;color:var(--gold2);display:flex;gap:14px;flex-wrap:wrap}
+.fileno span{border:1px solid rgba(212,175,90,.45);padding:2px 10px;border-radius:3px}
+.hero h1{font-size:clamp(56px,9vw,104px);color:var(--goldf);line-height:1.1;margin-top:18px;font-weight:800}
+.hero .sub{font-family:var(--display);font-size:clamp(19px,2.3vw,24px);margin-top:10px;font-weight:600}
+.hero .tag{font-size:17px;color:#C9D7CB;margin-top:16px;max-width:40ch}
+.stats{display:flex;gap:0;flex-wrap:wrap;margin-top:28px;border-top:1px solid rgba(212,175,90,.4);border-bottom:1px solid rgba(212,175,90,.4)}
+.stat{padding:12px 20px 12px 24px;border-left:1px solid rgba(212,175,90,.25)}
+.stat:last-child{border-left:0}
+.stat b{display:block;font-family:var(--display);font-size:30px;color:var(--gold2);line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:#C9D7CB}
+
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(243,240,231,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:2px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+nav.top a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 12px;border-radius:4px;white-space:nowrap;font-weight:500}
+nav.top a:hover,nav.top a.on{color:#F3EEDF;background:var(--green)}
+
+section.sec{padding-block:72px;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:120px 1fr;gap:24px;margin-bottom:34px;align-items:start}
+.tab{font-family:var(--display);font-size:13px;color:var(--gold);border-top:3px solid var(--gold);padding-top:8px;font-weight:700}
+.sec-head h2{font-size:clamp(28px,3.6vw,40px);color:var(--green)}
+.sec-head p{color:var(--muted);font-size:17px;margin-top:8px;max-width:68ch}
+
+/* idea */
+.idea{display:grid;grid-template-columns:1.1fr 1fr;gap:36px}
+.quote{background:var(--paper);border:1px solid var(--line);border-right:5px solid var(--goldf);padding:28px 30px}
+.quote p{font-family:var(--display);font-size:clamp(24px,3vw,34px);line-height:1.55;color:var(--green);font-weight:700}
+.quote small{display:block;margin-top:12px;color:var(--dim);font-size:14px}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pl{background:var(--paper);border:1px solid var(--line);padding:16px 18px}
+.pl b{font-family:var(--display);color:var(--gold);font-size:13px}
+.pl h4{font-size:17px;color:var(--green);margin-top:2px}
+.pl p{font-size:14.5px;color:var(--muted)}
+.mix{margin-top:36px;display:flex;flex-direction:column;gap:10px}
+.mixbar{display:flex;height:40px;overflow:hidden;border:1px solid var(--line)}
+.mixbar div{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#FFFFFF;min-width:0;white-space:nowrap;overflow:hidden}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;background:var(--c);margin-left:6px}
+
+/* audience */
+.aud{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.acard{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--c);padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.acard h3{font-size:20px;color:var(--green)}
+.acard dl{margin:0;display:flex;flex-direction:column;gap:8px}
+.acard dt{font-size:12px;color:var(--c);font-weight:700}
+.acard dd{margin:0;font-size:14.5px;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:2px 9px;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.c-res{color:var(--res)} .c-com{color:var(--com)} .c-inv{color:var(--inv)} .c-all{color:var(--green)} .c-dia{color:var(--dia)}
+
+/* calendar */
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{background:var(--paper);color:var(--muted);border:1px solid var(--line);padding:7px 14px;border-radius:4px;font-size:14px}
+.filters button[aria-pressed="true"]{background:var(--green);color:#F3EEDF;border-color:var(--green);font-weight:700}
+.cal{display:grid;grid-template-columns:96px repeat(4,1fr);gap:10px}
+.cal .dh{font-size:13px;color:var(--dim);text-align:center;font-weight:700}
+.cal .wk{font-family:var(--display);color:var(--green);display:flex;flex-direction:column;justify-content:center;font-size:15px;line-height:1.35;font-weight:700;border-right:3px solid var(--goldf);padding-right:10px}
+.cal .wk small{font-family:var(--body);color:var(--gold);font-size:12.5px;font-weight:700}
+.post{background:var(--paper);border:1px solid var(--line);padding:14px;text-align:right;color:var(--ink);display:flex;flex-direction:column;gap:8px;min-height:156px;transition:transform .2s,box-shadow .2s,opacity .25s;min-width:0}
+.post:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(23,58,42,.12);border-color:var(--gold)}
+.post.dim{opacity:.25}
+.post .ty{font-size:12px;color:var(--gold);display:flex;justify-content:space-between;gap:6px;font-weight:700}
+.post h4{font-size:16.5px;line-height:1.4;color:var(--green)}
+.post .go{font-size:13px;color:var(--muted);line-height:1.55}
+.post .tags{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap}
+.dayname{display:none}
+
+/* refs */
+.refs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ref{background:var(--paper);border:1px solid var(--line);padding:12px;display:flex;flex-direction:column;gap:8px;text-align:right;color:var(--ink);min-width:0}
+.ref:hover{border-color:var(--gold)}
+.ref .stage{display:grid;place-items:center;aspect-ratio:3/4;width:100%;background:#E9E4D6;overflow:hidden}
+.ref .stage>*{transform:scale(.6)}
+.ref h4{font-size:15px;color:var(--green)}
+.ref small{color:var(--dim);font-size:12px}
+
+/* identity */
+.idgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:var(--paper);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.panel h3{font-size:19px;color:var(--green)}
+.sw{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.sw div{padding:12px;min-height:80px;display:flex;flex-direction:column;justify-content:flex-end;font-size:12px}
+.sw b{font-size:14px}
+.voice{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.voice div{border:1px solid var(--line);padding:12px}
+.voice h5{margin:0 0 6px;font-size:13px;font-family:var(--display)}
+.voice p{font-size:14px;color:var(--muted)}
+.ok{color:var(--res)} .no{color:#A33A2C}
+.dd{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dd ul{margin:0;padding:0 18px 0 0;display:flex;flex-direction:column;gap:6px;font-size:14.5px;color:var(--muted)}
+.dd h4{font-size:15px;margin-bottom:6px}
+
+/* campaign, kpi, needs */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);background:var(--paper)}
+.step{padding:22px;display:flex;flex-direction:column;gap:8px;border-left:1px solid var(--line);min-width:0}
+.step:last-child{border-left:0}
+.step b{font-family:var(--display);font-size:13px;color:var(--gold)}
+.step h4{font-size:17px;color:var(--green)}
+.step p{font-size:14.5px;color:var(--muted)}
+.tbl{overflow-x:auto;border:1px solid var(--line);background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+th,td{padding:14px 16px;text-align:right;border-bottom:1px solid var(--line2)}
+th{font-family:var(--display);font-weight:700;color:#F3EEDF;background:var(--green);font-size:14.5px}
+td{color:var(--muted)} td b{color:var(--ink);font-variant-numeric:tabular-nums}
+.needs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.needs label{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);padding:13px 15px;cursor:pointer;font-size:15px}
+.needs input{accent-color:var(--green);width:18px;height:18px;margin-top:4px;flex:none}
+.needs label:has(input:checked){border-color:var(--res)}
+.needs label:has(input:checked) span{color:var(--dim);text-decoration:line-through}
+.prog{font-size:14px;color:var(--muted);margin-bottom:12px}
+footer{padding-block:36px;color:var(--dim);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+/* dialog */
+dialog{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:0;width:min(1060px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto}
+dialog::backdrop{background:rgba(12,26,19,.6);backdrop-filter:blur(3px)}
+.dl-h{position:sticky;top:0;z-index:2;background:var(--green);color:#F3EEDF;padding:18px 22px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.dl-h h3{font-size:clamp(21px,2.8vw,28px);color:#F3EEDF}
+.dl-h .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;font-size:13px;color:#C9D7CB;align-items:center}
+.dl-h .chip{background:#F3EEDF}
+.x{background:transparent;border:1px solid rgba(243,238,223,.4);color:#F3EEDF;width:38px;height:38px;border-radius:50%;font-size:20px;flex:none}
+.dl-b{padding:22px;display:grid;grid-template-columns:340px 1fr;gap:28px}
+.goal{border:1px solid var(--goldf);background:#FBF6E8;padding:14px 16px}
+.goal h4{font-size:14px;color:var(--gold);margin-bottom:4px}
+.blk{display:flex;flex-direction:column;gap:8px}
+.blk h4{font-size:16px;color:var(--green)}
+.blk p,.blk li{color:var(--muted);font-size:15px}
+.col{display:flex;flex-direction:column;gap:20px;min-width:0}
+.mock{display:flex;flex-direction:column;align-items:center;gap:10px;position:sticky;top:100px;align-self:start}
+.shots{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.shots li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:10px 12px;border:1px solid var(--line);background:var(--paper);transition:background .2s,border-color .2s}
+.shots li.on{border-color:var(--gold);background:#FBF6E8}
+.shots .t{font-size:13px;color:var(--gold);font-weight:700;direction:ltr;text-align:right}
+.shots .v{color:var(--ink);font-size:14.5px}
+.shots .o{color:var(--green2);font-size:13.5px;margin-top:2px;font-weight:500}
+.btn{background:var(--green);color:#F3EEDF;border:0;padding:9px 16px;border-radius:4px;font-weight:700;font-size:14px}
+.btn.ghost{background:transparent;color:var(--green);border:1px solid var(--line)}
+.cap{background:var(--paper);border:1px solid var(--line);padding:12px 14px;white-space:pre-wrap;font-size:15px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kv div{background:var(--paper);border:1px solid var(--line2);padding:12px 14px}
+.kv h5{margin:0 0 4px;font-size:12px;color:var(--gold);font-family:var(--body)}
+.kv p{font-size:14px;color:var(--muted)}
+
+/* ---------- mockups ---------- */
+.logo{display:flex;align-items:center;gap:6px;font-family:var(--display);font-size:10.5px;line-height:1.15;color:#EBD18F;font-weight:700}
+.logo svg{width:20px;height:20px}
+.igpost{width:300px;max-width:100%;background:#FFFFFF;color:#111;border-radius:10px;overflow:hidden;box-shadow:0 18px 44px rgba(20,38,28,.28);font-family:var(--body);text-align:right}
+.igpost .ih{display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:12.5px;font-weight:700;line-height:1.2}
+.igpost .ih small{display:block;font-weight:400;font-size:10.5px;color:#666}
+.igpost .ih .dots{margin-right:auto;color:#444;font-size:10px;letter-spacing:1px}
+.igpost .av{width:30px;height:30px;border-radius:50%;background:#173A2A;display:grid;place-items:center;padding:4px;flex:none;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #D4AF5A}
+.igpost .av svg{width:100%;height:100%}
+.igpost .media{position:relative;aspect-ratio:4/5;overflow:hidden;background:#173A2A}
+.igpost .ia{display:flex;gap:14px;padding:8px 12px 2px;font-size:19px;color:#111}
+.igpost .ia .sv{margin-right:auto}
+.igpost .ic{padding:2px 12px 12px;font-size:12px;color:#222;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.phone{width:260px;max-width:100%;aspect-ratio:9/16;border-radius:30px;border:8px solid #0B1510;background:#000;position:relative;overflow:hidden;box-shadow:0 20px 50px rgba(20,38,28,.35)}
+.phone>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.phone .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.4),transparent 22%,transparent 55%,rgba(0,0,0,.75))}
+.phone .bar{position:absolute;top:10px;left:10px;right:10px;height:3px;background:rgba(255,255,255,.25);border-radius:2px;overflow:hidden;z-index:4}
+.phone .bar i{display:block;height:100%;width:0;background:#fff;transition:width .4s}
+.phone .rl{position:absolute;top:20px;right:14px;z-index:4;color:#fff;font-weight:700;font-size:15px}
+.phone .ov{position:absolute;left:12px;right:12px;bottom:104px;z-index:4;text-align:center;font-family:var(--display);font-size:15.5px;line-height:1.5;color:#fff;font-weight:700}
+.phone .ov span{background:rgba(0,0,0,.62);padding:2px 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.phone .who{position:absolute;bottom:14px;right:12px;left:48px;z-index:4;display:flex;gap:8px;align-items:center;font-size:11.5px;color:#fff;line-height:1.3}
+.phone .who i{width:26px;height:26px;border-radius:50%;background:#F3EEDF;display:grid;place-items:center;flex:none;padding:3px}
+.phone .who small{opacity:.85}
+.phone .side{position:absolute;left:10px;bottom:60px;z-index:4;display:flex;flex-direction:column;gap:12px;color:#fff;font-size:18px;text-align:center}
+.phone .side small{display:block;font-size:10px}
+.lt{position:absolute;z-index:3;right:0;top:46px;background:#173A2A;color:#F3EEDF;padding:6px 12px 6px 16px;border-right:4px solid #D4AF5A;font-size:11.5px;line-height:1.4;max-width:84%}
+.lt b{display:block;font-family:var(--display);font-size:13.5px;color:#EBD18F}
+.chapters{position:absolute;z-index:3;top:46px;left:10px;right:10px;display:flex;gap:4px;flex-wrap:wrap;justify-content:center}
+.chapters span{background:rgba(23,58,42,.85);color:#EBD18F;font-size:10.5px;padding:3px 8px;border:1px solid rgba(212,175,90,.6);font-weight:700}
+.chapters span.on{background:#D4AF5A;color:#14261C}
+.ticker{position:absolute;z-index:3;left:0;right:0;bottom:62px;background:#173A2A;color:#F3EEDF;font-size:11px;display:flex;gap:14px;padding:5px 10px;white-space:nowrap;overflow:hidden;border-top:2px solid #D4AF5A}
+.ticker b{color:#EBD18F}
+.bulletin{position:absolute;z-index:3;top:44px;right:10px;left:10px;background:rgba(23,58,42,.9);border:1px solid #D4AF5A;color:#F3EEDF;padding:8px 10px;font-size:11px}
+.bulletin b{display:block;font-family:var(--display);font-size:14px;color:#EBD18F}
+.spark{display:block;margin-top:6px;width:100%;height:34px}
+.pin2{position:absolute;z-index:3;background:#FFFFFF;color:#173A2A;font-size:10.5px;font-weight:700;padding:2px 7px;border-right:3px solid #D4AF5A;box-shadow:0 2px 8px rgba(0,0,0,.3);white-space:nowrap}
+.split{position:absolute;inset:0;z-index:2}
+.split img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split .b{clip-path:polygon(0 0,100% 0,100% 48%,0 62%)}
+.split .lbl{position:absolute;left:10px;background:rgba(0,0,0,.6);color:#fff;font-size:10.5px;padding:2px 8px;z-index:3}
+.badge{position:absolute;z-index:3;top:46px;left:12px;background:#D4AF5A;color:#14261C;font-family:var(--display);font-weight:800;font-size:12px;padding:3px 10px}
+/* dossier */
+.dos{width:100%;background:#FFFFFF;color:#14261C;font-size:10.5px;box-shadow:0 10px 30px rgba(0,0,0,.3);position:relative}
+.dos .hd{background:#173A2A;color:#F3EEDF;display:flex;justify-content:space-between;align-items:center;padding:7px 10px}
+.dos .hd b{font-family:var(--display);font-size:12.5px;color:#EBD18F}
+.dos .hd small{font-size:9.5px;color:#C9D7CB}
+.dos .ph{position:relative;height:96px}
+.dos .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dos .tag{position:absolute;top:8px;right:8px;color:#fff;font-size:9.5px;font-weight:700;padding:2px 8px}
+.dos table{min-width:0;font-size:10.5px}
+.dos td{padding:4px 10px;border-bottom:1px solid #EEE9DC;color:#14261C}
+.dos td:first-child{color:#6F7F73;width:38%}
+.dos .ft{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;background:#FAF8F2;font-size:9.5px;color:#4A5B50}
+.seal{position:absolute;left:10px;top:118px;width:52px;height:52px;border-radius:50%;border:2px solid #A8812F;color:#A8812F;display:grid;place-items:center;font-family:var(--display);font-size:10px;font-weight:800;transform:rotate(-12deg);background:rgba(255,255,255,.85);text-align:center;line-height:1.1}
+.qr{width:26px;height:26px;background:conic-gradient(#14261C 25%,#fff 0 50%,#14261C 0 75%,#fff 0) 0 0/8px 8px;border:2px solid #14261C}
+.paperbg{position:absolute;inset:0;background:#F6F2E7;padding:20px 18px;display:flex;flex-direction:column;gap:10px;color:#14261C}
+.paperbg .kick{font-size:11px;color:#A8812F;font-weight:700;font-family:var(--display)}
+.paperbg h5{margin:0;font-family:var(--display);font-size:24px;line-height:1.3;color:#173A2A;font-weight:800}
+.paperbg ol{margin:0;padding:0 18px 0 0;font-size:12px;color:#4A5B50;display:flex;flex-direction:column;gap:3px}
+.paperbg .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(23,58,42,.2);padding-top:8px;font-size:10.5px;color:#4A5B50}
+.term{font-family:var(--display);font-size:46px;color:#173A2A;font-weight:800;line-height:1.1}
+.term-en{font-size:11px;color:#A8812F;letter-spacing:.08em;direction:ltr;text-align:right}
+.bars{flex:1;display:flex;align-items:flex-end;gap:18px;padding:0 6px;border-bottom:2px solid #173A2A;min-height:90px}
+.bars div{flex:1;position:relative;display:flex;justify-content:center}
+.bars div span{position:absolute;top:-18px;font-size:10.5px;font-weight:700;white-space:nowrap}
+.bl{display:flex;gap:18px;padding:0 6px;font-size:10.5px;text-align:center;color:#4A5B50}
+.bl span{flex:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr}
+  .aud{grid-template-columns:1fr 1fr}
+  .refs{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:1fr 1fr}
+  .step:nth-child(2){border-left:0}
+  .dl-b{grid-template-columns:1fr}
+  .mock{position:static}
+}
+@media (max-width:760px){
+  .idea,.idgrid,.needs,.pillars{grid-template-columns:1fr}
+  .sec-head{grid-template-columns:1fr;gap:10px}
+  .tab{max-width:120px}
+  .cal{grid-template-columns:1fr}
+  .cal .dh{display:none}
+  .cal .wk{margin-top:18px;flex-direction:row;gap:10px;align-items:baseline}
+  .dayname{display:inline}
+  .refs{grid-template-columns:1fr 1fr}
+  .dd,.kv,.voice{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .aud,.steps,.refs{grid-template-columns:1fr}
+  .step{border-left:0;border-bottom:1px solid var(--line)}
+  section.sec{padding-block:52px}
+}
+</style>
+
+<div dir="rtl" lang="ar">
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="fileno"><span>ملف رقم WGR-2026-01</span><span>خطة المحتوى · الشهر الأول</span><span>النسخة الرسمية</span></div>
+    <h1>أرضٌ تبقى</h1>
+    <p class="sub">خطة محتوى إبداعية بطابع مؤسسي للوطنية العقارية</p>
+    <p class="tag">«كل شيء يتغيّر… إلا الأرض. هي القيمة التي تبقى، والإرث الذي يُورَّث.» حملة شهر كامل تقدّم الوطنية كمرجع موثوق في أراضي رام الله وقراها.</p>
+    <div class="stats">
+      <div class="stat"><b>16</b><span>منشوراً</span></div>
+      <div class="stat"><b>8</b><span>فيديوهات ريلز</span></div>
+      <div class="stat"><b>8</b><span>تصاميم</span></div>
+      <div class="stat"><b>3</b><span>أراضٍ للبيع المباشر</span></div>
+    </div>
+  </div>
+  <div class="photo"><img src="img/farmer.jpg" alt="مزارع بين أشجار الزيتون"><span class="cap">صورة توضيحية · Pexels</span></div>
+</div></header>
+
+<nav class="top" aria-label="أقسام الخطة"><div class="wrap">
+  <a href="#idea">الفكرة</a><a href="#audience">الجمهور</a><a href="#calendar">تقويم الشهر</a><a href="#refs">الريفرنسات</a><a href="#identity">الهوية والنبرة</a><a href="#consult">حملة الاستشارة</a><a href="#kpi">القياس</a><a href="#needs">المطلوب من العميل</a>
+</div></nav>
+
+<main>
+<section class="sec" id="idea"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠١ · الفكرة</span><div><h2>الأرض كقيمة وإرث</h2><p>الحملة تخاطب العقل والانتماء معاً: الأرض أصلٌ لا يفقد قيمته، والوطنية العقارية هي الجهة الخبيرة التي تفحص وتوثّق وترافق العميل حتى التنازل. الإبداع هنا وثائقي ومهني، بلا مبالغة ولا مزاح.</p></div></div>
+  <div class="idea">
+    <div class="quote"><p>«الأرض لا تُصنع من جديد…<br>لكنها تُورَّث.»</p><small>الشعار الرئيسي للحملة · يظهر في نهاية كل فيديو</small></div>
+    <div class="pillars">
+      <div class="pl"><b>الركيزة ١</b><h4>الخبرة</h4><p>نُظهر كيف تفحص الوطنية الأرض وأوراقها قبل أي عرض.</p></div>
+      <div class="pl"><b>الركيزة ٢</b><h4>الشفافية</h4><p>معلومات كاملة لكل قطعة، وأرقام موثّقة فقط.</p></div>
+      <div class="pl"><b>الركيزة ٣</b><h4>المعرفة</h4><p>محتوى توعوي يجعل الوطنية مرجعاً لكل من يفكّر بالشراء.</p></div>
+      <div class="pl"><b>الركيزة ٤</b><h4>الإرث</h4><p>قصص حقيقية عن الأرض والعائلة والاستقرار.</p></div>
+    </div>
+  </div>
+  <div class="mix"><div class="mixbar" id="mixbar"></div><div class="legend" id="legend"></div></div>
+</div></section>
+
+<section class="sec" id="audience"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٢ · الجمهور</span><div><h2>رسالة لكل فئة</h2><p>كل نوع أرض يُقدَّم بلغة تناسب جمهوره، مع نسخ مخصصة للمغتربين.</p></div></div>
+  <div class="aud" id="aud"></div>
+</div></section>
+
+<section class="sec" id="calendar"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٣ · التقويم</span><div><h2>16 منشوراً بأهداف واضحة</h2><p>اضغطي على أي منشور لعرض الهدف والفكرة والسكربت مشهداً بمشهد والنص المقترح وريفرنس التصميم. توقيت النشر المقترح بين السابعة والتاسعة مساءً، ويُعدَّل حسب النتائج.</p></div></div>
+  <div class="filters" id="filters" role="group" aria-label="فلترة المنشورات"></div>
+  <div class="cal" id="cal"></div>
+</div></section>
+
+<section class="sec" id="refs"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٤ · الريفرنسات</span><div><h2>الشكل المتوقع لكل منشور</h2><p>نماذج مرجعية بهوية الوطنية لفريق التصميم والتصوير. الصور من Pexels للتوضيح، والتنفيذ النهائي بصور أراضي الوطنية الحقيقية.</p></div></div>
+  <div class="refs" id="refgrid"></div>
+</div></section>
+
+<section class="sec" id="identity"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٥ · الهوية والنبرة</span><div><h2>مظهر مؤسسي ثابت</h2><p>ألوان الوطنية وشعار الشجرة، بخطوط Cairo وTajawal، ونبرة رسمية واضحة.</p></div></div>
+  <div class="idgrid">
+    <div class="panel"><h3>الألوان</h3>
+      <div class="sw">
+        <div style="background:#173A2A;color:#F3EEDF"><b>أخضر الوطنية</b>#173A2A</div>
+        <div style="background:#D4AF5A;color:#14261C"><b>ذهبي</b>#D4AF5A</div>
+        <div style="background:#F6F2E7;color:#14261C;border:1px solid var(--line)"><b>ورقي</b>#F6F2E7</div>
+        <div style="background:#2F7A4C;color:#F3EEDF"><b>سكنية</b>#2F7A4C</div>
+        <div style="background:#B07714;color:#FFFFFF"><b>تجارية</b>#B07714</div>
+        <div style="background:#2E5E8C;color:#F3EEDF"><b>استثمارية</b>#2E5E8C</div>
+      </div>
+    </div>
+    <div class="panel"><h3>نبرة الصوت</h3>
+      <div class="voice">
+        <div><h5 class="ok">✓ نقول</h5><p>«أرض سكنية بمساحة [__] م²، بسند كوشان طابو، وتصلها جميع الخدمات.»</p></div>
+        <div><h5 class="no">✕ لا نقول</h5><p>«لقطة العمر!! أرض خرافية بسعر ما بيتكرر 🔥🔥»</p></div>
+        <div><h5>اللغة</h5><p>فصحى مبسّطة، جمل قصيرة، ومصطلحات عقارية دقيقة.</p></div>
+        <div><h5>الإيموجي</h5><p>واحد أو اثنان كحد أقصى في النص، ولا شيء على التصاميم.</p></div>
+      </div>
+    </div>
+    <div class="panel"><h3>قالب «ملف الأرض»</h3>
+      <p style="color:var(--muted);font-size:14.5px">بطاقة رسمية ثابتة لكل أرض معروضة، على شكل ملف عقاري موثّق برقم مرجعي.</p>
+      <div style="max-width:320px" id="dossample"></div>
+    </div>
+    <div class="panel"><h3>قواعد التنفيذ</h3>
+      <div class="dd">
+        <div><h4 class="ok">✓ نلتزم</h4><ul><li>تصوير سينمائي هادئ، بحركة كاميرا بطيئة</li><li>تعليق صوتي بالفصحى بصوت رصين</li><li>ترجمة مكتوبة على كل فيديو</li><li>رقم مرجعي لكل أرض WGR-0XX</li><li>مساحات بيضاء وعناصر قليلة</li></ul></div>
+        <div><h4 class="no">✕ نتجنب</h4><ul><li>المبالغة والوعود غير الموثّقة</li><li>صور ذكاء اصطناعي كأنها حقيقية</li><li>المؤثرات والانتقالات الصاخبة</li><li>الموسيقى الترندية الصاخبة</li><li>أكثر من 25 كلمة على التصميم</li></ul></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="consult"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٦ · حملة الشهر</span><div><h2>«استشارة عقارية مجانية»</h2><p>بديل رسمي للمسابقات: نعرض جلسة استشارية مجانية مع دليل المشتري، فنجمع عملاء جادّين ونبني صورة الوطنية كجهة خبيرة.</p></div></div>
+  <div class="steps">
+    <div class="step"><b>الخطوة ١</b><h4>الإعلان</h4><p>تصميم وفيديو يعلنان عن الاستشارة المجانية لمدة محدودة هذا الشهر.</p></div>
+    <div class="step"><b>الخطوة ٢</b><h4>التسجيل عبر واتساب</h4><p>العميل يرسل: نوع الأرض المطلوبة، المنطقة، والميزانية التقريبية.</p></div>
+    <div class="step"><b>الخطوة ٣</b><h4>دليل المشتري</h4><p>يصله فوراً ملف PDF «دليل المشتري: 7 خطوات لشراء أرض بأمان».</p></div>
+    <div class="step"><b>الخطوة ٤</b><h4>الجلسة والمعاينة</h4><p>مكالمة أو لقاء مع مستشار الوطنية، يليه ترشيح أراضٍ مناسبة ومعاينة.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="kpi"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٧ · القياس</span><div><h2>مؤشرات الأداء</h2><p>أهداف أولية للشهر الأول، تُراجع أسبوعياً في تقرير مختصر.</p></div></div>
+  <div class="tbl"><table>
+    <thead><tr><th>نوع المحتوى</th><th>المؤشر الأساسي</th><th>هدف الشهر</th><th>سبب اختياره</th></tr></thead>
+    <tbody>
+      <tr><td>فيديوهات الهوية</td><td>نسبة المشاهدة الكاملة والمشاركات</td><td><b>40٪+</b> مشاهدة كاملة</td><td>الفيديو الوثائقي ينجح بقدر ما يُشاهد حتى النهاية</td></tr>
+      <tr><td>فيديوهات البيع المباشر</td><td>رسائل واتساب جادّة</td><td><b>10+</b> رسائل لكل فيديو</td><td>الرسالة هي الخطوة الأولى نحو المعاينة</td></tr>
+      <tr><td>المحتوى التوعوي</td><td>الحفظ</td><td><b>60+</b> حفظاً</td><td>الحفظ دليل على أن المحتوى مرجعي ومفيد</td></tr>
+      <tr><td>حملة الاستشارة</td><td>تسجيلات مع ميزانية واضحة</td><td><b>30+</b> تسجيلاً</td><td>قائمة عملاء محتملين مؤهلين</td></tr>
+      <tr><td>الشهر كاملاً</td><td>معاينات محجوزة</td><td><b>6+</b> معاينات</td><td>المؤشر الأقرب إلى إتمام الصفقة</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section class="sec" id="needs"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٨ · المتطلبات</span><div><h2>المطلوب من العميل</h2><p>علّمي على كل بند عند استلامه. القائمة تُحفظ على هذا الجهاز فقط.</p></div></div>
+  <p class="prog" id="prog"></p>
+  <div class="needs" id="needlist"></div>
+</div></section>
+</main>
+
+<div class="wrap"><footer><span>إعداد: Athena Agency</span><span>الوطنية العقارية · حملة «أرضٌ تبقى» · النسخة الرسمية</span></footer></div>
+<dialog id="dlg" aria-labelledby="dlgTitle"><div id="dlgBody"></div></dialog>
+</div>
+
+<script>
+(function(){
+const SEG={res:{n:"سكنية",c:"c-res"},com:{n:"تجارية",c:"c-com"},inv:{n:"استثمارية",c:"c-inv"},all:{n:"كل الفئات",c:"c-all"},dia:{n:"المغتربون",c:"c-dia"}};
+const PIL={brand:{n:"هوية",c:"#173A2A"},sale:{n:"بيع مباشر",c:"#2F7A4C"},edu:{n:"توعية",c:"#2E5E8C"},eng:{n:"ثقة وتفاعل",c:"#A8812F"}};
+const DAYS=["الأحد","الثلاثاء","الخميس","السبت"];
+const TYPE={reel:"فيديو ريلز",design:"تصميم",carousel:"كاروسيل"};
+const tree=c=>`<svg viewBox="-40 -70 80 125" aria-hidden="true"><g fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round"><path d="M0 50 V-10"/><path d="M0 10 C-20 0 -30 -15 -34 -30"/><path d="M0 0 C18 -8 28 -22 30 -40"/><path d="M0 -10 C-6 -26 -2 -40 4 -52"/></g></svg>`;
+const logo=c=>`<div class="logo" style="color:${c||"#EBD18F"}">${tree(c||"#D4AF5A")}<span>المجموعة<br>الوطنية العقارية</span></div>`;
+const I=(k,x)=>`<img src="img/${k}.jpg" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;${x||""}">`;
+const post=(media,cap)=>`<div class="igpost"><div class="ih"><span class="av">${tree("#D4AF5A")}</span><span>الوطنية العقارية<small>رام الله</small></span><span class="dots">•••</span></div><div class="media">${media}</div><div class="ia"><span>♡</span><span>💬</span><span>➤</span><span class="sv">🔖</span></div><div class="ic"><b>الوطنية العقارية</b> ${cap}</div></div>`;
+const TAGC={سكنية:"#2F7A4C",تجارية:"#B07714",استثمارية:"#2E5E8C"};
+const dossier=o=>`<div class="dos"><div class="hd"><b>ملف أرض · ${o.seg}</b><small>المرجع ${o.ref}</small></div><div class="ph">${I(o.img)}<span class="tag" style="background:${TAGC[o.seg]}">${o.seg}</span></div><div class="seal">موثّق<br>✓</div><table><tr><td>الموقع</td><td>${o.loc}</td></tr><tr><td>المساحة</td><td>[__] م²</td></tr><tr><td>التصنيف</td><td>${o.cls}</td></tr><tr><td>نوع السند</td><td>كوشان طابو</td></tr><tr><td>الخدمات</td><td>${o.svc}</td></tr><tr><td>الحالة</td><td>جاهزة للتنازل</td></tr></table><div class="ft"><span>للاستفسار: 0599385735</span><span class="qr"></span></div></div>`;
+const paper=(kick,title,body)=>`<div class="paperbg"><span class="kick">${kick}</span><h5>${title}</h5>${body}<div class="foot"><span>اسحب للمزيد ←</span>${logo("#173A2A")}</div></div>`;
+
+const M={
+  dossier:o=>post(`<div style="position:absolute;inset:0;background:#E9E4D6;display:grid;place-items:center;padding:16px">${dossier(o)}</div>`,`ملف أرض ${o.seg} · المرجع ${o.ref}`),
+  guide:()=>post(paper("دليل المشتري · ١ / ٨","7 خطوات لشراء أرض بأمان",`<ol><li>تحديد الهدف والميزانية</li><li>اختيار المنطقة المناسبة</li><li>المعاينة الميدانية</li><li>فحص السند في دائرة الأراضي</li><li>التحقق من التنظيم والتصنيف</li><li>الاتفاق وتوثيق العقد</li><li>إتمام التنازل الرسمي</li></ol>`),"دليل المشتري: 7 خطوات لشراء أرض بأمان"),
+  glossary:()=>post(paper("قاموس العقار · ١ / ٧",`<span class="term">كوشان</span>`,`<p class="term-en">KUSHAN · TITLE DEED</p><p style="font-size:13px;color:#4A5B50;line-height:1.7">سند الملكية الرسمي الصادر عن دائرة تسجيل الأراضي، ويُعدّ الوثيقة الأقوى لإثبات ملكية الأرض.</p>`),"قاموس العقار: مصطلحات يجب أن تعرفها"),
+  rent:()=>post(`<div class="paperbg" style="padding:0"><div style="position:relative;height:42%">${I("warehouse")}<span style="position:absolute;bottom:10px;right:14px;color:#fff;font-family:var(--display);font-weight:800;font-size:20px;text-shadow:0 2px 10px rgba(0,0,0,.7)">الإيجار مقابل التملّك</span></div><div style="flex:1;display:flex;flex-direction:column;gap:8px;padding:12px 16px 14px"><span class="kick" style="font-size:11px;color:#A8812F;font-weight:700">مقارنة على مدى عشر سنوات</span><div class="bars"><div style="height:88%;background:#B07714"><span>الإيجار: [__]</span></div><div style="height:60%;background:#173A2A"><span style="color:#173A2A">أرض وبناء: [__]</span></div></div><div class="bl"><span>المستأجر · دون أصل</span><span>المالك · أصل مسجّل باسمه</span></div></div></div>`,"الإيجار مقابل التملّك: مقارنة لأصحاب الأعمال"),
+  map:()=>post(`<div class="paperbg" style="padding:16px"><span class="kick">خريطة الفرص · رام الله وقراها</span><svg viewBox="0 0 260 230" style="width:100%;height:auto" aria-label="خريطة توضيحية"><rect width="260" height="230" fill="#EDE7D6"/><path d="M20 60 C70 30 120 50 160 35 S230 40 245 70 L240 180 C200 205 120 210 60 195 L25 150Z" fill="#E2DAC4" stroke="#173A2A" stroke-width="1.2" stroke-dasharray="4 3"/><path d="M30 120 C90 110 150 130 240 100" stroke="#C9BC98" stroke-width="5" fill="none"/><path d="M130 30 L125 210" stroke="#C9BC98" stroke-width="4" fill="none"/>${[[70,70,"#2F7A4C","جفنا"],[150,60,"#2F7A4C","بيرزيت"],[200,125,"#B07714","الطيرة"],[95,150,"#2E5E8C","عين عريك"],[165,170,"#2E5E8C","[منطقة]"],[128,118,"#173A2A","رام الله"]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="${p[2]}" stroke="#fff" stroke-width="2"/>`).join("")}</svg><div style="display:flex;gap:8px;flex-wrap:wrap;font-size:10.5px;color:#4A5B50"><span style="color:#2F7A4C">● سكنية</span><span style="color:#B07714">● تجارية</span><span style="color:#2E5E8C">● استثمارية</span></div><div class="foot"><span>حسب الأراضي المتوفرة لدى الوطنية</span>${logo("#173A2A")}</div></div>`,"خريطة الفرص: أين تتوفر أراضي الوطنية؟"),
+  consult:()=>post(`${I("consult")}<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,58,42,.25),rgba(23,58,42,.92) 62%)"></div><div style="position:absolute;inset:0;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;color:#F3EEDF"><span style="font-size:11px;color:#EBD18F;font-weight:700">لفترة محدودة</span><span style="font-family:var(--display);font-size:25px;font-weight:800;line-height:1.3">استشارة عقارية<br>مجانية</span><span style="font-size:12px;color:#C9D7CB">جلسة مع مستشار الوطنية + دليل المشتري</span><span style="background:#D4AF5A;color:#14261C;font-weight:800;font-size:12px;padding:5px 10px;align-self:flex-start">سجّل عبر واتساب 0599385735</span>${logo()}</div>`,"استشارة عقارية مجانية لفترة محدودة"),
+  caseStudy:()=>post(`${I("signing")}<div style="position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(23,58,42,.94) 70%)"></div><div style="position:absolute;inset:0;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;color:#F3EEDF"><span style="font-size:11px;color:#EBD18F;font-weight:700;border:1px solid #D4AF5A;align-self:flex-start;padding:1px 8px">صفقة مكتملة</span><span style="font-family:var(--display);font-size:20px;font-weight:800">أرض سكنية · [المنطقة]</span><div style="display:flex;gap:14px;font-size:11px;color:#C9D7CB"><span>المساحة<br><b style="color:#fff">[__] م²</b></span><span>مدة الإنجاز<br><b style="color:#fff">[__] يوماً</b></span><span>السند<br><b style="color:#fff">كوشان طابو</b></span></div>${logo()}</div>`,"صفقة مكتملة: نشكر عملاءنا على ثقتهم"),
+  gens:()=>`<div class="lt"><b>الفصل الأول</b>الجد · زرع الأرض</div>`,
+  chapters:()=>`<div class="chapters"><span class="on">١ الموقع</span><span>٢ الإطلالة</span><span>٣ الخدمات</span><span>٤ السند</span></div>`,
+  steps:()=>`<div class="badge">الخطوة ٢ من ٥ · فحص السند</div>`,
+  site:()=>`<span class="pin2" style="top:120px;right:26px">شارع رئيسي ٢٠م</span><span class="pin2" style="top:170px;left:30px">واجهة [٤٠]م</span><span class="pin2" style="top:215px;right:60px">[__] كم عن المدينة</span><div class="lt" style="top:46px">دراسة موقع<b>أرض تجارية · WGR-02</b></div>`,
+  expert:()=>`<div class="lt" style="top:auto;bottom:150px"><b>م. [الاسم]</b>مستشار عقاري · الوطنية العقارية</div>`,
+  bulletin:()=>`<div class="bulletin"><b>تقرير الوطنية الاستثماري</b>أرض استثمارية · WGR-03<svg class="spark" viewBox="0 0 200 34" aria-hidden="true"><polyline points="0,30 30,27 60,25 90,20 120,17 150,11 180,8 200,4" fill="none" stroke="#D4AF5A" stroke-width="2.5"/></svg></div><div class="ticker"><span>سعر المتر <b>[__] ▲</b></span><span>المساحة <b>[__] م²</b></span><span>السند <b>كوشان طابو</b></span></div>`,
+  arch:()=>`<div class="split">${I("villa")}<img class="b" src="img/blueprint.jpg" alt=""><span class="lbl" style="top:46px">المخطط</span><span class="lbl" style="bottom:120px;background:#D4AF5A;color:#14261C;font-weight:700">تصوّر توضيحي</span></div>`,
+  testimonial:()=>`<div class="lt" style="top:auto;bottom:150px"><b>[اسم العميل]</b>اشترى أرضاً سكنية في [المنطقة]</div>`
+};
+
+const POSTS=[
+{w:1,d:0,type:"reel",pil:"brand",seg:"all",title:"ثلاثة أجيال",img:"farmer",ref:"gens",
+ goal:"تقديم الوطنية العقارية من زاوية القيمة والإرث، بفيلم قصير وثائقي يرسّخ شعار الحملة.",
+ idea:"فيلم من ثلاثة فصول على أرض واحدة: الجد يزرعها، والأب يبني عليها، والحفيد يكمل الحكاية.",
+ shots:[["0–3","لقطة واسعة لأرض زيتون عند الفجر، بلا صوت سوى الريح","الأرض لا تُصنع من جديد"],["3–9","الجد يغرس شتلة زيتون (عنوان: الفصل الأول)","اشتراها جدّي… وزرعها بيديه"],["9–15","الأب يقف أمام أساسات بيت على الأرض نفسها","وبنى عليها أبي بيتنا"],["15–21","الحفيد يركض بين الأشجار، والعائلة في الخلفية","وأنا أكمل الحكاية"],["21–26","الشعار على خلفية خضراء","الأرض لا تُصنع من جديد… لكنها تُورَّث"],["26–30","الشعار ورقم التواصل","الوطنية العقارية · 0599385735"]],
+ cap:"اشتراها الجد… وبنى عليها الأب… ويكمل الأحفاد الحكاية.\nالأرض لا تُصنع من جديد، لكنها تُورَّث.\nالوطنية العقارية · شريكك في اختيار أرضٍ تبقى.\n📞 0599385735\n#الوطنية_العقارية #أرض_تبقى",
+ cta:"متابعة الصفحة ومشاركة الفيديو",kpi:"نسبة مشاهدة كاملة 40٪+ ومشاركات",prod:"تعليق صوتي بالفصحى بصوت رجل رصين، وموسيقى أوركسترالية هادئة. التصوير مع عائلة حقيقية."},
+{w:1,d:1,type:"design",pil:"sale",seg:"res",title:"ملف الأرض WGR-01 · سكنية",ref:"dossier",refo:{seg:"سكنية",ref:"WGR-01",img:"olive",loc:"[القرية] · رام الله",cls:"سكن أ",svc:"كهرباء · مياه · طريق معبّد"},
+ goal:"إطلاق القالب الرسمي «ملف الأرض» بأول أرض سكنية، وتمهيد الجمهور لفيديو البيع يوم الخميس.",
+ idea:"بطاقة على شكل ملف عقاري موثّق: رقم مرجعي، وجدول معلومات، وختم «موثّق».",
+ els:["ترويسة خضراء: «ملف أرض · سكنية» والرقم المرجعي","صورة حقيقية للأرض مع وسم النوع","جدول: الموقع، المساحة، التصنيف، نوع السند، الخدمات، الحالة","ختم ذهبي «موثّق»","رقم التواصل ورمز QR لواتساب"],
+ cap:"ملف أرض سكنية · المرجع WGR-01\n📍 [القرية] · رام الله\n📐 [__] م² · سند كوشان طابو · تصلها جميع الخدمات\nلطلب المعاينة أو الملف الكامل: 0599385735",
+ cta:"حفظ المنشور وطلب الملف الكامل عبر واتساب",kpi:"30+ حفظاً ورسائل استفسار"},
+{w:1,d:2,type:"reel",pil:"sale",seg:"res",title:"جولة سينمائية · أرض سكنية",img:"village",ref:"chapters",
+ goal:"بيع الأرض السكنية الأولى لعائلات تبحث عن الاستقرار، بجولة سينمائية مقسّمة إلى أربعة فصول واضحة.",
+ idea:"جولة هادئة بكاميرا ثابتة ودرون، مقسّمة إلى: الموقع، الإطلالة، الخدمات، السند.",
+ shots:[["0–3","درون يقترب ببطء من الأرض عند الغروب","أرضٌ لبيت العائلة"],["3–9","فصل ١ · الموقع: خريطة مبسطة والمسافات","[__] دقائق عن مركز رام الله"],["9–15","فصل ٢ · الإطلالة: لقطة بانورامية","إطلالة مفتوحة على [__]"],["15–21","فصل ٣ · الخدمات: شارع معبّد، أعمدة كهرباء، مدرسة قريبة","كهرباء · مياه · طريق معبّد"],["21–26","فصل ٤ · السند: يد تمسك نسخة الكوشان","كوشان طابو · جاهزة للتنازل"],["26–30","الشعار والدعوة","لحجز المعاينة: 0599385735"]],
+ cap:"أرض سكنية في [القرية] · المرجع WGR-01\nالموقع: [__] دقائق عن رام الله\nالمساحة: [__] م² · السند: كوشان طابو\nالخدمات: كهرباء، مياه، طريق معبّد\nإمكانية التقسيط متاحة. لحجز المعاينة: 0599385735",
+ cta:"حجز معاينة عبر واتساب",kpi:"10+ رسائل جادّة",prod:"تعليق صوتي بالفصحى، ولقطات درون. نسخة إعلانية للمغتربين تضيف: «معاينة بالفيديو متاحة».",ad:"رام الله والبيرة، الفئة 27–50، اهتمامات: السكن، العائلة. ونسخة للمغتربين في الخليج وأمريكا."},
+{w:1,d:3,type:"carousel",pil:"edu",seg:"all",title:"دليل المشتري: 7 خطوات لشراء أرض بأمان",ref:"guide",
+ goal:"تقديم محتوى مرجعي يحفظه الجمهور، ويضع الوطنية في موقع الجهة الخبيرة.",
+ idea:"كاروسيل من 8 شرائح بأسلوب الأدلة الرسمية، كل شريحة خطوة واحدة.",
+ els:["الغلاف: «دليل المشتري: 7 خطوات لشراء أرض بأمان»","تحديد الهدف والميزانية","اختيار المنطقة المناسبة","المعاينة الميدانية","فحص السند في دائرة الأراضي","التحقق من التنظيم والتصنيف","توثيق العقد","إتمام التنازل، مع دعوة لطلب استشارة"],
+ cap:"قبل أن تشتري أي أرض، احفظ هذا الدليل.\n7 خطوات تحميك من الأخطاء الشائعة وتضمن لك صفقة آمنة.\nلاستشارة مجانية: 0599385735",
+ cta:"حفظ المنشور ومشاركته",kpi:"60+ حفظاً"},
+{w:2,d:0,type:"reel",pil:"brand",seg:"all",title:"خلف كل صفقة",img:"surveyor",ref:"steps",
+ goal:"إظهار الخبرة والجدية: ماذا تفعل الوطنية قبل أن تعرض أي أرض للبيع.",
+ idea:"فيلم عملية من خمس خطوات مرقّمة، بأسلوب الأفلام التعريفية للشركات.",
+ shots:[["0–3","لقطة مساح بجهاز قياس على الأرض","قبل أن نعرض أي أرض…"],["3–8","الخطوة ١: قياس الحدود ووضع العلامات","نقيس حدودها بدقة"],["8–13","الخطوة ٢: مراجعة الكوشان في دائرة الأراضي","نفحص سندها رسمياً"],["13–18","الخطوة ٣: التحقق من التنظيم والتصنيف","نتحقق من تنظيمها وتصنيفها"],["18–23","الخطوة ٤: تقييم السعر حسب المنطقة","نقيّم سعرها بعدل"],["23–30","الخطوة ٥: مرافقة العميل حتى التنازل، ثم الشعار","ونرافقك حتى التنازل · الوطنية العقارية"]],
+ cap:"خلف كل أرض نعرضها خمس خطوات من الفحص والتوثيق.\nلأن ثقتك أهم من أي صفقة.\nالوطنية العقارية · 0599385735",
+ cta:"متابعة وحفظ",kpi:"مشاهدة كاملة 40٪+ وتعليقات استفسار",prod:"تصوير فعلي للفريق أثناء العمل، ورقم كل خطوة يظهر كعنوان ذهبي."},
+{w:2,d:1,type:"carousel",pil:"edu",seg:"all",title:"قاموس العقار",ref:"glossary",
+ goal:"تبسيط المصطلحات العقارية وبناء الثقة عبر المعرفة.",
+ idea:"شريحة لكل مصطلح بتصميم يشبه صفحات المعاجم: الكلمة، ونطقها بالإنجليزية، وتعريف مختصر.",
+ els:["الغلاف: «قاموس العقار: مصطلحات يجب أن تعرفها»","كوشان (سند الملكية)","طابو مقابل مالية","الإفراز","الحوض والقطعة","التنظيم والتصنيف","التنازل"],
+ cap:"كوشان، طابو، إفراز، حوض…\nمصطلحات تسمعها عند شراء أي أرض. هذا معناها باختصار.\nاحفظ المنشور، وشاركه مع من يفكّر بالشراء.",
+ cta:"حفظ ومشاركة",kpi:"60+ حفظاً"},
+{w:2,d:2,type:"reel",pil:"sale",seg:"com",title:"دراسة موقع · أرض تجارية",img:"engineers",ref:"site",
+ goal:"بيع الأرض التجارية لأصحاب الشركات بأسلوب «دراسة الجدوى»، مع إبراز المزايا التشغيلية بالأرقام.",
+ idea:"مستشار الوطنية يقدّم الأرض كأنه يعرض دراسة موقع على مجلس إدارة، مع رسوم توضيحية فوق اللقطات.",
+ shots:[["0–3","درون فوق الأرض والشارع الرئيسي","دراسة موقع: أرض تجارية WGR-02"],["3–9","رسوم فوق اللقطة: عرض الشارع والواجهة","واجهة [٤٠]م على شارع [٢٠]م"],["9–15","حركة شاحنات على الطريق","وصول مباشر للشاحنات"],["15–21","خريطة: المسافة للمدينة والطرق الرئيسية","[__] كم عن مركز المدينة"],["21–26","المستشار يتحدث للكاميرا","مناسبة لمستودع أو مقر شركة"],["26–30","الشعار والدعوة","لطلب الدراسة الكاملة: 0599385735"]],
+ cap:"دراسة موقع · أرض تجارية WGR-02\nالمساحة: [__] م² · الواجهة: [__]م · شارع رئيسي بعرض [__]م\nمناسبة لمستودعات ومقرات الشركات.\nلطلب الدراسة الكاملة: 0599385735",
+ cta:"طلب الدراسة الكاملة",kpi:"رسائل من أصحاب أعمال",prod:"رسوم توضيحية بخطوط ذهبية رفيعة، وتعليق صوتي رسمي.",ad:"رام الله والبيرة حتى 40 كم، الفئة 28–55، أصحاب الأعمال، اهتمامات: اللوجستيات وتجارة الجملة."},
+{w:2,d:3,type:"design",pil:"edu",seg:"com",title:"الإيجار مقابل التملّك",ref:"rent",
+ goal:"إقناع أصحاب الأعمال بالأرقام أن تملّك الأرض أجدى من الإيجار على المدى الطويل.",
+ idea:"إنفوغرافيك مقارنة لعشر سنوات بين استئجار مستودع وشراء أرض والبناء عليها.",
+ els:["عنوان: «الإيجار مقابل التملّك»","صورة مستودع حقيقية","عمودان: مجموع الإيجار لعشر سنوات، وتكلفة الأرض والبناء","الخلاصة: المالك يملك أصلاً مسجّلاً باسمه","ملاحظة: الأرقام حسب المنطقة"],
+ cap:"كم تدفع إيجاراً لمستودعك سنوياً؟\nعلى مدى عشر سنوات، الفرق كبير بين أن تستأجر وأن تملك.\nأراضٍ تجارية متاحة لدى الوطنية العقارية: 0599385735",
+ cta:"حفظ ورسالة استفسار",kpi:"60+ حفظاً",prod:"⚠️ جميع الأرقام من الوطنية وموثّقة حسب المنطقة."},
+{w:3,d:0,type:"reel",pil:"eng",seg:"all",title:"اسأل الخبير: الطابو أم المالية؟",img:"consult",ref:"expert",
+ goal:"بناء سلطة معرفية للوطنية، وإطلاق سلسلة أسبوعية يجيب فيها مستشار الشركة عن أسئلة الجمهور.",
+ idea:"مستشار الوطنية يجيب عن سؤال واحد في 30 ثانية، في مكتب بإضاءة احترافية واسم مكتوب أسفل الشاشة.",
+ shots:[["0–3","السؤال مكتوباً على الشاشة","ما الفرق بين أرض طابو وأرض مالية؟"],["3–12","المستشار يشرح بهدوء، واسمه أسفل الشاشة","الطابو: سند مسجّل في دائرة الأراضي"],["12–20","رسوم توضيحية بسيطة للمقارنة","المالية: ملكية تثبتها سجلات الضريبة"],["20–26","النصيحة الختامية","افحص السند دائماً قبل الشراء"],["26–30","دعوة لإرسال الأسئلة","أرسل سؤالك… ونجيب في الحلقة القادمة"]],
+ cap:"اسأل الخبير | الحلقة ١\nما الفرق بين أرض طابو وأرض مالية؟ ولماذا يهمك ذلك قبل الشراء؟\nأرسل سؤالك في التعليقات، ونجيب عنه في الحلقة القادمة.",
+ cta:"إرسال سؤال في التعليقات",kpi:"تعليقات بأسئلة وحفظ",prod:"تصوير في مكتب الوطنية بإضاءة جانبية وخلفية الشعار. ⚠️ تُراجَع المعلومة القانونية مع الشركة قبل النشر."},
+{w:3,d:1,type:"design",pil:"sale",seg:"inv",title:"ملف الأرض WGR-03 · استثمارية",ref:"dossier",refo:{seg:"استثمارية",ref:"WGR-03",img:"fields",loc:"[المنطقة] · رام الله",cls:"[التصنيف]",svc:"قرب مشاريع قائمة"},
+ goal:"عرض الأرض الاستثمارية بالقالب الرسمي نفسه، وتمهيد فيديو التقرير الاستثماري يوم الخميس.",
+ idea:"ملف الأرض بوسم أزرق، مع سطر إضافي عن مؤشرات نمو المنطقة.",
+ els:["ترويسة «ملف أرض · استثمارية» والمرجع WGR-03","صورة جوية حقيقية","جدول المعلومات مع سطر «سعر المتر الحالي: [__]»","ختم «موثّق»","دعوة: «للمستثمرين: الملف الكامل عبر واتساب»"],
+ cap:"ملف أرض استثمارية · المرجع WGR-03\n📍 [المنطقة] · رام الله\n📐 [__] م² · سند كوشان طابو\nللمستثمرين: الملف الكامل ومؤشرات المنطقة عبر واتساب 0599385735",
+ cta:"طلب الملف الكامل",kpi:"30+ حفظاً ورسائل مستثمرين"},
+{w:3,d:2,type:"reel",pil:"sale",seg:"inv",title:"تقرير استثماري في 30 ثانية",img:"aerial-plot",ref:"bulletin",
+ goal:"بيع الأرض الاستثمارية للمستثمرين بأسلوب النشرات الاقتصادية، اعتماداً على بيانات موثّقة.",
+ idea:"فيديو بشكل نشرة أخبار اقتصادية: عنوان، شريط أرقام متحرك، رسم بياني، وخلاصة.",
+ shots:[["0–3","شعار «تقرير الوطنية الاستثماري» يظهر فوق لقطة جوية","تقرير الوطنية الاستثماري"],["3–9","لقطة للمنطقة مع شريط أرقام أسفل الشاشة","أرض استثمارية · WGR-03"],["9–15","رسم بياني لسعر المتر خلال السنوات الماضية","سعر المتر: من [__] إلى [__]"],["15–21","أسهم على المشاريع المحيطة (طرق، مدارس، مجمعات)","مشاريع جديدة في محيط [__] كم"],["21–26","الخلاصة","منطقة في مرحلة نمو"],["26–30","الشعار والدعوة","للمستثمرين: احجز اجتماعاً · 0599385735"]],
+ cap:"تقرير الوطنية الاستثماري | أرض WGR-03\nالمنطقة: [__] · المساحة: [__] م²\nتطور سعر المتر: من [__] إلى [__] خلال [__] سنوات\nللاطلاع على التقرير الكامل وحجز اجتماع: 0599385735",
+ cta:"حجز اجتماع استثماري",kpi:"رسائل وطلبات اجتماع من مستثمرين",prod:"⚠️ كل الأرقام موثّقة من الشركة، وتُذكر الفترة الزمنية بوضوح.",ad:"الفئة 30–60، اهتمامات: الاستثمار والعقارات والبنوك، فلسطين ودول الخليج."},
+{w:3,d:3,type:"design",pil:"edu",seg:"inv",title:"خريطة الفرص",ref:"map",
+ goal:"عرض انتشار أراضي الوطنية في رام الله وقراها، وتعريف كل منطقة بنوع الأراضي المتوفرة فيها.",
+ idea:"خريطة مبسطة أنيقة بنقاط ملوّنة حسب نوع الأرض: سكنية، تجارية، استثمارية.",
+ els:["عنوان «خريطة الفرص · رام الله وقراها»","خريطة مبسطة بحدود متقطعة","نقاط ملونة حسب النوع","مفتاح الألوان","ملاحظة: حسب الأراضي المتوفرة حالياً"],
+ cap:"أين تتوفر أراضي الوطنية العقارية هذا الشهر؟\nسكنية، تجارية، واستثمارية في رام الله وقراها.\nلمعرفة التفاصيل في منطقتك: 0599385735",
+ cta:"تعليق باسم المنطقة المطلوبة",kpi:"تعليقات وحفظ",prod:"تُحدَّث الخريطة شهرياً حسب الأراضي المتوفرة."},
+{w:4,d:0,type:"reel",pil:"brand",seg:"res",title:"من الأرض إلى المسكن",img:"aerial-plot",ref:"arch",
+ goal:"مساعدة الجمهور على تصوّر إمكانات الأرض، وربط الوطنية بمرحلة ما بعد الشراء.",
+ idea:"انتقال من أرض فارغة إلى مخطط معماري ثم إلى تصوّر لبيت مكتمل، مع عبارة «تصوّر توضيحي» ظاهرة.",
+ shots:[["0–4","أرض فارغة بلقطة ثابتة","هنا تبدأ الحكاية"],["4–10","خطوط مخطط معماري ترتسم فوق الأرض","من مخطط على الورق…"],["10–17","انتقال إلى تصوّر لبيت مكتمل (تصوّر توضيحي)","…إلى بيت يجمع العائلة"],["17–24","عودة إلى الأرض الحقيقية","كل بيت بدأ بأرض مناسبة"],["24–30","الشعار","الوطنية العقارية · أرضٌ تبقى"]],
+ cap:"كل بيت بدأ بقطعة أرض مناسبة.\nنساعدك على اختيارها، ونرافقك حتى التنازل.\nالوطنية العقارية · 0599385735",
+ cta:"متابعة ورسالة استفسار",kpi:"مشاهدة كاملة ومشاركات",prod:"⚠️ عبارة «تصوّر توضيحي» ظاهرة طوال مشهد البيت المكتمل."},
+{w:4,d:1,type:"design",pil:"eng",seg:"all",title:"إطلاق حملة الاستشارة المجانية",ref:"consult",
+ goal:"جمع عملاء محتملين مؤهلين عبر عرض استشارة مجانية مع دليل المشتري.",
+ idea:"تصميم إعلان رسمي: صورة مستشار مع عميل، وعنوان واضح، ودعوة للتسجيل عبر واتساب.",
+ els:["عبارة «لفترة محدودة»","العنوان: «استشارة عقارية مجانية»","ما تشمله: جلسة مع مستشار + دليل المشتري","زر: «سجّل عبر واتساب»","الشعار"],
+ cap:"استشارة عقارية مجانية لفترة محدودة.\nجلسة مع مستشار الوطنية لاختيار الأرض المناسبة لهدفك وميزانيتك، مع نسخة من «دليل المشتري».\nللتسجيل أرسل عبر واتساب: نوع الأرض، المنطقة، والميزانية التقريبية.\n📞 0599385735",
+ cta:"التسجيل عبر واتساب",kpi:"30+ تسجيلاً"},
+{w:4,d:2,type:"reel",pil:"eng",seg:"all",title:"قصة عميل",img:"family",ref:"testimonial",
+ goal:"إثبات اجتماعي بشهادة حقيقية بأسلوب المقابلات الوثائقية.",
+ idea:"عميل حقيقي يتحدث عن تجربته، بين لقطات له مع عائلته على أرضه.",
+ shots:[["0–4","العميل جالس بإضاءة ناعمة، واسمه أسفل الشاشة","كنا نبحث عن أرض قريبة من عملي…"],["4–12","لقطات للعائلة على الأرض","فحصوا الأوراق وأجابوا عن كل أسئلتنا"],["12–20","لقطة قريبة للعميل","كل خطوة كانت واضحة حتى التنازل"],["20–26","العائلة تمشي على الأرض عند الغروب","اليوم هذه أرضنا"],["26–30","الشعار","الوطنية العقارية · أرضٌ تبقى"]],
+ cap:"«فحصوا الأوراق وأجابوا عن كل أسئلتنا… واليوم هذه أرضنا.»\nنشكر [اسم العميل] على ثقته ومشاركته تجربته.\nالوطنية العقارية · 0599385735",
+ cta:"تفاعل ورسائل",kpi:"مشاهدة كاملة ورسائل جديدة",prod:"⚠️ بموافقة مكتوبة من العميل على الظهور والاسم."},
+{w:4,d:3,type:"design",pil:"eng",seg:"all",title:"صفقة مكتملة",ref:"caseStudy",
+ goal:"عرض نتيجة حقيقية بأسلوب «دراسة حالة» يعزز الثقة.",
+ idea:"بطاقة رسمية: صورة توقيع العقد، ونوع الأرض، والمساحة، ومدة الإنجاز.",
+ els:["شارة «صفقة مكتملة»","صورة حقيقية لتوقيع العقد أو التسليم","نوع الأرض والمنطقة","المساحة ومدة الإنجاز ونوع السند","شكر للعميل (بموافقته)"],
+ cap:"صفقة مكتملة | أرض سكنية في [المنطقة]\nالمساحة: [__] م² · مدة الإنجاز: [__] يوماً · السند: كوشان طابو\nنشكر عملاءنا على ثقتهم. 📞 0599385735",
+ cta:"تفاعل وتهنئة",kpi:"تفاعل ورسائل جديدة",prod:"⚠️ بموافقة العميل على نشر الصورة والتفاصيل."}
+];
+
+const tagHTML=s=>`<span class="chip ${SEG[s].c}">${SEG[s].n}</span>`;
+const pilHTML=p=>`<span class="chip" style="color:${PIL[p].c}">${PIL[p].n}</span>`;
+
+const counts={};POSTS.forEach(p=>counts[p.pil]=(counts[p.pil]||0)+1);
+document.getElementById("mixbar").innerHTML=Object.keys(PIL).map(k=>`<div style="flex:${counts[k]};background:${PIL[k].c}">${PIL[k].n} · ${counts[k]}</div>`).join("");
+document.getElementById("legend").innerHTML=Object.keys(PIL).map(k=>`<span style="--c:${PIL[k].c}">${PIL[k].n}: ${Math.round(counts[k]/POSTS.length*100)}٪</span>`).join("");
+
+const AUD=[
+ {s:"res",c:"var(--res)",who:"عائلات، موظفون، ومغتربون يرغبون بالبناء",care:"الاستقرار، الخدمات، المدارس، والإطلالة",tone:"دافئة ورصينة: «بيت العائلة»",ad:"رام الله وقراها، الفئة 27–50",posts:"جولة سينمائية · ملف الأرض WGR-01"},
+ {s:"com",c:"var(--com)",who:"أصحاب الشركات والتجار والمستودعات",care:"الشارع الرئيسي، الواجهة، وسهولة الوصول",tone:"تحليلية: أرقام ودراسة موقع",ad:"أصحاب الأعمال، اللوجستيات وتجارة الجملة",posts:"دراسة موقع · الإيجار مقابل التملّك"},
+ {s:"inv",c:"var(--inv)",who:"مستثمرون ورجال أعمال",care:"سعر المتر، نمو المنطقة، والعائد",tone:"اقتصادية: تقارير ومؤشرات",ad:"الفئة 30–60، فلسطين والخليج",posts:"التقرير الاستثماري · خريطة الفرص"},
+ {s:"dia",c:"var(--dia)",who:"فلسطينيون في الخليج وأمريكا وأوروبا",care:"الثقة، المعاينة عن بُعد، وتوثيق الأوراق",tone:"مطمئنة: «نمثّلك هنا بأمانة»",ad:"نسخ إعلانية مخصصة من فيديوهات البيع",posts:"نسخة المغتربين من كل فيديو بيع"}
+];
+document.getElementById("aud").innerHTML=AUD.map(a=>`<article class="acard" style="--c:${a.c}"><h3>${SEG[a.s].n}</h3><dl><dt>الجمهور</dt><dd>${a.who}</dd><dt>ما يهمه</dt><dd>${a.care}</dd><dt>النبرة</dt><dd>${a.tone}</dd><dt>الإعلان الممول</dt><dd>${a.ad}</dd><dt>منشوراته</dt><dd>${a.posts}</dd></dl></article>`).join("");
+
+const F=[["all","الكل"],["reel","فيديوهات"],["design","تصاميم وكاروسيل"],["sale","بيع مباشر"],["brand","هوية"],["edu","توعية"],["eng","ثقة وتفاعل"],["res","سكنية"],["com","تجارية"],["inv","استثمارية"]];
+let cur="all";const fEl=document.getElementById("filters");
+fEl.innerHTML=F.map(f=>`<button type="button" data-f="${f[0]}" aria-pressed="${f[0]==="all"}">${f[1]}</button>`).join("");
+fEl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.f;fEl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));document.querySelectorAll(".post").forEach(el=>el.classList.toggle("dim",!match(POSTS[+el.dataset.i])));});
+function match(p){if(cur==="all")return true;if(cur==="reel")return p.type==="reel";if(cur==="design")return p.type!=="reel";if(PIL[cur])return p.pil===cur;return p.seg===cur;}
+const WK=["التأسيس","الخبرة","الفرص","الثقة"];
+let cal=`<div class="dh"></div>`+DAYS.map(d=>`<div class="dh">${d}</div>`).join("");
+for(let w=1;w<=4;w++){cal+=`<div class="wk">الأسبوع ${["الأول","الثاني","الثالث","الرابع"][w-1]}<small>${WK[w-1]}</small></div>`;
+  for(let d=0;d<4;d++){const i=POSTS.findIndex(p=>p.w===w&&p.d===d),p=POSTS[i];
+  cal+=`<button type="button" class="post" data-i="${i}" aria-haspopup="dialog"><span class="ty"><span>${TYPE[p.type]}</span><span class="dayname">${DAYS[d]}</span></span><h4>${p.title}</h4><span class="go">${p.goal.split("،")[0]}</span><span class="tags">${tagHTML(p.seg)}${pilHTML(p.pil)}</span></button>`;}}
+const calEl=document.getElementById("cal");calEl.innerHTML=cal;
+calEl.addEventListener("click",e=>{const b=e.target.closest(".post");if(b)openPost(+b.dataset.i);});
+
+function mockFor(p){
+  if(p.type==="reel")return `<div class="phone">${I(p.img)}<div class="shade"></div>${M[p.ref]()}<div class="bar"><i></i></div><div class="rl">Reels</div><div class="ov"><span>${p.shots[0][2]}</span></div><div class="side"><span>♡<small>١٫٢K</small></span><span>💬<small>٨٤</small></span><span>➤</span></div><div class="who"><i>${tree("#173A2A")}</i><span><b>الوطنية العقارية</b> · متابعة<br><small>♫ صوت أصلي</small></span></div></div>`;
+  if(p.ref==="dossier")return M.dossier(p.refo);
+  return M[p.ref]();
+}
+document.getElementById("refgrid").innerHTML=POSTS.map((p,i)=>`<button type="button" class="ref" data-i="${i}"><div class="stage">${mockFor(p)}</div><h4>${p.title}</h4><small>${TYPE[p.type]} · الأسبوع ${p.w} · ${DAYS[p.d]}</small></button>`).join("");
+document.getElementById("refgrid").addEventListener("click",e=>{const b=e.target.closest(".ref");if(b)openPost(+b.dataset.i);});
+document.getElementById("dossample").innerHTML=dossier({seg:"سكنية",ref:"WGR-01",img:"village",loc:"جفنا · حوض الظهر",cls:"منطقة فلل",svc:"شارعان · واجهة 55م"});
+
+const dlg=document.getElementById("dlg"),body=document.getElementById("dlgBody");let timer=null;
+function openPost(i){
+  const p=POSTS[i];stop();const isReel=p.type==="reel";
+  const list=isReel?`<div class="blk"><div class="row" style="justify-content:space-between"><h4>السكربت مشهداً بمشهد</h4><button type="button" class="btn" id="play">▶ تشغيل الستوري بورد</button></div><ol class="shots" id="shots">${p.shots.map(s=>`<li><span class="t">${s[0]}ث</span><div><div class="v">${s[1]}</div>${s[2]?`<div class="o">على الشاشة: «${s[2]}»</div>`:""}</div></li>`).join("")}</ol></div>`
+    :`<div class="blk"><h4>${p.type==="carousel"?"الشرائح":"عناصر التصميم"}</h4><ul style="margin:0;padding-right:20px;display:flex;flex-direction:column;gap:6px">${p.els.map(x=>`<li>${x}</li>`).join("")}</ul></div>`;
+  body.innerHTML=`<div class="dl-h"><div><h3 id="dlgTitle">${p.title}</h3><div class="meta"><span>الأسبوع ${["الأول","الثاني","الثالث","الرابع"][p.w-1]} · ${DAYS[p.d]}</span><span class="chip c-all">${TYPE[p.type]}</span>${tagHTML(p.seg)}${pilHTML(p.pil)}</div></div><button type="button" class="x" id="closeDlg" aria-label="إغلاق">×</button></div>
+  <div class="dl-b"><div class="mock">${mockFor(p)}<small style="color:var(--dim);font-size:12px">ريفرنس توضيحي · التنفيذ بصور حقيقية</small></div>
+  <div class="col"><div class="goal"><h4>الهدف</h4><p>${p.goal}</p></div><div class="blk"><h4>الفكرة</h4><p>${p.idea}</p></div>${list}
+  <div class="blk"><div class="row" style="justify-content:space-between"><h4>النص المقترح</h4><button type="button" class="btn ghost" id="copy">نسخ النص</button></div><div class="cap" id="capt">${p.cap}</div></div>
+  <div class="kv"><div><h5>الدعوة للتفاعل</h5><p>${p.cta}</p></div><div><h5>مؤشر النجاح</h5><p>${p.kpi}</p></div>${p.prod?`<div><h5>ملاحظات الإنتاج</h5><p>${p.prod}</p></div>`:""}${p.ad?`<div><h5>استهداف الإعلان الممول</h5><p>${p.ad}</p></div>`:""}</div></div></div>`;
+  dlg.showModal();
+  document.getElementById("closeDlg").onclick=()=>dlg.close();
+  document.getElementById("copy").onclick=function(){const b=this;const ok=()=>{b.textContent="تم النسخ ✓";setTimeout(()=>b.textContent="نسخ النص",1600)};const sel=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById("capt"));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="النص محدد · انسخيه"};try{navigator.clipboard.writeText(p.cap).then(ok).catch(sel)}catch(e){sel()}};
+  if(isReel)document.getElementById("play").onclick=()=>play(p);
+}
+function play(p){stop();const lis=[...document.querySelectorAll("#shots li")],ov=body.querySelector(".phone .ov span"),bar=body.querySelector(".phone .bar i");let k=0;
+  const step=()=>{lis.forEach((l,j)=>l.classList.toggle("on",j===k));ov.textContent=p.shots[k][2];bar.style.width=((k+1)/p.shots.length*100)+"%";const ch=body.querySelectorAll(".chapters span");if(ch.length)ch.forEach((c,j)=>c.classList.toggle("on",j===Math.min(3,Math.max(0,k-1))));k++;if(k>=p.shots.length){clearInterval(timer);timer=null;}};
+  step();timer=setInterval(step,1900);}
+function stop(){if(timer){clearInterval(timer);timer=null;}}
+dlg.addEventListener("close",stop);dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close();});
+
+const NEEDS=["تفاصيل الأراضي الثلاث: النوع والمساحة والموقع والسعر والرقم المرجعي","فيديوهات وصور حقيقية لكل أرض، ولقطات درون","موظف أو مستشار يظهر في «اسأل الخبير» و«دراسة الموقع»","عائلة حقيقية لفيلم «ثلاثة أجيال»","عميل يوافق على تصوير «قصة عميل» كتابياً","أسعار المتر الموثّقة للأرض الاستثمارية مع الفترة الزمنية","أرقام الإيجار والبناء للأرض التجارية","مراجعة قانونية لمعلومة «الطابو والمالية»","ملف الشعار بجودة عالية (SVG أو PNG)","اعتماد ميزانية الإعلانات الممولة"];
+let saved={};try{saved=JSON.parse(localStorage.getItem("ardtabqa-needs")||"{}")}catch(e){}
+const nl=document.getElementById("needlist");
+nl.innerHTML=NEEDS.map((n,i)=>`<label for="need${i}"><input type="checkbox" id="need${i}" ${saved[i]?"checked":""}><span>${n}</span></label>`).join("");
+const prog=()=>{document.getElementById("prog").textContent=`تم استلام ${nl.querySelectorAll("input:checked").length} من ${NEEDS.length}`;};
+nl.addEventListener("change",e=>{saved[e.target.id.replace("need","")]=e.target.checked;try{localStorage.setItem("ardtabqa-needs",JSON.stringify(saved))}catch(err){}prog();});prog();
+
+const links=[...document.querySelectorAll("nav.top a")];
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id));}),{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("section.sec").forEach(s=>io.observe(s));
+})();
+</script>

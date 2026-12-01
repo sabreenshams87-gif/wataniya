@@ -1,0 +1,714 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>لاقيناها · الوطنية العقارية</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+
+/* Layout: a formal property dossier — paper ground, green ink, gold hairlines, numbered file tabs; same interactive calendar as «جذور», official tone */
+:root{
+  --bg:#F3F0E7; --paper:#FFFFFF; --paper2:#FAF8F2;
+  --ink:#14261C; --muted:#4A5B50; --dim:#6F7F73;
+  --green:#173A2A; --green2:#22513B; --gold:#A8812F; --goldf:#D4AF5A; --gold2:#EBD18F;
+  --line:rgba(23,58,42,.14); --line2:rgba(23,58,42,.08);
+  --res:#2F7A4C; --com:#B07714; --inv:#2E5E8C; --dia:#7A4FA0;
+  --display:'Cairo',Tahoma,sans-serif; --body:'Tajawal',Tahoma,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.75}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--green)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3,h4{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.3;font-weight:700}
+p{margin:0}
+button{font-family:var(--body);cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* hero */
+.hero{position:relative;background:var(--green);color:#F3EEDF;overflow:hidden}
+.hero .wrap{position:relative;z-index:1;padding-block:64px 52px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.hero .photo{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/3;border:1px solid rgba(212,175,90,.5);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.hero .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .photo .cap{position:absolute;bottom:0;left:0;right:0;padding:10px 14px;font-size:13px;background:linear-gradient(0deg,rgba(16,37,27,.85),transparent);color:#EBD18F}
+.fileno{font-size:13px;letter-spacing:.06em;color:var(--gold2);display:flex;gap:14px;flex-wrap:wrap}
+.fileno span{border:1px solid rgba(212,175,90,.45);padding:2px 10px;border-radius:3px}
+.hero h1{font-size:clamp(56px,9vw,104px);color:var(--goldf);line-height:1.1;margin-top:18px;font-weight:800}
+.hero .sub{font-family:var(--display);font-size:clamp(19px,2.3vw,24px);margin-top:10px;font-weight:600}
+.hero .tag{font-size:17px;color:#C9D7CB;margin-top:16px;max-width:40ch}
+.stats{display:flex;gap:0;flex-wrap:wrap;margin-top:28px;border-top:1px solid rgba(212,175,90,.4);border-bottom:1px solid rgba(212,175,90,.4)}
+.stat{padding:12px 20px 12px 24px;border-left:1px solid rgba(212,175,90,.25)}
+.stat:last-child{border-left:0}
+.stat b{display:block;font-family:var(--display);font-size:30px;color:var(--gold2);line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:#C9D7CB}
+
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(243,240,231,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:2px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+nav.top a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 12px;border-radius:4px;white-space:nowrap;font-weight:500}
+nav.top a:hover,nav.top a.on{color:#F3EEDF;background:var(--green)}
+
+section.sec{padding-block:72px;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:120px 1fr;gap:24px;margin-bottom:34px;align-items:start}
+.tab{font-family:var(--display);font-size:13px;color:var(--gold);border-top:3px solid var(--gold);padding-top:8px;font-weight:700}
+.sec-head h2{font-size:clamp(28px,3.6vw,40px);color:var(--green)}
+.sec-head p{color:var(--muted);font-size:17px;margin-top:8px;max-width:68ch}
+
+/* idea */
+.idea{display:grid;grid-template-columns:1.1fr 1fr;gap:36px}
+.quote{background:var(--paper);border:1px solid var(--line);border-right:5px solid var(--goldf);padding:28px 30px}
+.quote p{font-family:var(--display);font-size:clamp(24px,3vw,34px);line-height:1.55;color:var(--green);font-weight:700}
+.quote small{display:block;margin-top:12px;color:var(--dim);font-size:14px}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pl{background:var(--paper);border:1px solid var(--line);padding:16px 18px}
+.pl b{font-family:var(--display);color:var(--gold);font-size:13px}
+.pl h4{font-size:17px;color:var(--green);margin-top:2px}
+.pl p{font-size:14.5px;color:var(--muted)}
+.mix{margin-top:36px;display:flex;flex-direction:column;gap:10px}
+.mixbar{display:flex;height:40px;overflow:hidden;border:1px solid var(--line)}
+.mixbar div{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#FFFFFF;min-width:0;white-space:nowrap;overflow:hidden}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;background:var(--c);margin-left:6px}
+
+/* audience */
+.aud{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.acard{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--c);padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.acard h3{font-size:20px;color:var(--green)}
+.acard dl{margin:0;display:flex;flex-direction:column;gap:8px}
+.acard dt{font-size:12px;color:var(--c);font-weight:700}
+.acard dd{margin:0;font-size:14.5px;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:2px 9px;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.c-res{color:var(--res)} .c-com{color:var(--com)} .c-inv{color:var(--inv)} .c-all{color:var(--green)} .c-dia{color:var(--dia)}
+
+/* calendar */
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{background:var(--paper);color:var(--muted);border:1px solid var(--line);padding:7px 14px;border-radius:4px;font-size:14px}
+.filters button[aria-pressed="true"]{background:var(--green);color:#F3EEDF;border-color:var(--green);font-weight:700}
+.cal{display:grid;grid-template-columns:96px repeat(4,1fr);gap:10px}
+.cal .dh{font-size:13px;color:var(--dim);text-align:center;font-weight:700}
+.cal .wk{font-family:var(--display);color:var(--green);display:flex;flex-direction:column;justify-content:center;font-size:15px;line-height:1.35;font-weight:700;border-right:3px solid var(--goldf);padding-right:10px}
+.cal .wk small{font-family:var(--body);color:var(--gold);font-size:12.5px;font-weight:700}
+.post{background:var(--paper);border:1px solid var(--line);padding:14px;text-align:right;color:var(--ink);display:flex;flex-direction:column;gap:8px;min-height:156px;transition:transform .2s,box-shadow .2s,opacity .25s;min-width:0}
+.post:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(23,58,42,.12);border-color:var(--gold)}
+.post.dim{opacity:.25}
+.post .ty{font-size:12px;color:var(--gold);display:flex;justify-content:space-between;gap:6px;font-weight:700}
+.post h4{font-size:16.5px;line-height:1.4;color:var(--green)}
+.post .go{font-size:13px;color:var(--muted);line-height:1.55}
+.post .tags{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap}
+.dayname{display:none}
+
+/* refs */
+.refs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ref{background:var(--paper);border:1px solid var(--line);padding:12px;display:flex;flex-direction:column;gap:8px;text-align:right;color:var(--ink);min-width:0}
+.ref:hover{border-color:var(--gold)}
+.ref .stage{display:grid;place-items:center;aspect-ratio:3/4;width:100%;background:#E9E4D6;overflow:hidden}
+.ref .stage>*{transform:scale(.6)}
+.ref h4{font-size:15px;color:var(--green)}
+.ref small{color:var(--dim);font-size:12px}
+
+/* identity */
+.idgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:var(--paper);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.panel h3{font-size:19px;color:var(--green)}
+.sw{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.sw div{padding:12px;min-height:80px;display:flex;flex-direction:column;justify-content:flex-end;font-size:12px}
+.sw b{font-size:14px}
+.voice{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.voice div{border:1px solid var(--line);padding:12px}
+.voice h5{margin:0 0 6px;font-size:13px;font-family:var(--display)}
+.voice p{font-size:14px;color:var(--muted)}
+.ok{color:var(--res)} .no{color:#A33A2C}
+.dd{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dd ul{margin:0;padding:0 18px 0 0;display:flex;flex-direction:column;gap:6px;font-size:14.5px;color:var(--muted)}
+.dd h4{font-size:15px;margin-bottom:6px}
+
+/* campaign, kpi, needs */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);background:var(--paper)}
+.step{padding:22px;display:flex;flex-direction:column;gap:8px;border-left:1px solid var(--line);min-width:0}
+.step:last-child{border-left:0}
+.step b{font-family:var(--display);font-size:13px;color:var(--gold)}
+.step h4{font-size:17px;color:var(--green)}
+.step p{font-size:14.5px;color:var(--muted)}
+.tbl{overflow-x:auto;border:1px solid var(--line);background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+th,td{padding:14px 16px;text-align:right;border-bottom:1px solid var(--line2)}
+th{font-family:var(--display);font-weight:700;color:#F3EEDF;background:var(--green);font-size:14.5px}
+td{color:var(--muted)} td b{color:var(--ink);font-variant-numeric:tabular-nums}
+.needs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.needs label{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);padding:13px 15px;cursor:pointer;font-size:15px}
+.needs input{accent-color:var(--green);width:18px;height:18px;margin-top:4px;flex:none}
+.needs label:has(input:checked){border-color:var(--res)}
+.needs label:has(input:checked) span{color:var(--dim);text-decoration:line-through}
+.prog{font-size:14px;color:var(--muted);margin-bottom:12px}
+footer{padding-block:36px;color:var(--dim);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+/* dialog */
+dialog{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:0;width:min(1060px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto}
+dialog::backdrop{background:rgba(12,26,19,.6);backdrop-filter:blur(3px)}
+.dl-h{position:sticky;top:0;z-index:2;background:var(--green);color:#F3EEDF;padding:18px 22px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.dl-h h3{font-size:clamp(21px,2.8vw,28px);color:#F3EEDF}
+.dl-h .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;font-size:13px;color:#C9D7CB;align-items:center}
+.dl-h .chip{background:#F3EEDF}
+.x{background:transparent;border:1px solid rgba(243,238,223,.4);color:#F3EEDF;width:38px;height:38px;border-radius:50%;font-size:20px;flex:none}
+.dl-b{padding:22px;display:grid;grid-template-columns:340px 1fr;gap:28px}
+.goal{border:1px solid var(--goldf);background:#FBF6E8;padding:14px 16px}
+.goal h4{font-size:14px;color:var(--gold);margin-bottom:4px}
+.blk{display:flex;flex-direction:column;gap:8px}
+.blk h4{font-size:16px;color:var(--green)}
+.blk p,.blk li{color:var(--muted);font-size:15px}
+.col{display:flex;flex-direction:column;gap:20px;min-width:0}
+.mock{display:flex;flex-direction:column;align-items:center;gap:10px;position:sticky;top:100px;align-self:start}
+.shots{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.shots li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:10px 12px;border:1px solid var(--line);background:var(--paper);transition:background .2s,border-color .2s}
+.shots li.on{border-color:var(--gold);background:#FBF6E8}
+.shots .t{font-size:13px;color:var(--gold);font-weight:700;direction:ltr;text-align:right}
+.shots .v{color:var(--ink);font-size:14.5px}
+.shots .o{color:var(--green2);font-size:13.5px;margin-top:2px;font-weight:500}
+.btn{background:var(--green);color:#F3EEDF;border:0;padding:9px 16px;border-radius:4px;font-weight:700;font-size:14px}
+.btn.ghost{background:transparent;color:var(--green);border:1px solid var(--line)}
+.cap{background:var(--paper);border:1px solid var(--line);padding:12px 14px;white-space:pre-wrap;font-size:15px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kv div{background:var(--paper);border:1px solid var(--line2);padding:12px 14px}
+.kv h5{margin:0 0 4px;font-size:12px;color:var(--gold);font-family:var(--body)}
+.kv p{font-size:14px;color:var(--muted)}
+
+/* ---------- mockups ---------- */
+.logo{display:flex;align-items:center;gap:6px;font-family:var(--display);font-size:10.5px;line-height:1.15;color:#EBD18F;font-weight:700}
+.logo svg{width:20px;height:20px}
+.igpost{width:300px;max-width:100%;background:#FFFFFF;color:#111;border-radius:10px;overflow:hidden;box-shadow:0 18px 44px rgba(20,38,28,.28);font-family:var(--body);text-align:right}
+.igpost .ih{display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:12.5px;font-weight:700;line-height:1.2}
+.igpost .ih small{display:block;font-weight:400;font-size:10.5px;color:#666}
+.igpost .ih .dots{margin-right:auto;color:#444;font-size:10px;letter-spacing:1px}
+.igpost .av{width:30px;height:30px;border-radius:50%;background:#173A2A;display:grid;place-items:center;padding:4px;flex:none;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #D4AF5A}
+.igpost .av svg{width:100%;height:100%}
+.igpost .media{position:relative;aspect-ratio:4/5;overflow:hidden;background:#173A2A}
+.igpost .ia{display:flex;gap:14px;padding:8px 12px 2px;font-size:19px;color:#111}
+.igpost .ia .sv{margin-right:auto}
+.igpost .ic{padding:2px 12px 12px;font-size:12px;color:#222;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.phone{width:260px;max-width:100%;aspect-ratio:9/16;border-radius:30px;border:8px solid #0B1510;background:#000;position:relative;overflow:hidden;box-shadow:0 20px 50px rgba(20,38,28,.35)}
+.phone>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.phone .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.4),transparent 22%,transparent 55%,rgba(0,0,0,.75))}
+.phone .bar{position:absolute;top:10px;left:10px;right:10px;height:3px;background:rgba(255,255,255,.25);border-radius:2px;overflow:hidden;z-index:4}
+.phone .bar i{display:block;height:100%;width:0;background:#fff;transition:width .4s}
+.phone .rl{position:absolute;top:20px;right:14px;z-index:4;color:#fff;font-weight:700;font-size:15px}
+.phone .ov{position:absolute;left:12px;right:12px;bottom:104px;z-index:4;text-align:center;font-family:var(--display);font-size:15.5px;line-height:1.5;color:#fff;font-weight:700}
+.phone .ov span{background:rgba(0,0,0,.62);padding:2px 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.phone .who{position:absolute;bottom:14px;right:12px;left:48px;z-index:4;display:flex;gap:8px;align-items:center;font-size:11.5px;color:#fff;line-height:1.3}
+.phone .who i{width:26px;height:26px;border-radius:50%;background:#F3EEDF;display:grid;place-items:center;flex:none;padding:3px}
+.phone .who small{opacity:.85}
+.phone .side{position:absolute;left:10px;bottom:60px;z-index:4;display:flex;flex-direction:column;gap:12px;color:#fff;font-size:18px;text-align:center}
+.phone .side small{display:block;font-size:10px}
+.lt{position:absolute;z-index:3;right:0;top:46px;background:#173A2A;color:#F3EEDF;padding:6px 12px 6px 16px;border-right:4px solid #D4AF5A;font-size:11.5px;line-height:1.4;max-width:84%}
+.lt b{display:block;font-family:var(--display);font-size:13.5px;color:#EBD18F}
+.chapters{position:absolute;z-index:3;top:46px;left:10px;right:10px;display:flex;gap:4px;flex-wrap:wrap;justify-content:center}
+.chapters span{background:rgba(23,58,42,.85);color:#EBD18F;font-size:10.5px;padding:3px 8px;border:1px solid rgba(212,175,90,.6);font-weight:700}
+.chapters span.on{background:#D4AF5A;color:#14261C}
+.ticker{position:absolute;z-index:3;left:0;right:0;bottom:62px;background:#173A2A;color:#F3EEDF;font-size:11px;display:flex;gap:14px;padding:5px 10px;white-space:nowrap;overflow:hidden;border-top:2px solid #D4AF5A}
+.ticker b{color:#EBD18F}
+.bulletin{position:absolute;z-index:3;top:44px;right:10px;left:10px;background:rgba(23,58,42,.9);border:1px solid #D4AF5A;color:#F3EEDF;padding:8px 10px;font-size:11px}
+.bulletin b{display:block;font-family:var(--display);font-size:14px;color:#EBD18F}
+.spark{display:block;margin-top:6px;width:100%;height:34px}
+.pin2{position:absolute;z-index:3;background:#FFFFFF;color:#173A2A;font-size:10.5px;font-weight:700;padding:2px 7px;border-right:3px solid #D4AF5A;box-shadow:0 2px 8px rgba(0,0,0,.3);white-space:nowrap}
+.split{position:absolute;inset:0;z-index:2}
+.split img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split .b{clip-path:polygon(0 0,100% 0,100% 48%,0 62%)}
+.split .lbl{position:absolute;left:10px;background:rgba(0,0,0,.6);color:#fff;font-size:10.5px;padding:2px 8px;z-index:3}
+.badge{position:absolute;z-index:3;top:46px;left:12px;background:#D4AF5A;color:#14261C;font-family:var(--display);font-weight:800;font-size:12px;padding:3px 10px}
+/* dossier */
+.dos{width:100%;background:#FFFFFF;color:#14261C;font-size:10.5px;box-shadow:0 10px 30px rgba(0,0,0,.3);position:relative}
+.dos .hd{background:#173A2A;color:#F3EEDF;display:flex;justify-content:space-between;align-items:center;padding:7px 10px}
+.dos .hd b{font-family:var(--display);font-size:12.5px;color:#EBD18F}
+.dos .hd small{font-size:9.5px;color:#C9D7CB}
+.dos .ph{position:relative;height:96px}
+.dos .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dos .tag{position:absolute;top:8px;right:8px;color:#fff;font-size:9.5px;font-weight:700;padding:2px 8px}
+.dos table{min-width:0;font-size:10.5px}
+.dos td{padding:4px 10px;border-bottom:1px solid #EEE9DC;color:#14261C}
+.dos td:first-child{color:#6F7F73;width:38%}
+.dos .ft{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;background:#FAF8F2;font-size:9.5px;color:#4A5B50}
+.seal{position:absolute;left:10px;top:118px;width:52px;height:52px;border-radius:50%;border:2px solid #A8812F;color:#A8812F;display:grid;place-items:center;font-family:var(--display);font-size:10px;font-weight:800;transform:rotate(-12deg);background:rgba(255,255,255,.85);text-align:center;line-height:1.1}
+.qr{width:26px;height:26px;background:conic-gradient(#14261C 25%,#fff 0 50%,#14261C 0 75%,#fff 0) 0 0/8px 8px;border:2px solid #14261C}
+.paperbg{position:absolute;inset:0;background:#F6F2E7;padding:20px 18px;display:flex;flex-direction:column;gap:10px;color:#14261C}
+.paperbg .kick{font-size:11px;color:#A8812F;font-weight:700;font-family:var(--display)}
+.paperbg h5{margin:0;font-family:var(--display);font-size:24px;line-height:1.3;color:#173A2A;font-weight:800}
+.paperbg ol{margin:0;padding:0 18px 0 0;font-size:12px;color:#4A5B50;display:flex;flex-direction:column;gap:3px}
+.paperbg .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(23,58,42,.2);padding-top:8px;font-size:10.5px;color:#4A5B50}
+.term{font-family:var(--display);font-size:46px;color:#173A2A;font-weight:800;line-height:1.1}
+.term-en{font-size:11px;color:#A8812F;letter-spacing:.08em;direction:ltr;text-align:right}
+.bars{flex:1;display:flex;align-items:flex-end;gap:18px;padding:0 6px;border-bottom:2px solid #173A2A;min-height:90px}
+.bars div{flex:1;position:relative;display:flex;justify-content:center}
+.bars div span{position:absolute;top:-18px;font-size:10.5px;font-weight:700;white-space:nowrap}
+.bl{display:flex;gap:18px;padding:0 6px;font-size:10.5px;text-align:center;color:#4A5B50}
+.bl span{flex:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr}
+  .aud{grid-template-columns:1fr 1fr}
+  .refs{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:1fr 1fr}
+  .step:nth-child(2){border-left:0}
+  .dl-b{grid-template-columns:1fr}
+  .mock{position:static}
+}
+@media (max-width:760px){
+  .idea,.idgrid,.needs,.pillars{grid-template-columns:1fr}
+  .sec-head{grid-template-columns:1fr;gap:10px}
+  .tab{max-width:120px}
+  .cal{grid-template-columns:1fr}
+  .cal .dh{display:none}
+  .cal .wk{margin-top:18px;flex-direction:row;gap:10px;align-items:baseline}
+  .dayname{display:inline}
+  .refs{grid-template-columns:1fr 1fr}
+  .dd,.kv,.voice{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .aud,.steps,.refs{grid-template-columns:1fr}
+  .step{border-left:0;border-bottom:1px solid var(--line)}
+  section.sec{padding-block:52px}
+}
+
+/* Layout (option 4d): «لاقيناها» — a handwritten request card meets a gold «found» stamp; arch-framed photos as the place that was found */
+.archimg{border-radius:999px 999px 6px 6px;overflow:hidden;position:relative;border:3px solid var(--goldf)}
+.archimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .wrap{grid-template-columns:1.15fr .85fr}
+.hero .doorwrap{display:flex;justify-content:center}
+.hero .door{width:min(340px,100%);aspect-ratio:3/4.2;position:relative}
+.hero .door .cap{position:absolute;bottom:0;left:0;right:0;padding:10px 14px;font-size:12.5px;background:linear-gradient(0deg,rgba(16,37,27,.85),transparent);color:#EBD18F;text-align:center;z-index:2}
+.hero .door .st{position:absolute;z-index:2;top:38%;left:50%;transform:translate(-50%,-50%) rotate(-10deg);border:4px solid #D4AF5A;color:#D4AF5A;font-family:var(--display);font-weight:800;font-size:34px;padding:2px 18px;background:rgba(16,37,27,.55);white-space:nowrap}
+.flowline{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);background:var(--paper);margin-top:30px}
+.flowline div{padding:16px;border-left:1px solid var(--line);min-width:0}
+.flowline div:last-child{border-left:0}
+.flowline b{display:block;font-family:var(--display);color:var(--gold);font-size:12.5px}
+.flowline h4{font-size:16px;color:var(--green)}
+.flowline p{font-size:13.5px;color:var(--muted)}
+.facecard{display:grid;grid-template-columns:220px 1fr;gap:28px;background:var(--paper);border:1px solid var(--line);padding:24px;align-items:center}
+.facecard .archimg{aspect-ratio:3/4}
+.facecard h3{font-size:24px;color:var(--green)}
+.facegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.facegrid div{border-right:3px solid var(--goldf);padding:4px 12px 4px 0}
+.facegrid h5{margin:0;font-family:var(--display);font-size:14px;color:var(--gold)}
+.facegrid p{font-size:14.5px;color:var(--muted)}
+.lands{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.land{background:var(--paper);border:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.land .archimg{aspect-ratio:4/5}
+.land b.n{font-family:var(--display);color:var(--gold);font-size:13px}
+.land h4{font-size:17px;color:var(--green)}
+.land p{font-size:14px;color:var(--muted)}
+.land .req{background:#FBF6E8;border-right:3px solid var(--goldf);padding:8px 10px;font-size:13.5px;color:var(--ink)}
+.kit{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.kit div{background:var(--paper);border:1px solid var(--line);padding:16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.kit .ic{width:46px;height:46px;border:2px solid var(--goldf);border-radius:50%;display:grid;place-items:center;font-size:20px}
+.kit h4{font-size:16px;color:var(--green)}
+.kit p{font-size:13.5px;color:var(--muted)}
+/* script table in dialog */
+.script{overflow-x:auto;border:1px solid var(--line);background:var(--paper)}
+.script table{min-width:620px;font-size:14px}
+.script th{font-size:13px;padding:10px 12px}
+.script td{padding:10px 12px;vertical-align:top;color:var(--ink)}
+.script td.t{color:var(--gold);font-weight:700;direction:ltr;text-align:right;white-space:nowrap;width:62px}
+.script td.os{color:var(--green2);font-weight:600}
+.script td.vo{font-family:var(--display);font-weight:600;color:var(--green)}
+.script tr.on td{background:#FBF6E8}
+.hooks{display:flex;flex-direction:column;gap:6px}
+.hooks div{display:grid;grid-template-columns:28px 1fr;gap:8px;align-items:start;background:var(--paper);border:1px solid var(--line);padding:8px 10px;font-size:14.5px}
+.hooks b{font-family:var(--display);color:var(--gold)}
+.hooks div.main{border-color:var(--goldf);background:#FBF6E8}
+.chipsrow{display:flex;gap:6px;flex-wrap:wrap}
+.chipsrow span{background:var(--paper);border:1px solid var(--line);font-size:13px;padding:3px 9px;color:var(--muted)}
+/* option-4d mockups */
+.reqcard{position:absolute;z-index:3;top:42px;right:12px;left:12px;background:#FFFDF6;color:#14261C;padding:7px 10px;font-size:10.5px;line-height:1.5;box-shadow:0 6px 16px rgba(0,0,0,.35);transform:rotate(-1.5deg);border-top:3px solid #D4AF5A}
+.reqcard b{display:block;font-family:var(--display);font-size:11px;color:#A8812F}
+.stamp2{position:absolute;z-index:3;top:46%;left:50%;transform:translate(-50%,-50%) rotate(-10deg);border:3px solid #D4AF5A;color:#D4AF5A;font-family:var(--display);font-weight:800;font-size:24px;padding:0 12px;background:rgba(16,37,27,.6);white-space:nowrap}
+.ptag{position:absolute;z-index:3;left:12px;top:86px;background:#D4AF5A;color:#14261C;font-family:var(--display);font-weight:800;font-size:13px;padding:4px 12px 4px 16px;clip-path:polygon(0 50%,12px 0,100% 0,100% 100%,12px 100%)}
+.dcard{position:absolute;inset:0;background:#173A2A;display:flex;flex-direction:column;align-items:center;padding:14px 16px 12px;gap:7px;color:#F3EEDF}
+.dcard .k{font-size:10.5px;color:#EBD18F;font-weight:700;align-self:stretch;display:flex;justify-content:space-between}
+.dcard .rq{align-self:stretch;background:#FFFDF6;color:#14261C;font-size:10.5px;padding:5px 8px;border-right:3px solid #D4AF5A}
+.dcard .arch{width:56%;aspect-ratio:3/3.4;border-radius:999px 999px 4px 4px;overflow:hidden;position:relative;border:3px solid #D4AF5A}
+.dcard .arch .s{position:absolute;z-index:2;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-10deg);border:2px solid #D4AF5A;color:#D4AF5A;font-family:var(--display);font-weight:800;font-size:13px;padding:0 8px;background:rgba(16,37,27,.6);white-space:nowrap}
+.dcard h5{margin:0;font-family:var(--display);font-size:17px;font-weight:800;text-align:center;line-height:1.3}
+.dcard .facts{display:flex;gap:5px;flex-wrap:wrap;justify-content:center}
+.dcard .facts span{border:1px solid rgba(212,175,90,.6);font-size:10px;padding:1px 7px;color:#EBD18F}
+.dcard .pr{background:#D4AF5A;color:#14261C;font-family:var(--display);font-weight:800;font-size:12.5px;padding:2px 14px}
+.slots{display:flex;gap:6px;flex-wrap:wrap}
+.slots span{background:#fff;color:#173A2A;font-size:11px;font-weight:700;padding:3px 8px}
+.formcard{background:#fff;color:#14261C;padding:10px 12px;display:flex;flex-direction:column;gap:6px;font-size:11.5px}
+.formcard div{border-bottom:1px dashed #C9BC98;padding-bottom:4px}
+.formcard b{color:#A8812F;font-family:var(--display)}
+.reelbox{display:grid;grid-template-columns:320px 1fr;gap:28px;align-items:start}
+.reelbox video{width:100%;max-width:320px;aspect-ratio:9/16;background:#0B1510;border-radius:18px;border:6px solid #0B1510;box-shadow:0 20px 50px rgba(20,38,28,.3)}
+.beats{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-width:0}
+.beats div{background:var(--paper);border:1px solid var(--line);border-right:3px solid var(--goldf);padding:12px 14px}
+.beats b{font-family:var(--display);color:var(--gold);font-size:13px}
+.beats h4{font-size:16px;color:var(--green)}
+.beats p{font-size:14px;color:var(--muted)}
+.beats .note{grid-column:1/-1;font-size:13.5px;color:var(--dim)}
+@media (max-width:760px){.reelbox{grid-template-columns:1fr}.reelbox video{margin:0 auto}.beats{grid-template-columns:1fr}}
+@media (max-width:980px){.kit{grid-template-columns:repeat(3,1fr)}.lands{grid-template-columns:1fr 1fr}.facecard{grid-template-columns:160px 1fr}.flowline{grid-template-columns:1fr 1fr}.flowline div{border-bottom:1px solid var(--line)}}
+@media (max-width:640px){.kit{grid-template-columns:1fr 1fr}.facecard{grid-template-columns:1fr}.facecard .archimg{max-width:220px}.facegrid{grid-template-columns:1fr}}
+@media (max-width:420px){.lands,.kit,.flowline{grid-template-columns:1fr}}
+</style>
+
+<div dir="rtl" lang="ar">
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="fileno"><span>الخيار ٤</span><span>حملة مبيعات</span><span>٥ ريلز + ١١ بوست</span></div>
+    <h1>لاقيناها</h1>
+    <p class="sub">لاقينالك المكان المناسب.</p>
+    <p class="tag">كل ريل مونتاج بس، بدون ناس وبدون ترتيبات: رسالة زبون بتنكتب على الشاشة، فلاش وختم «لاقيناها ✓»، خريطة الموقع، المعلومات، والسعر، مع تعليق صوتي. وبالآخر: «بتدوّر على شي معيّن؟ احكيلنا… ومنلاقيلك ياه». كل اللي بنحتاجه لقطات للأرض.</p>
+    <div class="stats">
+      <div class="stat"><b>16</b><span>منشور</span></div>
+      <div class="stat"><b>5</b><span>ريلز بسكربت كامل</span></div>
+      <div class="stat"><b>11</b><span>بوست</span></div>
+      <div class="stat"><b>4</b><span>أراضي</span></div>
+    </div>
+  </div>
+  <div class="doorwrap"><div class="door archimg"><img src="img/village.jpg" alt="أرض بين التلال"><span class="st">لاقيناها ✓</span><span class="cap">صورة توضيحية · Pexels</span></div></div>
+</div></header>
+
+<nav class="top" aria-label="أقسام الخطة"><div class="wrap">
+  <a href="#idea">الفكرة</a><a href="#reel">الريل المرجعي</a><a href="#lands">الأراضي الأربعة</a><a href="#calendar">تقويم الشهر</a><a href="#refs">الريفرنسات</a><a href="#kit">أدوات التصوير</a><a href="#sales">نظام البيع</a><a href="#kpi">القياس</a><a href="#needs">المطلوب من العميل</a>
+</div></nav>
+
+<main>
+<section class="sec" id="idea"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠١ · الفكرة</span><div><h2>من الطلب… لـ«لاقيناها»</h2><p>الناس ما بتدوّر على «أرض للبيع». الناس بتدوّر على حل لحاجة محددة: بيت لعيلتها، مكان لمشروعها، أو استثمار آمن. كل ريل بيبلّش بهالحاجة، وبينتهي بالأرض اللي بتحلّها. الهوك جاهز من أول ثانية، لأنه المشاهد بيشوف حاله بالطلب.</p></div></div>
+  <div class="idea">
+    <div class="quote"><p>«لاقينالك المكان المناسب.»</p><small>الشعار · وكلمة «لاقيناها ✓» بتطلع كختم ذهبي بكل ريل وبوست</small></div>
+    <div class="pillars">
+      <div class="pl"><b>العنصر ١</b><h4>رسالة الطلب</h4><p>فقاعة رسالة بتنكتب على الشاشة: شو الزبون بيدوّر عليه بالزبط.</p></div>
+      <div class="pl"><b>العنصر ٢</b><h4>اللحظة</h4><p>فلاش أبيض، والختم الذهبي «لاقيناها ✓» بينزل مع صوت ضربة.</p></div>
+      <div class="pl"><b>العنصر ٣</b><h4>الإثبات</h4><p>معلومات حقيقية بتثبت إنه الأرض بتحل الطلب: الموقع، المساحة، السند، والسعر.</p></div>
+      <div class="pl"><b>العنصر ٤</b><h4>الدعوة</h4><p>«احكيلنا شو بتدوّر عليه… ومنلاقيلك ياه». بتجيب طلبات حقيقية على واتساب.</p></div>
+    </div>
+  </div>
+  <div class="flowline">
+    <div><b>١</b><h4>الطلب</h4><p>فقاعة رسالة بتنكتب فوق لقطة الأرض.</p></div>
+    <div><b>٢</b><h4>لاقيناها</h4><p>فلاش، والختم الذهبي بينزل وبيهتز.</p></div>
+    <div><b>٣</b><h4>الموقع</h4><p>خط ذهبي على الخريطة من معلم معروف للأرض.</p></div>
+    <div><b>٤</b><h4>التفاصيل</h4><p>المساحة، الخدمات، السند، والسعر.</p></div>
+    <div><b>٥</b><h4>الدعوة</h4><p>«احكيلنا شو بتدوّر عليه».</p></div>
+  </div>
+  <div class="mix"><div class="mixbar" id="mixbar"></div><div class="legend" id="legend"></div></div>
+</div></section>
+
+<section class="sec" id="reel"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٢ · الريل المرجعي</span><div><h2>كله مونتاج، بدون ناس</h2><p>هاد الريل المرجعي لأرض العيلة. نفس القالب بيتكرر بكل الريلز، وبيتغيّر بس الطلب واللقطات والمعلومات. كل اللي بنحتاجه لقطات للأرض بالموبايل أو الدرون، وتعليق صوتي.</p></div></div>
+  <div class="reelbox">
+    <video src="reel.mp4" controls playsinline preload="metadata" poster="img/reel-poster.jpg"></video>
+    <div class="beats">
+      <div><b>٠–٦ث</b><h4>الطلب</h4><p>فقاعة رسالة بتنكتب حرف حرف مع صوت كتابة.</p></div>
+      <div><b>٦–٨ث</b><h4>لاقيناها</h4><p>فلاش أبيض، والختم الذهبي بينزل وبيهتز مع ضربة.</p></div>
+      <div><b>٨–١٢ث</b><h4>الموقع</h4><p>خط ذهبي على الخريطة من معلم معروف، ودبوس، وعدّاد دقايق.</p></div>
+      <div><b>١٢–١٧ث</b><h4>المعلومات</h4><p>٤ معلومات بتطلع بعلامة ✓ فوق لقطة الأرض.</p></div>
+      <div><b>١٧–١٩ث</b><h4>السعر</h4><p>بطاقة ذهبية بالسعر والتقسيط.</p></div>
+      <div><b>١٩–٢٣ث</b><h4>الختام</h4><p>«بتدوّر على شي معيّن؟ احكيلنا»، وزر الواتساب.</p></div>
+      <p class="note">الصوت: تعليق بالصوت المعتمد (Gemini)، وموسيقى بتوطى تحت الحكي، ومؤثرات. الصور من Pexels والأرقام توضيحية.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="lands"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٣ · الأراضي</span><div><h2>أربع طلبات، أربع أراضي</h2><p>لكل أرض طلب بيمثّل زبونها. الطلبات بتنكتب من أسئلة حقيقية بتوصل للوطنية. أنواع الأراضي مقترحة، وبتتعدّل حسب الأراضي الأربعة اللي بتختارها الشركة.</p></div></div>
+  <div class="lands" id="landlist"></div>
+</div></section>
+
+<section class="sec" id="calendar"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٤ · التقويم</span><div><h2>١٦ منشور: ٥ ريلز و١١ بوست</h2><p>كبسي على أي ريل لتشوفي السكربت الكامل: كل مشهد بوقته، والصورة، والتعليق الصوتي بالحرف، والنص على الشاشة، و٣ هوكات بديلة، والموسيقى، ووقت التصوير، واللقطات الإضافية.</p></div></div>
+  <div class="filters" id="filters" role="group" aria-label="فلترة المنشورات"></div>
+  <div class="cal" id="cal"></div>
+</div></section>
+
+<section class="sec" id="refs"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٥ · الريفرنسات</span><div><h2>شكل كل منشور قبل التنفيذ</h2><p>الصور من Pexels للتوضيح، والتنفيذ النهائي بلقطات أراضي الوطنية الحقيقية.</p></div></div>
+  <div class="refs" id="refgrid"></div>
+</div></section>
+
+<section class="sec" id="kit"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٦ · أدوات التصوير</span><div><h2>بسيطة، وأغلبها بالمونتاج</h2><p>لقطات للأرض بالموبايل أو الدرون، والباقي قوالب مونتاج بتنعمل مرة وحدة.</p></div></div>
+  <div class="kit">
+    <div><span class="ic">💬</span><h4>فقاعة الرسالة</h4><p>قالب رسالة بتنكتب حرف حرف بأول كل ريل.</p></div>
+    <div><span class="ic">✓</span><h4>ختم «لاقيناها»</h4><p>ختم ذهبي متحرك بينزل بلحظة «لاقيناها».</p></div>
+    <div><span class="ic">📍</span><h4>خط الخريطة</h4><p>خط ذهبي من معلم معروف للأرض، مع الدبوس وعدد الدقايق.</p></div>
+    <div><span class="ic">📱</span><h4>لقطات الأرض</h4><p>دقيقة إلى دقيقتين لكل أرض، بالموبايل أو الدرون، عمودي ٩:١٦.</p></div>
+    <div><span class="ic">🎙</span><h4>التعليق الصوتي</h4><p>بالصوت المعتمد (Gemini)، أو بصوت حدا من الشركة، مع موسيقى ومؤثرات.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="sales"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٧ · نظام البيع</span><div><h2>من «احكيلنا» لـ«لاقيناها»</h2><p>الحملة نفسها بتجمع طلبات. كل حدا بيبعت طلبه بياخد رد خلال ٥ دقايق، ولما نلاقيله أرض مناسبة بنبعتله رسالة: «لاقيناها».</p></div></div>
+  <div class="steps">
+    <div class="step"><b>الخطوة ١</b><h4>الريل كإعلان</h4><p>بيوصل لجمهور الفئة المناسبة، واللي بيشوفه للآخر بيوصله إعلان البطاقة.</p></div>
+    <div class="step"><b>الخطوة ٢</b><h4>الطلب على واتساب</h4><p>٣ أسئلة: لشو الأرض؟ وين؟ وقديش الميزانية؟</p></div>
+    <div class="step"><b>الخطوة ٣</b><h4>«لاقيناها»</h4><p>ترشيح أرض بتناسب الطلب، مع صورها ومعلوماتها.</p></div>
+    <div class="step"><b>الخطوة ٤</b><h4>المعاينة</h4><p>موعد بالأرض، أو مكالمة فيديو للمغترب.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="kpi"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٨ · القياس</span><div><h2>أرقام الشهر</h2><p>أهداف أوّلية، وبنراجعها كل أسبوع.</p></div></div>
+  <div class="tbl"><table>
+    <thead><tr><th>المقياس</th><th>الهدف</th><th>ليش مهم</th></tr></thead>
+    <tbody>
+      <tr><td>مشاهدة أول ٣ ثواني (قوة الهوك)</td><td><b>60٪+</b></td><td>بتقيس إذا بطاقة الطلب بتوقف التمرير</td></tr>
+      <tr><td>طلبات على واتساب</td><td><b>60+</b></td><td>كل طلب زبون محتمل معروف شو بدّه</td></tr>
+      <tr><td>نسبة الطلبات اللي بتتحول لمعاينة</td><td><b>20٪+</b></td><td>بتقيس جودة الترشيح والمتابعة</td></tr>
+      <tr><td>معاينات محجوزة</td><td><b>10+</b></td><td>الأقرب للصفقة</td></tr>
+      <tr><td>صفقات</td><td><b>[__]</b></td><td>بيتحدد مع الوطنية</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section class="sec" id="needs"><div class="wrap">
+  <div class="sec-head"><span class="tab">٠٩ · المتطلبات</span><div><h2>المطلوب من العميل</h2><p>علّمي على كل بند بيوصل. القائمة بتنحفظ على هالجهاز بس.</p></div></div>
+  <p class="prog" id="prog"></p>
+  <div class="needs" id="needlist"></div>
+</div></section>
+</main>
+
+<div class="wrap"><footer><span>إعداد: Athena Agency</span><span>الوطنية العقارية · الخيار ٤ «لاقيناها»</span></footer></div>
+<dialog id="dlg" aria-labelledby="dlgTitle"><div id="dlgBody"></div></dialog>
+</div>
+
+<script>
+(function(){
+const SEG={res:{n:"سكنية",c:"c-res"},com:{n:"تجارية",c:"c-com"},inv:{n:"استثمارية",c:"c-inv"},vw:{n:"سكنية بإطلالة",c:"c-dia"},all:{n:"كل الفئات",c:"c-all"}};
+const PIL={brand:{n:"تعريف",c:"#173A2A"},sale:{n:"بيع الأراضي",c:"#2F7A4C"},lead:{n:"جمع طلبات",c:"#2E5E8C"},close:{n:"معاينة وإغلاق",c:"#A8812F"}};
+const DAYS=["الأحد","الثلاثاء","الخميس","السبت"];
+const TYPE={reel:"ريل",design:"بوست",carousel:"كاروسيل"};
+const tree=c=>`<svg viewBox="-40 -70 80 125" aria-hidden="true"><g fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round"><path d="M0 50 V-10"/><path d="M0 10 C-20 0 -30 -15 -34 -30"/><path d="M0 0 C18 -8 28 -22 30 -40"/><path d="M0 -10 C-6 -26 -2 -40 4 -52"/></g></svg>`;
+const logo=c=>`<div class="logo" style="color:${c||"#EBD18F"}">${tree(c||"#D4AF5A")}<span>المجموعة<br>الوطنية العقارية</span></div>`;
+const I=(k,x)=>`<img src="img/${k}.jpg" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;${x||""}">`;
+const post=(media,cap)=>`<div class="igpost"><div class="ih"><span class="av">${tree("#D4AF5A")}</span><span>الوطنية العقارية<small>رام الله</small></span><span class="dots">•••</span></div><div class="media">${media}</div><div class="ia"><span>♡</span><span>💬</span><span>➤</span><span class="sv">🔖</span></div><div class="ic"><b>الوطنية العقارية</b> ${cap}</div></div>`;
+const paper=(kick,title,body)=>`<div class="paperbg"><span class="kick">${kick}</span><h5>${title}</h5>${body}<div class="foot"><span>اسحب ←</span>${logo("#173A2A")}</div></div>`;
+const darkCard=(img,kick,title,sub,btn)=>`${I(img)}<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,58,42,.15),rgba(23,58,42,.92) 62%)"></div><div style="position:absolute;inset:0;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;color:#F3EEDF"><span style="font-size:11px;color:#EBD18F;font-weight:700">${kick}</span><span style="font-family:var(--display);font-size:24px;font-weight:800;line-height:1.3">${title}</span><span style="font-size:12px;color:#C9D7CB">${sub}</span>${btn?`<span style="background:#D4AF5A;color:#14261C;font-weight:800;font-size:12px;padding:5px 10px;align-self:flex-start">${btn}</span>`:""}${logo()}</div>`;
+
+const LANDS={
+ res:{no:"١",t:"لعيلة بدها هدوء",img:"village",type:"سكنية",req:"«بدنا أرض هادية قريبة من رام الله، لعيلة من ٥ أشخاص.»",facts:["[__] د من المنارة","[__] م²","كوشان طابو"]},
+ com:{no:"٢",t:"لتاجر بدّه مستودع",img:"highway",type:"تجارية",req:"«بدي أرض لمستودع على شارع رئيسي، والشاحنات تفوت بسهولة.»",facts:["واجهة [__]م","شارع رئيسي","[__] م²"]},
+ inv:{no:"٣",t:"لمستثمر بدّه أمان",img:"fields",type:"استثمارية",req:"«بدي أحط مصاري بأرض بمنطقة عم تكبر، وما بدي مخاطرة.»",facts:["منطقة عم تكبر","[__] م²","كوشان طابو"]},
+ vw:{no:"٤",t:"لفيلا بإطلالة",img:"sunset-view",type:"سكنية بإطلالة",req:"«بدي أرض لفيلا، بإطلالة ما إلها مثيل.»",facts:["ارتفاع [__]م","إطلالة على [__]","[__] م²"]}
+};
+document.getElementById("landlist").innerHTML=Object.values(LANDS).map(l=>`<article class="land"><div class="archimg">${I(l.img)}</div><b class="n">الأرض ${l.no} · ${l.type}</b><h4>${l.t}</h4><div class="req">الطلب: ${l.req}</div></article>`).join("");
+
+const dcard=k=>{const l=LANDS[k];return post(`<div class="dcard"><span class="k"><span>الأرض ${l.no} من ٤</span><span>${l.type}</span></span><div class="rq">الطلب: ${l.req}</div><div class="arch">${I(l.img)}<span class="s">لاقيناها ✓</span></div><h5>${l.t}</h5><div class="facts">${l.facts.map(f=>`<span>${f}</span>`).join("")}</div><span class="pr">السعر: [__] دينار</span></div>`,`لاقيناها: أرض ${l.type} ${l.t}`);};
+const req=t=>`<div class="reqcard"><b>الطلب</b>${t}</div>`;
+const M={
+  intro:()=>`${req("بدي أرض لبيت · بدي أرض لمشروع · بدي أستثمر")}<span class="stamp2">لاقيناها ✓</span>`,
+  res:()=>`${req(LANDS.res.req)}<span class="stamp2">لاقيناها ✓</span>`,
+  com:()=>`${req(LANDS.com.req)}<span class="stamp2">لاقيناها ✓</span>`,
+  inv:()=>`${req(LANDS.inv.req)}<span class="stamp2">لاقيناها ✓</span>`,
+  vw:()=>`${req(LANDS.vw.req)}<span class="stamp2">لاقيناها ✓</span>`,
+  teaser:()=>post(`${I("aerial-plot","filter:blur(2px) brightness(.85)")}<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,58,42,.1),rgba(23,58,42,.9) 70%)"></div><span class="stamp2" style="top:38%">لاقيناها ✓</span><div style="position:absolute;inset:auto 0 0 0;padding:18px;display:flex;flex-direction:column;gap:6px;color:#F3EEDF"><span style="font-size:11px;color:#EBD18F;font-weight:700">الخميس</span><span style="font-family:var(--display);font-size:22px;font-weight:800">طلبتوها… ولاقيناها</span>${logo()}</div>`,"طلبتوها… ولاقيناها. الخميس"),
+  meet:()=>post(`<div class="paperbg"><span class="kick">كل يوم</span><h5>بيوصلنا طلبات…</h5><div class="formcard"><div>«بدنا أرض هادية قريبة من رام الله»</div><div>«بدي أرض لمستودع على شارع رئيسي»</div><div>«بدي أستثمر بمنطقة عم تكبر»</div></div><p style="font-size:13px;color:#173A2A;font-weight:700">وإحنا منلاقيلهم أراضيهم ✓</p><div class="foot"><span></span>${logo("#173A2A")}</div></div>`,"كل يوم بيوصلنا طلبات… وإحنا منلاقيلهم ياها"),
+  four:()=>post(paper("١ / ٥ · الحملة","٤ طلبات… ٤ أراضي لاقيناها",`<div class="formcard">${Object.values(LANDS).map(l=>`<div><b>${l.t}</b><br>${l.req}</div>`).join("")}</div>`),"٤ طلبات وصلتنا… و٤ أراضي لاقيناها"),
+  dres:()=>dcard("res"),dcom:()=>dcard("com"),dinv:()=>dcard("inv"),dvw:()=>dcard("vw"),
+  ask:()=>post(`<div class="paperbg"><span class="kick">احكيلنا</span><h5>شو بتدوّر عليه؟</h5><div class="formcard"><div><b>١ · لشو الأرض؟</b> بيت · مشروع · استثمار</div><div><b>٢ · وين؟</b> المنطقة اللي بتفضّلها</div><div><b>٣ · قديش الميزانية؟</b> تقريباً</div></div><p style="font-size:12px;color:#4A5B50">ابعت الأجوبة على واتساب 0599385735… ومنلاقيلك ياها</p><div class="foot"><span></span>${logo("#173A2A")}</div></div>`,"شو بتدوّر عليه؟ احكيلنا بـ٣ أسطر"),
+  before:()=>post(paper("قبل ما تقول «لاقيتها» · ١ / ٦","٥ أسئلة اسألها قبل ما تشتري أي أرض",`<ol><li>شو نوع السند؟</li><li>شو تصنيف وتنظيم الأرض؟</li><li>هل الخدمات واصلة؟</li><li>شو التكاليف غير السعر؟</li><li>قديش بياخد التنازل؟</li></ol>`),"قبل ما تقول «لاقيتها»: ٥ أسئلة"),
+  viewing:()=>post(darkCard("village","هالأسبوع","لاقيناها…<br>تعال شوفها","مواعيد معاينة للأراضي الأربعة","احجز موعدك: 0599385735"),"لاقيناها… تعال شوفها هالأسبوع"),
+  sold:()=>post(`${I("handshake")}<div style="position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(23,58,42,.92))"></div><span class="stamp2" style="top:30%;font-size:30px">لاقاها ✓</span><div style="position:absolute;inset:auto 0 0 0;padding:18px;color:#F3EEDF"><div style="font-family:var(--display);font-size:18px;font-weight:800">مبروك لـ[اسم الزبون]</div><div style="font-size:12px;color:#EBD18F;margin-bottom:8px">طلب: [الطلب] · [المنطقة]</div>${logo()}</div>`,"لاقاها ✓ مبروك لـ[اسم الزبون]")
+};
+
+/* shots: [time, camera & visual, on-screen text, presenter voice-over] */
+const POSTS=[
+{w:1,d:0,type:"design",pil:"brand",seg:"all",title:"طلبتوها… ولاقيناها",ref:"teaser",
+ goal:"تشويق قبل إطلاق الحملة، وزرع كلمة «لاقيناها» بذاكرة المتابعين.",
+ idea:"صورة أرض مغبّشة عليها ختم «لاقيناها ✓»، وموعد: الخميس.",
+ els:["صورة جوية مغبّشة لأرض","ختم ذهبي «لاقيناها ✓»","«طلبتوها… ولاقيناها»","الموعد: الخميس","الشعار"],
+ cap:"طلبتوها… ولاقيناها ✓\nأربع أراضي، وأربع طلبات، وحملة جديدة للوطنية العقارية.\nتابعونا الخميس.",
+ cta:"متابعة وتفعيل التنبيه",kpi:"وصول + متابعين جداد"},
+{w:1,d:1,type:"design",pil:"brand",seg:"all",title:"كل يوم بيوصلنا طلبات",ref:"meet",
+ goal:"تعريف الجمهور بفكرة الحملة قبل أول ريل: الناس بتطلب، والوطنية بتلاقي.",
+ idea:"بوست فيه ٣ فقاعات رسائل لطلبات حقيقية (بدون أسماء)، وتحتهم: «وإحنا منلاقيلهم أراضيهم».",
+ els:["٣ فقاعات رسائل: بيت، مشروع، استثمار","«وإحنا منلاقيلهم أراضيهم»","ختم «لاقيناها ✓»","الشعار"],
+ cap:"كل يوم بيوصلنا طلبات من ناس بتدوّر على أرض 🌿\nبيت لعيلة، مكان لمشروع، أو استثمار آمن… وإحنا منلاقيلهم ياها.\nأول ريل الخميس.",
+ cta:"تعليق بالطلب",kpi:"تعليقات + رسائل"},
+{w:1,d:2,type:"reel",pil:"brand",seg:"all",title:"كيف منلاقيها؟",img:"surveyor",ref:"intro",dur:"30 ثانية",
+ goal:"تعريف بالشركة وطريقة شغلها بمونتاج بسيط، وإطلاق فكرة «لاقيناها».",
+ idea:"رسائل طلبات بتطلع ورا بعض فوق لقطة جوية، وبعدها ٣ خطوات بتعملها الوطنية، كلها بالمونتاج والتعليق الصوتي.",
+ hooks:["«كل يوم بتوصلنا رسائل… ناس بتدوّر على أرض.»","«قبل ما نقلّك لاقيناها… في ٣ أشياء منعملها.»","«كيف بتعرف إنه الأرض أوراقها سليمة؟»"],
+ shots:[
+  ["0–4","فقاعات رسائل واتساب بتطلع ورا بعض فوق لقطة جوية لرام الله","«بدي أرض لبيت» · «بدي أرض لمشروع» · «بدي أستثمر»","«كل يوم بتوصلنا رسائل… ناس بتدوّر على أرض.»"],
+  ["4–9","زوم على فقاعة وحدة، وانتقال للوغو الوطنية","الوطنية العقارية","«وإحنا بالوطنية العقارية منلاقيلهم ياها. بس كيف؟»"],
+  ["9–14","درون فوق أرض، وخط ذهبي بيرسم حدودها","١ · منسمع شو بدك بالزبط","«أول شي، منسمع شو بدك بالزبط.»"],
+  ["14–19","صورة كوشان، وختم «مفحوص» بينزل عليها","٢ · منفحص الأرض وأوراقها","«بعدين منفحص الأرض وسندها رسمياً.»"],
+  ["19–24","لقطة مصافحة أو تسليم، وعلامة ✓","٣ · منضل معك لحد التنازل","«ومنضل معك لحد التنازل.»"],
+  ["24–30","٤ صور أراضي بتطلع بشبكة، والختم بينزل، وبعدها الشعار","لاقيناها ✓ · ٤ أراضي هالشهر","«وهالشهر… لاقينا ٤ أراضي. تابعونا.»"]],
+ music:"موسيقى خفيفة بنبضة، وصوت إشعار مع كل فقاعة، وضربة مع الختم",when:"لقطات درون لأي أرض، وصورة كوشان، ولقطة مصافحة (أو صور عند الشركة)",broll:["لقطة جوية لرام الله","درون فوق أرض","صورة كوشان","مصافحة أو تسليم","صور الأراضي الأربعة"],
+ cap:"كل يوم بتوصلنا رسائل من ناس بتدوّر على أرض… وإحنا منلاقيلهم ياها 🌿\nمنسمع شو بدك، منفحص الأرض وأوراقها، ومنضل معك لحد التنازل.\nوهالشهر لاقينا ٤ أراضي. أول وحدة الأحد 📍",
+ cta:"متابعة ومشاركة",kpi:"مشاهدة كاملة 35٪+",prod:"الرسائل بالمونتاج تمثيلية بنفس صيغة الطلبات الحقيقية، وبدون أسماء."},
+{w:1,d:3,type:"carousel",pil:"lead",seg:"all",title:"٤ طلبات… ٤ أراضي",ref:"four",
+ goal:"عرض الأراضي الأربعة كحلول لأربع طلبات، وخلّي كل متابع يلاقي طلبه فيهم.",
+ idea:"كاروسيل: كل شريحة فيها طلب بخط الإيد، وتحته الأرض اللي لاقيناها.",
+ els:["الغلاف: «٤ طلبات… ٤ أراضي لاقيناها»","طلب العيلة ← الأرض السكنية","طلب التاجر ← الأرض التجارية","طلب المستثمر ← الأرض الاستثمارية","طلب الفيلا ← الأرض بالإطلالة"],
+ cap:"٤ طلبات وصلتنا… و٤ أراضي لاقيناها ✓\nاسحب وشوف إذا طلبك بينهم 👇\nومش لاقي طلبك؟ احكيلنا ومنلاقيلك ياه.",
+ cta:"تعليق أو رسالة بالطلب",kpi:"تعليقات + رسائل"},
+{w:2,d:0,type:"reel",pil:"sale",seg:"res",title:"لعيلة بدها هدوء",img:"village",ref:"res",dur:"23 ثانية",
+ goal:"بيع الأرض السكنية لعائلات بدها هدوء القرية وقرب المدينة. هاد هو الريل المرجعي اللي بالفيديو فوق.",
+ idea:"رسالة طلب بتنكتب على الشاشة، فلاش وختم «لاقيناها»، خريطة من دوار المنارة، المعلومات، السعر، والختام. كله مونتاج.",
+ hooks:["«وصلتنا هالرسالة: بدنا أرض هادية قريبة من رام الله…»","«سبع دقايق من المنارة… وما في ولا صوت سيارة.»","«عيلة من ٥ أشخاص بدها هدوء… لاقيناها.»"],
+ shots:[
+  ["0–6","لقطة الأرض مغبّشة بخفة، وفقاعة رسالة بتنكتب حرف حرف مع صوت كتابة","«بدنا أرض هادية قريبة من رام الله… لعيلة من ٥ أشخاص»","«وصلتنا هالرسالة: بدنا أرض هادية، قريبة من رام الله، لعيلة من خمس أشخاص.»"],
+  ["6–8","فلاش أبيض، درون فوق الأرض، والختم بينزل وبيهتز مع صوت ضربة","لاقيناها ✓","«ولاقيناها!»"],
+  ["8–12","خريطة متحركة: خط ذهبي من دوار المنارة للأرض، الدبوس بينزل، وعدّاد الدقايق","[٧] دقايق من دوار المنارة","«سبع دقايق بس من دوار المنارة… وهادية كتير.»"],
+  ["12–17","لقطة الأرض بحركة بطيئة، و٤ معلومات بتطلع وحدة وحدة بعلامة ✓","[__] م² · على شارعين · كوشان طابو · الخدمات واصلة","«[خمسمية] متر، على شارعين، كوشان طابو، والكهربا والمي واصلين.»"],
+  ["17–19","بطاقة السعر الذهبية بتطلع من تحت مع رنّة","السعر [__] دينار · التقسيط متاح","«والتقسيط متاح كمان.»"],
+  ["19–23","شاشة خضرا: الشعار، الجملة، زر الواتساب، والختم","بتدوّر على شي معيّن؟ احكيلنا…","«بتدوّر على شي معيّن؟ احكيلنا… ومنلاقيلك ياه.»"]],
+ music:"موسيقى خفيفة بتوطى تحت الحكي، صوت كتابة، ووش، ضربة الختم، بوب مع كل معلومة، ورنّة",when:"لقطات للأرض بالصبح (موبايل أو درون)، دقيقة إلى دقيقتين",broll:["الأرض من الدرون","مشي بطيء بالأرض","حدود الأرض","عامود كهربا"],
+ cap:"الطلب: أرض هادية قريبة من رام الله لعيلة من ٥ أشخاص.\nلاقيناها ✓\n📍 [__] دقايق من دوار المنارة · 📐 [__] م² · 📜 كوشان طابو\n💰 [__] دينار · تقسيط متاح\nبتدوّر على شي معيّن؟ احكيلنا: 0599385735",
+ cta:"حجز معاينة أو إرسال طلب",kpi:"15+ رسالة · مشاهدة ٣ ثواني 60٪+",prod:"⚠️ الدقايق محسوبة فعلياً بالسيارة. الأرقام بالتعليق الصوتي بتتغيّر للأرقام الحقيقية.",ad:"رام الله وقراها، عمر ٢٧–٥٠، عائلات. ونسخة للمغتربين."},
+{w:2,d:1,type:"design",pil:"sale",seg:"res",title:"بطاقة لاقيناها · لعيلة",ref:"dres",
+ goal:"إعادة استهداف اللي شافوا الريل بالمعلومات والسعر.",
+ idea:"قالب «بطاقة لاقيناها»: الطلب فوق، وصورة الأرض بقوس عليه الختم، والمعلومات والسعر تحت.",
+ els:["«الأرض ١ من ٤ · سكنية»","بطاقة الطلب","صورة الأرض داخل القوس مع ختم «لاقيناها ✓»","٣ معلومات","السعر"],
+ cap:"لاقيناها ✓ لعيلة بدها هدوء\n📍 [__] دقايق من المنارة · 📐 [__] م² · 📜 كوشان طابو\n💰 [__] دينار\nللمعاينة: 0599385735",
+ cta:"رسالة واتساب",kpi:"حفظ + رسائل"},
+{w:2,d:2,type:"reel",pil:"sale",seg:"com",title:"لتاجر بدّه مستودع",img:"highway",ref:"com",dur:"24 ثانية",
+ goal:"بيع الأرض التجارية لأصحاب المشاريع بالمعلومات اللي بتهمهم.",
+ idea:"نفس قالب الريل المرجعي، ومعه رسم متحرك بيقارن إيجار عشر سنين بالتملّك.",
+ hooks:["«وصلتنا رسالة من تاجر: بدّه أرض لمستودع على شارع رئيسي.»","«إذا بتدفع إيجار مستودع… هاد الريل إلك.»","«[__] متر واجهة على شارع رئيسي… لاقيناها.»"],
+ shots:[
+  ["0–5","لقطة شارع وشاحنات، وفقاعة رسالة بتنكتب","«بدي أرض لمستودع على شارع رئيسي، والشاحنات تفوت بسهولة»","«وصلتنا هالرسالة من تاجر: بدّه أرض لمستودع، على شارع رئيسي.»"],
+  ["5–7","فلاش وختم مع صوت ضربة","لاقيناها ✓","«ولاقيناها!»"],
+  ["7–11","درون فوق الأرض، وخطوط قياس ذهبية بترسم الواجهة","واجهة [__] م على شارع رئيسي","«واجهتها [__] متر، على شارع رئيسي.»"],
+  ["11–15","خريطة: خط ذهبي للمعلم القريب والطريق الرئيسي","[__] دقايق عن [المعلم]","«و[__] دقايق عن [المعلم].»"],
+  ["15–20","رسم متحرك: عمود إيجار ١٠ سنين بيطلع لفوق، وجنبه عمود التملّك","إيجار ١٠ سنين: [__] · تملّك: [__]","«احسبها: بدل ما تدفع إيجار… صير صاحب المكان.»"],
+  ["20–21","بطاقة السعر","[__] دينار · تنظيم تجاري","«وتنظيمها تجاري.»"],
+  ["21–24","الختام","عندك مشروع؟ احكيلنا…","«عندك مشروع؟ احكيلنا… ومنلاقيلك مكانه.»"]],
+ music:"إيقاع حديث خفيف، ووش وضربة مع الختم",when:"لقطات للأرض والشارع وقت الضهر، مع حركة سيارات",broll:["شاحنات على الشارع","درون للواجهة","الأرض المستوية","المعلم القريب"],
+ cap:"الطلب: أرض لمستودع على شارع رئيسي.\nلاقيناها ✓\n🏭 واجهة [__]م · شارع رئيسي · [__] م² · تنظيم تجاري\n💰 [__] دينار\nعندك مشروع؟ احكيلنا: 0599385735",
+ cta:"حجز معاينة",kpi:"رسائل من أصحاب أعمال",prod:"⚠️ أرقام الإيجار من الوطنية حسب المنطقة.",ad:"رام الله والبيرة لحد ٤٠ كم، عمر ٢٨–٥٥، أصحاب أعمال."},
+{w:2,d:3,type:"design",pil:"sale",seg:"com",title:"بطاقة لاقيناها · لتاجر",ref:"dcom",
+ goal:"إعادة استهداف بالمعلومات والسعر للأرض التجارية.",
+ idea:"نفس قالب «بطاقة لاقيناها» بمعلومات الأرض التجارية.",
+ els:["«الأرض ٢ من ٤ · تجارية»","بطاقة الطلب","الصورة مع الختم","الواجهة والشارع والمساحة","السعر"],
+ cap:"لاقيناها ✓ لتاجر بدّه مستودع\n🏭 واجهة [__]م · شارع رئيسي · [__] م²\n💰 [__] دينار\nللمعاينة: 0599385735",
+ cta:"رسالة واتساب",kpi:"حفظ + رسائل"},
+{w:3,d:0,type:"reel",pil:"sale",seg:"inv",title:"لمستثمر بدّه أمان",img:"aerial-plot",ref:"inv",dur:"24 ثانية",
+ goal:"بيع الأرض الاستثمارية بإثبات نمو المنطقة بأرقام حقيقية.",
+ idea:"نفس القالب، ومعه انتقال بالمسح من صورة المنطقة القديمة لصورتها اليوم، ورسم بياني لسعر المتر.",
+ hooks:["«مستثمر بعتلنا: بدّه أرض بمنطقة عم تكبر.»","«قبل ١٠ سنين المتر هون كان بـ[__]… خمّنوا قديش اليوم؟»","«هاي الصورة من ٢٠١٦… وهاي اليوم.»"],
+ shots:[
+  ["0–5","لقطة جوية، وفقاعة رسالة بتنكتب","«بدي أحط مصاري بأرض بمنطقة عم تكبر»","«مستثمر بعتلنا: بدّه أرض بمنطقة عم تكبر.»"],
+  ["5–7","فلاش وختم","لاقيناها ✓","«ولاقيناها!»"],
+  ["7–12","صورة Google Earth قديمة عليها «٢٠١٦»، بتنمسح لصورة اليوم من نفس الزاوية","٢٠١٦ ← اليوم","«شوفوا المنطقة قبل عشر سنين… وهلّق.»"],
+  ["12–16","رسم بياني ذهبي بيطلع","سعر المتر: [__] ← [__]","«والمتر من [__] صار [__].»"],
+  ["16–20","لقطة الأرض، ومعلومات بعلامة ✓","[__] م² · كوشان طابو","«[__] متر، وكوشان طابو.»"],
+  ["20–24","الختام","للمستثمرين: احكيلنا","«للمستثمرين: احكولنا ومنفرجيكم الأرقام كاملة.»"]],
+ music:"بيانو مع نبضة خفيفة",when:"لقطة درون للأرض اليوم من نفس زاوية الصورة القديمة",broll:["صورة Google Earth قديمة","درون اليوم","المشاريع المحيطة"],
+ cap:"الطلب: استثمار آمن بمنطقة عم تكبر.\nلاقيناها ✓\nقبل ١٠ سنين المتر هون كان بـ[__]… واليوم بـ[__].\n📐 [__] م² · 📜 كوشان طابو · 💰 [__] دينار\nللمستثمرين: 0599385735",
+ cta:"طلب اجتماع",kpi:"رسائل مستثمرين",prod:"⚠️ الصورة القديمة والأرقام حقيقية وموثّقة.",ad:"عمر ٣٠–٦٠، استثمار وعقارات، فلسطين والخليج."},
+{w:3,d:1,type:"design",pil:"sale",seg:"inv",title:"بطاقة لاقيناها · لمستثمر",ref:"dinv",
+ goal:"إعادة استهداف المستثمرين بالمعلومات والسعر.",
+ idea:"قالب «بطاقة لاقيناها» للأرض الاستثمارية.",
+ els:["«الأرض ٣ من ٤ · استثمارية»","بطاقة الطلب","صورة جوية مع الختم","نمو المنطقة والمساحة والسند","السعر"],
+ cap:"لاقيناها ✓ لمستثمر بدّه أمان\n📈 منطقة عم تكبر · [__] م² · كوشان طابو\n💰 [__] دينار\nللمستثمرين: 0599385735",
+ cta:"رسالة واتساب",kpi:"حفظ + رسائل"},
+{w:3,d:2,type:"reel",pil:"sale",seg:"vw",title:"لفيلا بإطلالة",img:"sunset-view",ref:"vw",dur:"22 ثانية",
+ goal:"بيع الأرض المميزة بالإطلالة لزبون بدّه فيلا.",
+ idea:"نفس القالب، بس بعد الختم في ٣ ثواني بدون حكي والدرون بيكشف الإطلالة.",
+ hooks:["«حدا طلب منا إطلالة ما إلها مثيل…»","«على ارتفاع [__] متر… هاي الأرض بتشوف [__] كلها.»","«٣ ثواني… وخلّي الإطلالة تحكي.»"],
+ shots:[
+  ["0–4","لقطة غروب، وفقاعة رسالة بتنكتب","«بدي أرض لفيلا، بإطلالة ما إلها مثيل»","«حدا طلب منا إطلالة ما إلها مثيل…»"],
+  ["4–6","فلاش وختم","لاقيناها ✓","«ولاقيناها.»"],
+  ["6–10","درون بيطلع ببطء من فوق الأرض وبيكشف الإطلالة","…","صمت ٣ ثواني، موسيقى بس"],
+  ["10–15","لقطات بطيئة للأرض، والمعلومات بتطلع","ارتفاع [__] م · [__] م² · كوشان طابو","«على ارتفاع [__] متر، [__] متر، وكوشان طابو.»"],
+  ["15–18","بطاقة السعر","[__] دينار","«وسعرها [__] دينار.»"],
+  ["18–22","الختام","احجز معاينة وقت الغروب","«تعال شوفها وقت الغروب. احكيلنا.»"]],
+ music:"صمت، بعدين سترينغز هادية",when:"لقطات درون بآخر ٣٠ دقيقة قبل الغروب",broll:["الإطلالة واسعة","درون طالع لفوق","حدود الأرض"],
+ cap:"الطلب: أرض لفيلا بإطلالة ما إلها مثيل.\nلاقيناها ✓\n🌅 ارتفاع [__]م · [__] م² · كوشان طابو\n💰 [__] دينار\nتعال شوفها وقت الغروب: 0599385735",
+ cta:"حجز معاينة",kpi:"مشاهدة كاملة + رسائل",prod:"الصمت ٣ ثواني كاملة."},
+{w:3,d:3,type:"design",pil:"sale",seg:"vw",title:"بطاقة لاقيناها · لفيلا",ref:"dvw",
+ goal:"إعادة استهداف بالمعلومات والسعر للأرض بالإطلالة.",
+ idea:"قالب «بطاقة لاقيناها» بصورة الغروب.",
+ els:["«الأرض ٤ من ٤ · سكنية بإطلالة»","بطاقة الطلب","صورة الإطلالة مع الختم","الارتفاع والإطلالة والمساحة","السعر"],
+ cap:"لاقيناها ✓ لفيلا بإطلالة\n🌅 ارتفاع [__]م · إطلالة على [__] · [__] م²\n💰 [__] دينار\nللمعاينة: 0599385735",
+ cta:"رسالة واتساب",kpi:"حفظ + رسائل"},
+{w:4,d:0,type:"design",pil:"lead",seg:"all",title:"شو بتدوّر عليه؟",ref:"ask",
+ goal:"جمع طلبات حقيقية من المتابعين، لأنه كل طلب زبون محتمل.",
+ idea:"بوست على شكل استمارة بسيطة بـ٣ أسئلة، والجواب بينبعت على واتساب.",
+ els:["«شو بتدوّر عليه؟»","١ · لشو الأرض؟","٢ · وين؟","٣ · قديش الميزانية تقريباً؟","«ابعت الأجوبة على واتساب… ومنلاقيلك ياها»"],
+ cap:"شو بتدوّر عليه؟ 🌿\nاحكيلنا بـ٣ أسطر: لشو الأرض، ووين، وقديش ميزانيتك تقريباً.\nابعتها على واتساب 0599385735… ومنلاقيلك ياها.",
+ cta:"إرسال طلب على واتساب",kpi:"30+ طلب"},
+{w:4,d:1,type:"carousel",pil:"lead",seg:"all",title:"قبل ما تقول «لاقيتها»",ref:"before",
+ goal:"محتوى مفيد بيبني ثقة، وبيذكّر إنه أراضي الوطنية مفحوصة قبل ما تنعرض.",
+ idea:"٥ أسئلة لازم أي حدا يسألها قبل ما يشتري أرض، وبالآخر: «إحنا منسألها عنك».",
+ els:["الغلاف: «قبل ما تقول لاقيتها: ٥ أسئلة»","شو نوع السند؟","شو تصنيف وتنظيم الأرض؟","هل الخدمات واصلة؟","شو التكاليف غير السعر؟ وقديش بياخد التنازل؟","«إحنا منسألها عنك قبل ما نقلّك لاقيناها»"],
+ cap:"قبل ما تقول «لاقيتها»، اسأل هالـ٥ أسئلة 👇\nوإحنا منسألها عنك قبل ما نقلّك «لاقيناها».\nاحفظ البوست وابعته لحدا بيدوّر على أرض.",
+ cta:"حفظ ومشاركة",kpi:"60+ حفظ"},
+{w:4,d:2,type:"design",pil:"close",seg:"all",title:"لاقيناها… تعال شوفها",ref:"viewing",
+ goal:"تحويل الاهتمام المتجمّع خلال الشهر لمواعيد معاينة محددة.",
+ idea:"بوست بمواعيد معاينة للأراضي الأربعة هالأسبوع.",
+ els:["«هالأسبوع»","«لاقيناها… تعال شوفها»","المواعيد","«احجز موعدك» والرقم","الشعار"],
+ cap:"لاقيناها… وهلّق دورك تشوفها 📍\nمواعيد المعاينة هالأسبوع: [اليوم والساعة] · [اليوم والساعة] · [اليوم والساعة]\nاحجز موعدك على واتساب: 0599385735",
+ cta:"حجز موعد",kpi:"10+ معاينات"},
+{w:4,d:3,type:"design",pil:"close",seg:"all",title:"لاقاها ✓",ref:"sold",
+ goal:"إثبات بيع حقيقي بيختم الحملة وبيحفّز المترددين.",
+ idea:"صورة تسليم حقيقية مع ختم «لاقاها ✓» وطلب الزبون الأصلي.",
+ els:["صورة تسليم أو مصافحة حقيقية","ختم «لاقاها ✓»","طلب الزبون الأصلي والمنطقة","الشعار"],
+ cap:"لاقاها ✓\nطلب [اسم الزبون] كان: [الطلب]… واليوم صارت أرضه بـ[المنطقة] 🌿\nبتدوّر على شي معيّن؟ احكيلنا: 0599385735",
+ cta:"تفاعل ورسائل",kpi:"تفاعل + رسائل",prod:"⚠️ بموافقة الزبون."}
+];
+
+const tagHTML=s=>`<span class="chip ${SEG[s].c}">${SEG[s].n}</span>`;
+const pilHTML=p=>`<span class="chip" style="color:${PIL[p].c}">${PIL[p].n}</span>`;
+const counts={};POSTS.forEach(p=>counts[p.pil]=(counts[p.pil]||0)+1);
+document.getElementById("mixbar").innerHTML=Object.keys(PIL).map(k=>`<div style="flex:${counts[k]};background:${PIL[k].c}">${PIL[k].n} · ${counts[k]}</div>`).join("");
+document.getElementById("legend").innerHTML=Object.keys(PIL).map(k=>`<span style="--c:${PIL[k].c}">${PIL[k].n}: ${Math.round(counts[k]/POSTS.length*100)}٪</span>`).join("");
+
+const F=[["all","الكل"],["reel","ريلز"],["design","بوستات"],["brand","تعريف"],["sale","بيع الأراضي"],["lead","جمع طلبات"],["close","معاينة وإغلاق"],["res","سكنية"],["com","تجارية"],["inv","استثمارية"],["vw","إطلالة"]];
+let cur="all";const fEl=document.getElementById("filters");
+fEl.innerHTML=F.map(f=>`<button type="button" data-f="${f[0]}" aria-pressed="${f[0]==="all"}">${f[1]}</button>`).join("");
+fEl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.f;fEl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));document.querySelectorAll(".post").forEach(el=>el.classList.toggle("dim",!match(POSTS[+el.dataset.i])));});
+function match(p){if(cur==="all")return true;if(cur==="reel")return p.type==="reel";if(cur==="design")return p.type!=="reel";if(PIL[cur])return p.pil===cur;return p.seg===cur;}
+const WK=["التعريف","العيلة والتاجر","المستثمر والفيلا","المعاينة والطلبات"];
+let cal=`<div class="dh"></div>`+DAYS.map(d=>`<div class="dh">${d}</div>`).join("");
+for(let w=1;w<=4;w++){cal+=`<div class="wk">الأسبوع ${["الأول","التاني","التالت","الرابع"][w-1]}<small>${WK[w-1]}</small></div>`;
+  for(let d=0;d<4;d++){const i=POSTS.findIndex(p=>p.w===w&&p.d===d),p=POSTS[i];
+  cal+=`<button type="button" class="post" data-i="${i}" aria-haspopup="dialog"><span class="ty"><span>${TYPE[p.type]}${p.dur?" · "+p.dur:""}</span><span class="dayname">${DAYS[d]}</span></span><h4>${p.title}</h4><span class="go">${p.goal.split("،")[0]}</span><span class="tags">${tagHTML(p.seg)}${pilHTML(p.pil)}</span></button>`;}}
+const calEl=document.getElementById("cal");calEl.innerHTML=cal;
+calEl.addEventListener("click",e=>{const b=e.target.closest(".post");if(b)openPost(+b.dataset.i);});
+
+function mockFor(p){
+  if(p.type==="reel")return `<div class="phone">${I(p.img)}<div class="shade"></div>${M[p.ref]()}<div class="bar"><i></i></div><div class="rl">Reels</div><div class="ov"><span>${p.shots[0][2]}</span></div><div class="side"><span>♡<small>٣٫١K</small></span><span>💬<small>٢٤٠</small></span><span>➤</span></div><div class="who"><i>${tree("#173A2A")}</i><span><b>الوطنية العقارية</b> · متابعة<br><small>♫ صوت أصلي</small></span></div></div>`;
+  return M[p.ref]();
+}
+document.getElementById("refgrid").innerHTML=POSTS.map((p,i)=>`<button type="button" class="ref" data-i="${i}"><div class="stage">${mockFor(p)}</div><h4>${p.title}</h4><small>${TYPE[p.type]} · الأسبوع ${p.w} · ${DAYS[p.d]}</small></button>`).join("");
+document.getElementById("refgrid").addEventListener("click",e=>{const b=e.target.closest(".ref");if(b)openPost(+b.dataset.i);});
+
+const dlg=document.getElementById("dlg"),body=document.getElementById("dlgBody");let timer=null;
+function openPost(i){
+  const p=POSTS[i];stop();const vid=p.type==="reel";
+  const reelBlk=vid?`
+   <div class="blk"><h4>الهوك: ٣ خيارات لأول ثانيتين</h4><div class="hooks">${p.hooks.map((h,j)=>`<div class="${j===0?"main":""}"><b>${["أ","ب","ج"][j]}</b><span>${h}${j===0?" <small style=\"color:var(--gold);font-weight:700\">(المعتمد بالسكربت)</small>":""}</span></div>`).join("")}</div></div>
+   <div class="blk"><div class="row" style="justify-content:space-between"><h4>السكربت مشهد بمشهد · ${p.dur}</h4><button type="button" class="btn" id="play">▶ شغّل الستوري بورد</button></div>
+   <div class="script"><table><thead><tr><th>الوقت</th><th>الصورة والكاميرا</th><th>النص على الشاشة</th><th>التعليق الصوتي</th></tr></thead><tbody id="shots">${p.shots.map(s=>`<tr><td class="t">${s[0]}ث</td><td>${s[1]}</td><td class="os">${s[2]}</td><td class="vo">${s[3]}</td></tr>`).join("")}</tbody></table></div></div>
+   <div class="kv"><div><h5>المدة</h5><p>${p.dur}</p></div><div><h5>وقت ومكان التصوير</h5><p>${p.when}</p></div><div><h5>الموسيقى والصوت</h5><p>${p.music}</p></div><div><h5>لقطات إضافية (B-roll)</h5><div class="chipsrow">${p.broll.map(b=>`<span>${b}</span>`).join("")}</div></div></div>`
+   :`<div class="blk"><h4>${p.type==="carousel"?"الشرائح":"عناصر التصميم"}</h4><ul style="margin:0;padding-right:20px;display:flex;flex-direction:column;gap:6px">${p.els.map(x=>`<li>${x}</li>`).join("")}</ul></div>`;
+  body.innerHTML=`<div class="dl-h"><div><h3 id="dlgTitle">${p.title}</h3><div class="meta"><span>الأسبوع ${["الأول","التاني","التالت","الرابع"][p.w-1]} · ${DAYS[p.d]}</span><span class="chip c-all">${TYPE[p.type]}</span>${tagHTML(p.seg)}${pilHTML(p.pil)}</div></div><button type="button" class="x" id="closeDlg" aria-label="إغلاق">×</button></div>
+  <div class="dl-b"><div class="mock">${mockFor(p)}<small style="color:var(--dim);font-size:12px">ريفرنس توضيحي · التنفيذ بلقطات الأرض الحقيقية</small></div>
+  <div class="col"><div class="goal"><h4>الهدف</h4><p>${p.goal}</p></div><div class="blk"><h4>الفكرة</h4><p>${p.idea}</p></div>${reelBlk}
+  <div class="blk"><div class="row" style="justify-content:space-between"><h4>الكابشن المقترح</h4><button type="button" class="btn ghost" id="copy">نسخ الكابشن</button></div><div class="cap" id="capt">${p.cap}</div></div>
+  <div class="kv"><div><h5>الدعوة للتحرك</h5><p>${p.cta}</p></div><div><h5>مقياس النجاح</h5><p>${p.kpi}</p></div>${p.prod?`<div><h5>ملاحظات</h5><p>${p.prod}</p></div>`:""}${p.ad?`<div><h5>استهداف الإعلان</h5><p>${p.ad}</p></div>`:""}</div></div></div>`;
+  dlg.showModal();
+  document.getElementById("closeDlg").onclick=()=>dlg.close();
+  document.getElementById("copy").onclick=function(){const b=this;const ok=()=>{b.textContent="انتسخ ✓";setTimeout(()=>b.textContent="نسخ الكابشن",1600)};const sel=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById("capt"));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="النص محدد · انسخيه"};try{navigator.clipboard.writeText(p.cap).then(ok).catch(sel)}catch(e){sel()}};
+  if(vid)document.getElementById("play").onclick=()=>play(p);
+}
+function play(p){stop();const rows=[...document.querySelectorAll("#shots tr")],ov=body.querySelector(".phone .ov span"),bar=body.querySelector(".phone .bar i");let k=0;
+  const step=()=>{rows.forEach((l,j)=>l.classList.toggle("on",j===k));ov.textContent=p.shots[k][2];bar.style.width=((k+1)/p.shots.length*100)+"%";k++;if(k>=p.shots.length){clearInterval(timer);timer=null;}};
+  step();timer=setInterval(step,2000);}
+function stop(){if(timer){clearInterval(timer);timer=null;}}
+dlg.addEventListener("close",stop);dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close();});
+
+const NEEDS=["لقطات فيديو للأراضي الأربعة (موبايل أو درون، دقيقة إلى دقيقتين لكل أرض)","تحديد الأراضي الأربعة: النوع والمساحة والموقع والسعر","طلبات حقيقية وصلت للوطنية (بدون أسماء) لنكتب منها بطاقات الطلب","المسافة بالدقايق من معلم معروف لكل أرض، محسوبة بالسيارة","صورة قديمة حقيقية لمنطقة الأرض الاستثمارية","أرقام سعر المتر الموثّقة للأرض الاستثمارية","أرقام الإيجار للمنطقة التجارية","مواعيد المعاينة المتاحة بالأسبوع الرابع","شخص مسؤول يرد على واتساب خلال ٥ دقايق","ميزانية الإعلانات الممولة"];
+let saved={};try{saved=JSON.parse(localStorage.getItem("found-needs")||"{}")}catch(e){}
+const nl=document.getElementById("needlist");
+nl.innerHTML=NEEDS.map((n,i)=>`<label for="need${i}"><input type="checkbox" id="need${i}" ${saved[i]?"checked":""}><span>${n}</span></label>`).join("");
+const prog=()=>{document.getElementById("prog").textContent=`وصل ${nl.querySelectorAll("input:checked").length} من ${NEEDS.length}`;};
+nl.addEventListener("change",e=>{saved[e.target.id.replace("need","")]=e.target.checked;try{localStorage.setItem("found-needs",JSON.stringify(saved))}catch(err){}prog();});prog();
+
+const links=[...document.querySelectorAll("nav.top a")];
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id));}),{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("section.sec").forEach(s=>io.observe(s));
+})();
+</script>
